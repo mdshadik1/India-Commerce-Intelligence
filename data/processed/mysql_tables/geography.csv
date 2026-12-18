@@ -1,0 +1,33 @@
+geography_id,city,state,region,city_tier
+1,Visakhapatnam,Andhra Pradesh,South,Tier 2
+2,Guwahati,Assam,North-East,Tier 2
+3,Patna,Bihar,East,Tier 2
+4,Chandigarh,Chandigarh,North,Tier 2
+5,Delhi,Delhi,North,Tier 1
+6,Ahmedabad,Gujarat,West,Tier 1
+7,Surat,Gujarat,West,Tier 2
+8,Ranchi,Jharkhand,East,Tier 3
+9,Bengaluru,Karnataka,South,Tier 1
+10,Hubli,Karnataka,South,Tier 3
+11,Mysuru,Karnataka,South,Tier 3
+12,Kochi,Kerala,South,Tier 2
+13,Thrissur,Kerala,South,Tier 3
+14,Indore,Madhya Pradesh,Central,Tier 2
+15,Aurangabad,Maharashtra,West,Tier 3
+16,Mumbai,Maharashtra,West,Tier 1
+17,Nagpur,Maharashtra,West,Tier 2
+18,Pune,Maharashtra,West,Tier 1
+19,Bhubaneswar,Odisha,East,Tier 2
+20,Jaipur,Rajasthan,North,Tier 2
+21,Jodhpur,Rajasthan,North,Tier 3
+22,Chennai,Tamil Nadu,South,Tier 1
+23,Coimbatore,Tamil Nadu,South,Tier 2
+24,Madurai,Tamil Nadu,South,Tier 3
+25,Hyderabad,Telangana,South,Tier 1
+26,Warangal,Telangana,South,Tier 3
+27,Gorakhpur,Uttar Pradesh,North,Tier 3
+28,Lucknow,Uttar Pradesh,North,Tier 2
+29,Varanasi,Uttar Pradesh,North,Tier 3
+30,Dehradun,Uttarakhand,North,Tier 3
+31,Kolkata,West Bengal,East,Tier 1
+32,Siliguri,West Bengal,East,Tier 3

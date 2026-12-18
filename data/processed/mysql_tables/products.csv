@@ -1,0 +1,1799 @@
+product_id,category,sub_category,brand,is_size_based,mrp,product_avg_rating,product_rating_count,seller_id,fulfilled_by
+P00001,Fashion - Men,T-Shirts,Dhrvo,True,309.0,4.5,101,S0142,Seller
+P00002,Grocery,Dry Fruits,Zenix,False,249.0,4.0,289,S0387,Marketplace Warehouse
+P00003,Home & Kitchen,Home Decor,Iravo,False,769.0,3.8,302,S0180,Seller
+P00004,Footwear,Sports Shoes,Kriora,True,939.0,4.3,122,S0266,Seller
+P00005,Electronics Accessories,Phone Cases,Suvora,False,589.0,4.5,186,S0175,Marketplace Warehouse
+P00006,Fashion - Men,Jackets,Lumon,True,619.0,4.5,651,S0139,Marketplace Warehouse
+P00007,Electronics,Televisions,Tejka,False,23439.0,3.9,463,S0279,Marketplace Warehouse
+P00008,Fashion - Men,T-Shirts,Esktra,True,529.0,4.6,378,S0233,Seller
+P00009,Beauty & Personal Care,Grooming,Ulaina,False,1629.0,4.9,434,S0198,Marketplace Warehouse
+P00010,Home & Kitchen,Kitchen Tools,Prava,False,539.0,4.0,214,S0318,Seller
+P00011,Footwear,Heels,Mirtra,True,2509.0,3.9,40,S0396,Marketplace Warehouse
+P00012,Mobiles,Feature Phones,Iravo,False,9079.0,4.5,207,S0167,Seller
+P00013,Toys & Baby,Board Games,Lumix,False,209.0,3.8,69,S0379,Seller
+P00014,Footwear,Formal Shoes,Oriix,True,1109.0,3.8,117,S0038,Seller
+P00015,Home & Kitchen,Lighting,Miron,False,719.0,4.2,29,S0076,Marketplace Warehouse
+P00016,Beauty & Personal Care,Makeup,Dhrex,False,249.0,4.3,11,S0367,Marketplace Warehouse
+P00017,Home & Kitchen,Kitchen Tools,Yavix,False,749.0,4.8,205,S0162,Marketplace Warehouse
+P00018,Fashion - Women,Sarees,Prati,True,339.0,4.0,93,S0129,Marketplace Warehouse
+P00019,Footwear,Sandals & Floaters,Eskka,True,1179.0,4.2,659,S0014,Seller
+P00020,Electronics,Televisions,Kriti,False,34279.0,3.8,1291,S0353,Seller
+P00021,Footwear,Formal Shoes,Oriora,True,1919.0,4.2,81,S0328,Marketplace Warehouse
+P00022,Electronics,Laptops,Bhatra,False,49299.0,4.5,1224,S0356,Marketplace Warehouse
+P00023,Home & Kitchen,Kitchen Tools,Eskina,False,209.0,3.7,22,S0276,Seller
+P00024,Mobiles,Smartphones,Velon,False,23899.0,4.7,6,S0087,Seller
+P00025,Mobiles,Feature Phones,Velka,False,15769.0,4.1,1117,S0128,Marketplace Warehouse
+P00026,Fashion - Men,Kurtas,Eskora,True,789.0,4.1,108,S0170,Seller
+P00027,Beauty & Personal Care,Grooming,Ulatra,False,639.0,3.6,7,S0313,Marketplace Warehouse
+P00028,Fashion - Women,Dresses,Bhaina,True,1229.0,4.9,43,S0187,Marketplace Warehouse
+P00029,Footwear,Sandals & Floaters,Pralyn,True,1779.0,4.3,910,S0030,Marketplace Warehouse
+P00030,Fashion - Men,Shirts,Yavon,True,569.0,4.5,14,S0288,Seller
+P00031,Sports & Fitness,Cycling,Kriina,True,929.0,4.7,337,S0032,Marketplace Warehouse
+P00032,Footwear,Sandals & Floaters,Novina,True,1749.0,4.4,113,S0231,Marketplace Warehouse
+P00033,Electronics Accessories,Chargers & Cables,Qorti,False,1179.0,3.9,306,S0143,Marketplace Warehouse
+P00034,Home & Kitchen,Cookware,Zenvo,False,1109.0,4.1,21,S0309,Marketplace Warehouse
+P00035,Fashion - Men,Jackets,Qoron,True,829.0,4.1,253,S0106,Seller
+P00036,Fashion - Women,Kurtas & Suits,Oritra,True,969.0,4.1,76,S0236,Seller
+P00037,Electronics Accessories,Power Banks,Mirora,False,1079.0,3.9,456,S0169,Marketplace Warehouse
+P00038,Home & Kitchen,Cookware,Bhavo,False,459.0,4.1,62,S0007,Seller
+P00039,Grocery,Beverages,Pratra,False,149.0,3.5,71,S0119,Marketplace Warehouse
+P00040,Mobiles,Smartphones,Tejora,False,13529.0,3.8,34,S0398,Seller
+P00041,Fashion - Women,Tops & T-Shirts,Aarora,True,2019.0,4.6,2215,S0048,Marketplace Warehouse
+P00042,Sports & Fitness,Fitness Equipment,Novon,True,1529.0,4.2,4020,S0249,Marketplace Warehouse
+P00043,Mobiles,Smartphones,Qorva,False,8089.0,3.7,134,S0395,Seller
+P00044,Electronics Accessories,Chargers & Cables,Yavex,False,1309.0,4.4,104,S0206,Marketplace Warehouse
+P00045,Grocery,Staples,Ulalyn,False,149.0,4.3,837,S0400,Marketplace Warehouse
+P00046,Electronics Accessories,Power Banks,Prati,False,1069.0,3.4,349,S0133,Marketplace Warehouse
+P00047,Beauty & Personal Care,Grooming,Zenix,False,129.0,3.6,154,S0356,Marketplace Warehouse
+P00048,Beauty & Personal Care,Haircare,Bhaora,False,329.0,4.2,77,S0167,Seller
+P00049,Grocery,Snacks,Tejva,False,159.0,4.4,155,S0045,Marketplace Warehouse
+P00050,Electronics Accessories,Power Banks,Eskora,False,5869.0,4.4,159,S0004,Marketplace Warehouse
+P00051,Footwear,Sports Shoes,Prava,True,1379.0,3.7,61,S0021,Seller
+P00052,Books,Academic,Ulaon,False,389.0,4.9,210,S0078,Seller
+P00053,Electronics Accessories,Power Banks,Velina,False,459.0,4.4,161,S0331,Seller
+P00054,Appliances,Irons,Ulaina,False,849.0,3.8,103,S0190,Marketplace Warehouse
+P00055,Beauty & Personal Care,Makeup,Orilyn,False,379.0,4.1,45,S0273,Marketplace Warehouse
+P00056,Mobiles,Feature Phones,Yavti,False,10759.0,3.8,216,S0375,Marketplace Warehouse
+P00057,Grocery,Household,Novex,False,259.0,3.7,71,S0212,Seller
+P00058,Fashion - Men,Trousers,Novex,True,999.0,4.2,29,S0292,Marketplace Warehouse
+P00059,Mobiles,Smartphones,Aarka,False,10939.0,3.8,88,S0188,Seller
+P00060,Electronics Accessories,Power Banks,Dhrora,False,1379.0,3.9,437,S0314,Marketplace Warehouse
+P00061,Mobiles,Feature Phones,Lumtra,False,26279.0,3.7,1342,S0085,Seller
+P00062,Fashion - Women,Ethnic Sets,Lumti,True,2279.0,3.7,202,S0058,Marketplace Warehouse
+P00063,Mobiles,Feature Phones,Krion,False,10899.0,3.8,567,S0211,Seller
+P00064,Fashion - Women,Sarees,Tejora,True,1159.0,3.6,49,S0373,Seller
+P00065,Fashion - Men,Trousers,Iraora,True,2009.0,4.4,110,S0152,Marketplace Warehouse
+P00066,Home & Kitchen,Cookware,Oriina,False,1189.0,4.5,7,S0243,Marketplace Warehouse
+P00067,Fashion - Men,Trousers,Tejka,True,919.0,3.8,306,S0266,Seller
+P00068,Appliances,Water Purifiers,Velka,False,619.0,3.5,327,S0348,Seller
+P00069,Appliances,Fans,Tejti,False,2389.0,4.1,20,S0226,Seller
+P00070,Home & Kitchen,Storage,Aarora,False,1019.0,4.6,274,S0322,Seller
+P00071,Fashion - Men,Trousers,Orion,True,489.0,3.9,2059,S0353,Seller
+P00072,Fashion - Women,Kurtas & Suits,Velva,True,709.0,4.2,296,S0121,Seller
+P00073,Mobiles,Smartphones,Eskix,False,33409.0,4.4,286,S0199,Seller
+P00074,Fashion - Men,T-Shirts,Irava,True,439.0,4.3,1004,S0241,Marketplace Warehouse
+P00075,Fashion - Women,Ethnic Sets,Zentra,True,1089.0,4.5,175,S0052,Seller
+P00076,Beauty & Personal Care,Makeup,Kritra,False,139.0,4.7,380,S0228,Seller
+P00077,Electronics Accessories,Chargers & Cables,Krion,False,1139.0,3.8,159,S0274,Marketplace Warehouse
+P00078,Mobiles,Feature Phones,Tejina,False,9799.0,3.7,727,S0351,Marketplace Warehouse
+P00079,Books,Fiction,Yavtra,False,319.0,4.0,1820,S0336,Marketplace Warehouse
+P00080,Mobiles,Smartphones,Zenva,False,5329.0,4.0,190,S0383,Marketplace Warehouse
+P00081,Electronics Accessories,Power Banks,Lumlyn,False,1099.0,4.4,180,S0213,Seller
+P00082,Appliances,Washing Machines,Yavon,False,2039.0,4.2,36,S0140,Seller
+P00083,Fashion - Men,Jeans,Lumti,True,869.0,4.2,33,S0123,Seller
+P00084,Footwear,Casual Shoes,Suvora,True,2519.0,3.8,284,S0320,Marketplace Warehouse
+P00085,Electronics Accessories,Earbuds,Bhaina,False,1979.0,4.2,44,S0396,Marketplace Warehouse
+P00086,Home & Kitchen,Lighting,Ulaex,False,1689.0,4.8,35,S0365,Marketplace Warehouse
+P00087,Home & Kitchen,Bedsheets,Suvka,False,939.0,4.5,327,S0392,Marketplace Warehouse
+P00088,Toys & Baby,Toys,Iraix,False,4179.0,4.2,328,S0302,Seller
+P00089,Electronics,Cameras,Novtra,False,41219.0,4.5,494,S0232,Marketplace Warehouse
+P00090,Beauty & Personal Care,Makeup,Velix,False,449.0,4.2,25,S0076,Marketplace Warehouse
+P00091,Electronics Accessories,Chargers & Cables,Lumva,False,1029.0,4.5,13,S0177,Seller
+P00092,Home & Kitchen,Lighting,Lumora,False,819.0,3.9,135,S0202,Seller
+P00093,Grocery,Beverages,Suvex,False,129.0,3.7,1396,S0168,Marketplace Warehouse
+P00094,Sports & Fitness,Sportswear,Eskix,True,1619.0,4.4,13,S0287,Seller
+P00095,Home & Kitchen,Home Decor,Praora,False,589.0,3.5,55,S0213,Seller
+P00096,Fashion - Men,Trousers,Eskix,True,449.0,4.1,281,S0248,Marketplace Warehouse
+P00097,Home & Kitchen,Lighting,Novtra,False,3269.0,4.1,91,S0150,Marketplace Warehouse
+P00098,Home & Kitchen,Bedsheets,Bhaex,False,1309.0,4.1,103,S0059,Marketplace Warehouse
+P00099,Mobiles,Smartphones,Qoron,False,7439.0,4.0,170,S0303,Marketplace Warehouse
+P00100,Mobiles,Smartphones,Yavva,False,14169.0,3.9,54,S0096,Seller
+P00101,Home & Kitchen,Bedsheets,Qorka,False,209.0,4.4,45,S0274,Marketplace Warehouse
+P00102,Home & Kitchen,Cookware,Mirina,False,459.0,3.9,427,S0023,Seller
+P00103,Electronics Accessories,Power Banks,Iraina,False,2839.0,4.4,379,S0307,Marketplace Warehouse
+P00104,Mobiles,Feature Phones,Kriva,False,17229.0,4.0,222,S0244,Marketplace Warehouse
+P00105,Toys & Baby,School Supplies,Esktra,False,539.0,3.8,86,S0137,Seller
+P00106,Mobiles,Smartphones,Kriva,False,21519.0,3.6,373,S0231,Marketplace Warehouse
+P00107,Mobiles,Feature Phones,Yavtra,False,15889.0,3.6,152,S0372,Seller
+P00108,Electronics Accessories,Power Banks,Qorti,False,2119.0,4.1,872,S0368,Marketplace Warehouse
+P00109,Grocery,Dry Fruits,Ulava,False,189.0,4.0,390,S0121,Seller
+P00110,Fashion - Women,Dresses,Kriora,True,989.0,3.7,76,S0112,Seller
+P00111,Home & Kitchen,Kitchen Tools,Tejvo,False,639.0,3.5,90,S0150,Marketplace Warehouse
+P00112,Fashion - Women,Tops & T-Shirts,Krivo,True,209.0,4.1,345,S0236,Seller
+P00113,Beauty & Personal Care,Makeup,Lumka,False,559.0,3.6,61,S0369,Marketplace Warehouse
+P00114,Home & Kitchen,Storage,Iraina,False,1369.0,4.0,16,S0215,Marketplace Warehouse
+P00115,Appliances,Air Fryers,Suvora,False,2819.0,4.5,77,S0188,Seller
+P00116,Fashion - Men,Jackets,Tejtra,True,239.0,4.2,552,S0153,Seller
+P00117,Sports & Fitness,Fitness Equipment,Aarix,True,1179.0,4.1,123,S0203,Seller
+P00118,Home & Kitchen,Kitchen Tools,Esklyn,False,419.0,4.7,220,S0260,Marketplace Warehouse
+P00119,Sports & Fitness,Fitness Equipment,Iraka,True,449.0,4.3,661,S0288,Seller
+P00120,Electronics Accessories,Smartwatches,Ulaora,False,1389.0,3.3,73,S0060,Marketplace Warehouse
+P00121,Footwear,Formal Shoes,Eskix,True,1739.0,4.0,2654,S0325,Seller
+P00122,Appliances,Mixer Grinders,Velon,False,8739.0,3.9,49,S0332,Seller
+P00123,Electronics Accessories,Chargers & Cables,Lumina,False,579.0,4.2,30,S0342,Seller
+P00124,Fashion - Women,Ethnic Sets,Velva,True,629.0,4.7,140,S0353,Seller
+P00125,Grocery,Staples,Qorlyn,False,199.0,4.1,97,S0382,Seller
+P00126,Fashion - Men,Jeans,Qorix,True,1169.0,4.4,949,S0372,Seller
+P00127,Home & Kitchen,Home Decor,Mirora,False,789.0,4.3,473,S0296,Marketplace Warehouse
+P00128,Beauty & Personal Care,Makeup,Bhaka,False,439.0,3.7,251,S0340,Marketplace Warehouse
+P00129,Footwear,Sandals & Floaters,Yavix,True,699.0,4.6,135,S0009,Seller
+P00130,Fashion - Women,Dresses,Mirex,True,1569.0,3.7,13,S0400,Marketplace Warehouse
+P00131,Mobiles,Feature Phones,Yavon,False,41589.0,4.2,95,S0311,Seller
+P00132,Beauty & Personal Care,Grooming,Tejex,False,929.0,3.7,928,S0297,Seller
+P00133,Grocery,Household,Bhaon,False,509.0,3.6,244,S0400,Marketplace Warehouse
+P00134,Fashion - Women,Tops & T-Shirts,Novix,True,1049.0,3.8,545,S0104,Seller
+P00135,Fashion - Men,T-Shirts,Iraora,True,709.0,4.0,502,S0021,Seller
+P00136,Mobiles,Feature Phones,Dhrka,False,14119.0,4.4,670,S0381,Marketplace Warehouse
+P00137,Mobiles,Feature Phones,Zenex,False,12109.0,3.9,159,S0341,Seller
+P00138,Home & Kitchen,Home Decor,Prava,False,1039.0,3.8,374,S0026,Seller
+P00139,Appliances,Mixer Grinders,Qorvo,False,9109.0,4.0,52,S0334,Marketplace Warehouse
+P00140,Home & Kitchen,Storage,Bhati,False,949.0,4.1,21,S0149,Seller
+P00141,Grocery,Staples,Iraix,False,529.0,4.0,136,S0255,Seller
+P00142,Fashion - Women,Sarees,Pravo,True,349.0,4.1,108,S0311,Seller
+P00143,Fashion - Women,Ethnic Sets,Pratra,True,1019.0,3.2,63,S0243,Marketplace Warehouse
+P00144,Home & Kitchen,Lighting,Ulalyn,False,619.0,4.1,883,S0088,Marketplace Warehouse
+P00145,Electronics Accessories,Earbuds,Eskex,False,3659.0,4.2,548,S0085,Seller
+P00146,Electronics Accessories,Smartwatches,Suvtra,False,3639.0,3.9,60,S0181,Seller
+P00147,Mobiles,Smartphones,Lumex,False,7599.0,4.4,718,S0397,Marketplace Warehouse
+P00148,Home & Kitchen,Home Decor,Irati,False,659.0,4.4,1331,S0163,Seller
+P00149,Fashion - Women,Kurtas & Suits,Qorina,True,459.0,4.3,3499,S0142,Seller
+P00150,Fashion - Women,Jeans,Krivo,True,549.0,4.1,59,S0177,Seller
+P00151,Fashion - Men,Shirts,Lumva,True,1509.0,4.3,11,S0147,Marketplace Warehouse
+P00152,Grocery,Household,Qoron,False,699.0,4.4,68,S0030,Marketplace Warehouse
+P00153,Home & Kitchen,Cookware,Tejora,False,1519.0,3.7,204,S0095,Seller
+P00154,Fashion - Men,Trousers,Esklyn,True,1589.0,3.4,283,S0163,Seller
+P00155,Home & Kitchen,Bedsheets,Bhati,False,1349.0,4.2,704,S0013,Seller
+P00156,Mobiles,Feature Phones,Novix,False,24389.0,4.2,121,S0184,Seller
+P00157,Footwear,Heels,Ulavo,True,1029.0,4.3,733,S0300,Seller
+P00158,Fashion - Men,Jeans,Zenora,True,769.0,3.9,63,S0017,Seller
+P00159,Sports & Fitness,Yoga,Iraina,True,1069.0,3.9,147,S0365,Marketplace Warehouse
+P00160,Footwear,Heels,Yavon,True,699.0,4.0,16,S0221,Seller
+P00161,Sports & Fitness,Cycling,Oriina,True,609.0,4.1,138,S0362,Seller
+P00162,Electronics,Speakers,Novina,False,29719.0,3.8,54,S0055,Seller
+P00163,Toys & Baby,Toys,Dhrora,False,919.0,4.3,428,S0320,Marketplace Warehouse
+P00164,Fashion - Men,Kurtas,Praka,True,749.0,4.1,94,S0180,Seller
+P00165,Fashion - Women,Jeans,Eskva,True,309.0,3.7,22,S0062,Marketplace Warehouse
+P00166,Fashion - Men,T-Shirts,Yavka,True,699.0,4.5,137,S0122,Marketplace Warehouse
+P00167,Grocery,Snacks,Tejvo,False,389.0,3.5,16,S0005,Marketplace Warehouse
+P00168,Toys & Baby,School Supplies,Tejtra,False,199.0,3.6,2461,S0219,Marketplace Warehouse
+P00169,Fashion - Men,Shirts,Dhrina,True,509.0,3.9,222,S0281,Seller
+P00170,Home & Kitchen,Kitchen Tools,Aarina,False,989.0,3.3,132,S0324,Seller
+P00171,Fashion - Men,Jeans,Dhrva,True,979.0,4.3,265,S0229,Seller
+P00172,Beauty & Personal Care,Skincare,Lumora,False,819.0,3.9,26,S0032,Marketplace Warehouse
+P00173,Grocery,Beverages,Aarora,False,109.0,4.1,60,S0235,Seller
+P00174,Mobiles,Feature Phones,Dhrix,False,7739.0,3.9,1032,S0179,Seller
+P00175,Books,Fiction,Esklyn,False,409.0,4.4,42,S0335,Marketplace Warehouse
+P00176,Fashion - Women,Kurtas & Suits,Velora,True,1389.0,4.1,36,S0337,Seller
+P00177,Beauty & Personal Care,Grooming,Suvon,False,219.0,3.8,462,S0004,Marketplace Warehouse
+P00178,Fashion - Men,Jeans,Bhaix,True,1309.0,4.3,62,S0023,Seller
+P00179,Home & Kitchen,Kitchen Tools,Suvva,False,589.0,4.2,496,S0304,Seller
+P00180,Mobiles,Feature Phones,Suvtra,False,17699.0,4.2,32,S0126,Marketplace Warehouse
+P00181,Fashion - Women,Jeans,Yavva,True,1189.0,3.8,836,S0307,Marketplace Warehouse
+P00182,Grocery,Household,Iraora,False,359.0,3.5,365,S0055,Seller
+P00183,Fashion - Men,Trousers,Lumti,True,789.0,3.5,25,S0276,Seller
+P00184,Footwear,Sports Shoes,Novora,True,1009.0,4.1,427,S0278,Seller
+P00185,Fashion - Women,Jeans,Qorex,True,579.0,3.5,35,S0036,Marketplace Warehouse
+P00186,Toys & Baby,School Supplies,Dhrva,False,269.0,4.2,33,S0380,Marketplace Warehouse
+P00187,Beauty & Personal Care,Fragrances,Bhavo,False,449.0,4.5,271,S0276,Seller
+P00188,Footwear,Sandals & Floaters,Kriti,True,1259.0,4.0,30,S0056,Marketplace Warehouse
+P00189,Appliances,Mixer Grinders,Mirlyn,False,3019.0,4.3,549,S0287,Seller
+P00190,Home & Kitchen,Bedsheets,Eskina,False,169.0,4.4,56,S0032,Marketplace Warehouse
+P00191,Home & Kitchen,Lighting,Aarina,False,1279.0,4.3,73,S0072,Seller
+P00192,Fashion - Women,Tops & T-Shirts,Zenora,True,1269.0,4.4,32,S0375,Marketplace Warehouse
+P00193,Home & Kitchen,Home Decor,Ulaina,False,629.0,3.6,310,S0156,Marketplace Warehouse
+P00194,Fashion - Men,Shirts,Yavlyn,True,1029.0,3.6,156,S0118,Marketplace Warehouse
+P00195,Beauty & Personal Care,Skincare,Tejora,False,449.0,3.7,610,S0150,Marketplace Warehouse
+P00196,Beauty & Personal Care,Haircare,Dhrka,False,509.0,4.3,71,S0152,Marketplace Warehouse
+P00197,Fashion - Women,Dresses,Novina,True,559.0,4.1,5,S0120,Seller
+P00198,Fashion - Women,Ethnic Sets,Tejti,True,689.0,3.5,236,S0266,Seller
+P00199,Home & Kitchen,Lighting,Aarex,False,199.0,4.2,23,S0272,Seller
+P00200,Sports & Fitness,Yoga,Ulaina,True,1669.0,4.1,82,S0109,Seller
+P00201,Footwear,Formal Shoes,Lumlyn,True,839.0,4.0,130,S0333,Seller
+P00202,Footwear,Casual Shoes,Ulaix,True,1529.0,3.9,140,S0054,Seller
+P00203,Fashion - Women,Kurtas & Suits,Praora,True,2369.0,3.8,193,S0310,Seller
+P00204,Fashion - Men,Trousers,Ulaix,True,859.0,4.5,230,S0235,Seller
+P00205,Beauty & Personal Care,Grooming,Lumora,False,949.0,4.0,35,S0359,Seller
+P00206,Fashion - Women,Sarees,Suvtra,True,1479.0,4.3,16,S0075,Marketplace Warehouse
+P00207,Home & Kitchen,Storage,Novvo,False,1029.0,4.0,214,S0144,Seller
+P00208,Electronics,Televisions,Bhaix,False,20749.0,4.2,57,S0167,Seller
+P00209,Mobiles,Feature Phones,Yavka,False,19419.0,4.5,783,S0126,Marketplace Warehouse
+P00210,Fashion - Women,Kurtas & Suits,Novlyn,True,1059.0,3.7,28,S0285,Seller
+P00211,Footwear,Heels,Aarva,True,1329.0,4.2,142,S0257,Marketplace Warehouse
+P00212,Mobiles,Feature Phones,Yavti,False,30209.0,3.7,29,S0104,Seller
+P00213,Fashion - Men,T-Shirts,Suvora,True,849.0,3.9,346,S0087,Seller
+P00214,Home & Kitchen,Storage,Kriex,False,889.0,4.1,21,S0384,Seller
+P00215,Toys & Baby,Board Games,Qorora,False,789.0,3.8,11311,S0383,Marketplace Warehouse
+P00216,Fashion - Women,Jeans,Qorva,True,579.0,3.8,2521,S0399,Seller
+P00217,Footwear,Sports Shoes,Dhron,True,739.0,3.8,27,S0351,Marketplace Warehouse
+P00218,Toys & Baby,Baby Care,Suvora,False,519.0,3.8,530,S0291,Marketplace Warehouse
+P00219,Electronics,Laptops,Novix,False,55209.0,4.2,196,S0111,Marketplace Warehouse
+P00220,Books,Fiction,Qortra,False,269.0,3.0,117,S0240,Seller
+P00221,Electronics Accessories,Headphones,Aarina,False,1089.0,4.1,163,S0036,Marketplace Warehouse
+P00222,Electronics Accessories,Headphones,Esklyn,False,1199.0,4.1,14,S0059,Marketplace Warehouse
+P00223,Footwear,Sports Shoes,Novva,True,1129.0,3.9,152,S0093,Marketplace Warehouse
+P00224,Beauty & Personal Care,Skincare,Suvka,False,379.0,4.0,622,S0308,Seller
+P00225,Home & Kitchen,Cookware,Velix,False,289.0,4.0,40,S0377,Marketplace Warehouse
+P00226,Fashion - Women,Kurtas & Suits,Qorix,True,619.0,4.5,32,S0303,Marketplace Warehouse
+P00227,Home & Kitchen,Storage,Suvlyn,False,409.0,4.1,360,S0292,Marketplace Warehouse
+P00228,Fashion - Women,Tops & T-Shirts,Tejlyn,True,729.0,4.2,43,S0124,Seller
+P00229,Grocery,Staples,Kriina,False,289.0,4.5,258,S0261,Seller
+P00230,Footwear,Heels,Lumlyn,True,1459.0,3.4,606,S0277,Marketplace Warehouse
+P00231,Beauty & Personal Care,Grooming,Eskora,False,509.0,3.0,61,S0034,Seller
+P00232,Fashion - Women,Ethnic Sets,Orivo,True,719.0,3.8,11,S0132,Seller
+P00233,Grocery,Beverages,Aarina,False,499.0,4.0,3409,S0077,Marketplace Warehouse
+P00234,Footwear,Formal Shoes,Lumora,True,1379.0,3.7,82,S0189,Seller
+P00235,Grocery,Staples,Ulaora,False,129.0,4.2,385,S0382,Seller
+P00236,Grocery,Snacks,Aarlyn,False,319.0,3.9,178,S0058,Marketplace Warehouse
+P00237,Electronics Accessories,Smartwatches,Velka,False,579.0,3.9,25,S0018,Marketplace Warehouse
+P00238,Fashion - Women,Tops & T-Shirts,Qorix,True,669.0,4.1,43,S0393,Seller
+P00239,Toys & Baby,Toys,Dhrora,False,229.0,4.3,32,S0173,Seller
+P00240,Fashion - Women,Kurtas & Suits,Qortra,True,249.0,4.3,68,S0174,Marketplace Warehouse
+P00241,Electronics,Speakers,Veltra,False,64569.0,4.1,2061,S0320,Marketplace Warehouse
+P00242,Fashion - Women,Kurtas & Suits,Novex,True,1109.0,4.3,100,S0236,Seller
+P00243,Fashion - Men,Jeans,Novix,True,489.0,3.1,678,S0384,Seller
+P00244,Books,Exam Prep,Velora,False,289.0,4.0,129,S0340,Marketplace Warehouse
+P00245,Electronics Accessories,Power Banks,Kriora,False,559.0,3.7,44,S0227,Seller
+P00246,Beauty & Personal Care,Haircare,Mirora,False,119.0,3.8,541,S0010,Seller
+P00247,Fashion - Women,Dresses,Suvva,True,249.0,4.2,53,S0092,Seller
+P00248,Electronics Accessories,Chargers & Cables,Yavlyn,False,419.0,3.9,110,S0320,Marketplace Warehouse
+P00249,Home & Kitchen,Cookware,Velora,False,919.0,4.3,9,S0345,Marketplace Warehouse
+P00250,Fashion - Men,Kurtas,Kritra,True,949.0,3.7,469,S0028,Marketplace Warehouse
+P00251,Fashion - Women,Tops & T-Shirts,Aarex,True,1289.0,3.8,372,S0305,Marketplace Warehouse
+P00252,Footwear,Formal Shoes,Dhrtra,True,1169.0,3.7,156,S0165,Marketplace Warehouse
+P00253,Beauty & Personal Care,Grooming,Zenina,False,359.0,3.8,16,S0084,Marketplace Warehouse
+P00254,Home & Kitchen,Cookware,Aarex,False,1169.0,4.0,29,S0092,Seller
+P00255,Fashion - Men,Trousers,Praora,True,1129.0,3.9,1218,S0071,Seller
+P00256,Footwear,Formal Shoes,Suvka,True,1059.0,4.2,242,S0189,Seller
+P00257,Fashion - Men,Shirts,Kriex,True,689.0,4.0,123,S0038,Seller
+P00258,Fashion - Women,Kurtas & Suits,Eskva,True,1219.0,4.1,24,S0140,Seller
+P00259,Appliances,Water Purifiers,Aarti,False,3349.0,4.2,19,S0084,Marketplace Warehouse
+P00260,Appliances,Irons,Oritra,False,4939.0,4.1,57,S0129,Marketplace Warehouse
+P00261,Home & Kitchen,Kitchen Tools,Dhrina,False,989.0,4.1,50,S0375,Marketplace Warehouse
+P00262,Home & Kitchen,Cookware,Suvon,False,1369.0,4.4,507,S0212,Seller
+P00263,Fashion - Men,Jeans,Iraina,True,1839.0,3.8,771,S0289,Seller
+P00264,Footwear,Casual Shoes,Mirka,True,949.0,4.4,396,S0083,Seller
+P00265,Fashion - Men,Kurtas,Iraon,True,999.0,4.1,23,S0028,Marketplace Warehouse
+P00266,Toys & Baby,Baby Care,Eskex,False,179.0,4.3,688,S0322,Seller
+P00267,Footwear,Formal Shoes,Iraora,True,1599.0,4.1,602,S0154,Marketplace Warehouse
+P00268,Fashion - Women,Sarees,Orilyn,True,1039.0,3.5,401,S0040,Marketplace Warehouse
+P00269,Sports & Fitness,Fitness Equipment,Qorix,True,419.0,4.9,52,S0088,Marketplace Warehouse
+P00270,Footwear,Formal Shoes,Yavina,True,1469.0,3.6,72,S0335,Marketplace Warehouse
+P00271,Fashion - Men,Trousers,Dhrtra,True,1449.0,4.0,45,S0313,Marketplace Warehouse
+P00272,Home & Kitchen,Home Decor,Mirora,False,429.0,4.7,47,S0394,Marketplace Warehouse
+P00273,Sports & Fitness,Cricket,Zenix,True,1359.0,3.3,288,S0396,Marketplace Warehouse
+P00274,Fashion - Men,Shirts,Ulaon,True,809.0,3.9,369,S0007,Seller
+P00275,Home & Kitchen,Home Decor,Mirka,False,1109.0,4.6,183,S0172,Seller
+P00276,Home & Kitchen,Cookware,Lumka,False,459.0,4.3,118,S0159,Seller
+P00277,Home & Kitchen,Bedsheets,Zenex,False,469.0,3.8,329,S0175,Marketplace Warehouse
+P00278,Footwear,Casual Shoes,Kriina,True,1799.0,4.3,3571,S0319,Seller
+P00279,Fashion - Men,T-Shirts,Oriti,True,899.0,4.4,662,S0071,Seller
+P00280,Footwear,Heels,Qorvo,True,1349.0,4.4,251,S0288,Seller
+P00281,Electronics Accessories,Chargers & Cables,Tejex,False,819.0,3.8,29,S0113,Seller
+P00282,Fashion - Men,Trousers,Praix,True,3279.0,3.8,225,S0169,Marketplace Warehouse
+P00283,Fashion - Women,Tops & T-Shirts,Praka,True,279.0,4.1,926,S0082,Marketplace Warehouse
+P00284,Grocery,Staples,Iraora,False,269.0,3.6,562,S0020,Seller
+P00285,Electronics Accessories,Earbuds,Aarvo,False,1029.0,4.2,217,S0054,Seller
+P00286,Fashion - Men,Kurtas,Iraon,True,849.0,4.0,316,S0160,Marketplace Warehouse
+P00287,Fashion - Women,Jeans,Tejvo,True,2089.0,4.1,56,S0277,Marketplace Warehouse
+P00288,Fashion - Women,Ethnic Sets,Yavon,True,979.0,4.2,34,S0366,Marketplace Warehouse
+P00289,Fashion - Women,Ethnic Sets,Qoron,True,759.0,3.7,103,S0191,Seller
+P00290,Beauty & Personal Care,Makeup,Mirina,False,289.0,4.6,213,S0083,Seller
+P00291,Books,Children,Novlyn,False,679.0,3.7,136,S0010,Seller
+P00292,Fashion - Men,Shirts,Qorex,True,329.0,3.7,171,S0086,Marketplace Warehouse
+P00293,Home & Kitchen,Kitchen Tools,Zenti,False,239.0,3.0,24,S0248,Marketplace Warehouse
+P00294,Fashion - Men,Kurtas,Oriora,True,349.0,3.1,264,S0003,Seller
+P00295,Electronics,Cameras,Iratra,False,37929.0,4.7,387,S0244,Marketplace Warehouse
+P00296,Footwear,Heels,Lumtra,True,1959.0,4.1,755,S0359,Seller
+P00297,Fashion - Men,Jeans,Lumon,True,2929.0,4.1,69,S0394,Marketplace Warehouse
+P00298,Mobiles,Feature Phones,Mirora,False,11259.0,4.0,58,S0108,Marketplace Warehouse
+P00299,Toys & Baby,Toys,Eskora,False,159.0,4.5,71,S0130,Marketplace Warehouse
+P00300,Fashion - Men,Jeans,Bhaix,True,869.0,3.9,44,S0277,Marketplace Warehouse
+P00301,Electronics Accessories,Earbuds,Suvex,False,1679.0,3.7,36,S0231,Marketplace Warehouse
+P00302,Mobiles,Feature Phones,Aarix,False,10969.0,3.9,15,S0197,Seller
+P00303,Fashion - Women,Sarees,Miron,True,1359.0,4.5,20,S0236,Seller
+P00304,Mobiles,Feature Phones,Oriina,False,9709.0,4.2,45,S0282,Seller
+P00305,Mobiles,Smartphones,Aarora,False,19569.0,4.1,138,S0302,Seller
+P00306,Home & Kitchen,Kitchen Tools,Suvon,False,1159.0,3.9,35,S0203,Seller
+P00307,Mobiles,Smartphones,Tejlyn,False,15539.0,3.9,50,S0191,Seller
+P00308,Toys & Baby,Board Games,Yavix,False,869.0,3.7,22,S0152,Marketplace Warehouse
+P00309,Sports & Fitness,Yoga,Iraex,True,1829.0,3.7,133,S0182,Marketplace Warehouse
+P00310,Fashion - Men,Jackets,Qorvo,True,1419.0,3.4,134,S0177,Seller
+P00311,Home & Kitchen,Cookware,Oriina,False,669.0,3.9,36,S0245,Seller
+P00312,Fashion - Women,Tops & T-Shirts,Yavon,True,589.0,4.1,177,S0313,Marketplace Warehouse
+P00313,Beauty & Personal Care,Fragrances,Lumix,False,329.0,4.7,470,S0308,Seller
+P00314,Home & Kitchen,Lighting,Dhrlyn,False,1339.0,4.1,41,S0247,Seller
+P00315,Mobiles,Smartphones,Pratra,False,19309.0,3.8,147,S0154,Marketplace Warehouse
+P00316,Appliances,Irons,Qorvo,False,2499.0,4.0,221,S0099,Marketplace Warehouse
+P00317,Footwear,Sports Shoes,Tejtra,True,2929.0,3.9,665,S0034,Seller
+P00318,Appliances,Irons,Mirva,False,2339.0,4.0,22,S0233,Seller
+P00319,Fashion - Women,Tops & T-Shirts,Suvva,True,639.0,3.8,72,S0123,Seller
+P00320,Footwear,Casual Shoes,Mirina,True,1499.0,4.1,76,S0178,Seller
+P00321,Fashion - Men,Jeans,Iraora,True,589.0,4.2,191,S0060,Marketplace Warehouse
+P00322,Books,Self-Help,Dhrora,False,309.0,4.3,396,S0341,Seller
+P00323,Mobiles,Feature Phones,Kriora,False,28349.0,3.9,166,S0082,Marketplace Warehouse
+P00324,Sports & Fitness,Cricket,Irava,True,439.0,4.0,491,S0048,Marketplace Warehouse
+P00325,Fashion - Men,Jackets,Orion,True,899.0,4.2,58,S0276,Seller
+P00326,Fashion - Women,Jeans,Eskka,True,659.0,4.1,1364,S0387,Marketplace Warehouse
+P00327,Appliances,Mixer Grinders,Zenix,False,759.0,3.5,27,S0154,Marketplace Warehouse
+P00328,Sports & Fitness,Cricket,Orika,True,1269.0,4.2,25,S0094,Seller
+P00329,Appliances,Irons,Velina,False,7099.0,4.3,5,S0124,Seller
+P00330,Home & Kitchen,Lighting,Suvka,False,419.0,3.8,560,S0260,Marketplace Warehouse
+P00331,Fashion - Men,Shirts,Bhavo,True,619.0,3.8,367,S0170,Seller
+P00332,Electronics Accessories,Earbuds,Yavvo,False,1189.0,4.0,76,S0065,Marketplace Warehouse
+P00333,Electronics Accessories,Power Banks,Novtra,False,879.0,3.8,70,S0285,Seller
+P00334,Grocery,Staples,Kriina,False,229.0,3.7,93,S0008,Seller
+P00335,Books,Fiction,Iraora,False,479.0,4.5,367,S0126,Marketplace Warehouse
+P00336,Beauty & Personal Care,Makeup,Zenora,False,499.0,3.5,29,S0270,Seller
+P00337,Home & Kitchen,Lighting,Iraka,False,899.0,3.8,303,S0018,Marketplace Warehouse
+P00338,Electronics Accessories,Chargers & Cables,Eskix,False,1639.0,4.7,378,S0339,Seller
+P00339,Home & Kitchen,Cookware,Esklyn,False,1259.0,3.9,144,S0061,Marketplace Warehouse
+P00340,Fashion - Women,Tops & T-Shirts,Ulavo,True,1589.0,3.5,345,S0067,Marketplace Warehouse
+P00341,Home & Kitchen,Storage,Yavina,False,579.0,4.4,26,S0272,Seller
+P00342,Mobiles,Feature Phones,Zenex,False,13899.0,4.4,827,S0062,Marketplace Warehouse
+P00343,Home & Kitchen,Lighting,Tejora,False,769.0,4.4,233,S0157,Marketplace Warehouse
+P00344,Fashion - Men,T-Shirts,Novti,True,889.0,4.4,124,S0228,Seller
+P00345,Beauty & Personal Care,Fragrances,Novon,False,439.0,4.3,122,S0243,Marketplace Warehouse
+P00346,Electronics Accessories,Chargers & Cables,Velvo,False,499.0,3.6,780,S0070,Marketplace Warehouse
+P00347,Fashion - Women,Ethnic Sets,Suvix,True,1089.0,4.0,1708,S0355,Seller
+P00348,Home & Kitchen,Kitchen Tools,Eskix,False,979.0,3.9,130,S0312,Marketplace Warehouse
+P00349,Home & Kitchen,Home Decor,Yavora,False,1429.0,4.0,56,S0131,Seller
+P00350,Mobiles,Smartphones,Suvex,False,7849.0,3.5,234,S0349,Seller
+P00351,Appliances,Washing Machines,Velti,False,5819.0,3.8,122,S0395,Seller
+P00352,Electronics Accessories,Chargers & Cables,Lumti,False,879.0,3.6,130,S0044,Seller
+P00353,Fashion - Women,Kurtas & Suits,Oriva,True,1349.0,4.4,675,S0260,Marketplace Warehouse
+P00354,Grocery,Staples,Vellyn,False,499.0,4.7,32,S0141,Seller
+P00355,Fashion - Women,Tops & T-Shirts,Zenex,True,589.0,4.1,735,S0036,Marketplace Warehouse
+P00356,Grocery,Household,Suvora,False,419.0,4.1,96,S0098,Seller
+P00357,Fashion - Women,Ethnic Sets,Dhrka,True,2049.0,3.9,156,S0034,Seller
+P00358,Fashion - Men,Jackets,Velora,True,809.0,4.7,80,S0300,Seller
+P00359,Electronics Accessories,Smartwatches,Iraora,False,1329.0,3.7,82,S0140,Seller
+P00360,Fashion - Men,Shirts,Kriex,True,909.0,4.3,137,S0225,Seller
+P00361,Toys & Baby,Baby Care,Orika,False,159.0,4.0,1363,S0380,Marketplace Warehouse
+P00362,Electronics Accessories,Headphones,Tejka,False,279.0,4.1,46,S0295,Seller
+P00363,Grocery,Dry Fruits,Aaron,False,509.0,3.9,77,S0028,Marketplace Warehouse
+P00364,Mobiles,Feature Phones,Prati,False,6639.0,3.9,47,S0322,Seller
+P00365,Fashion - Men,Shirts,Ulaon,True,669.0,3.4,74,S0051,Seller
+P00366,Beauty & Personal Care,Skincare,Mirva,False,529.0,4.3,78,S0032,Marketplace Warehouse
+P00367,Footwear,Heels,Novon,True,709.0,3.7,33,S0174,Marketplace Warehouse
+P00368,Fashion - Men,T-Shirts,Pravo,True,269.0,3.3,282,S0372,Seller
+P00369,Fashion - Men,Shirts,Velvo,True,919.0,3.7,32,S0369,Marketplace Warehouse
+P00370,Sports & Fitness,Fitness Equipment,Suvka,True,479.0,3.8,1481,S0130,Marketplace Warehouse
+P00371,Home & Kitchen,Home Decor,Zenva,False,769.0,4.6,393,S0129,Marketplace Warehouse
+P00372,Electronics Accessories,Smartwatches,Novlyn,False,1449.0,3.6,149,S0164,Marketplace Warehouse
+P00373,Fashion - Women,Dresses,Novina,True,3679.0,4.7,172,S0349,Seller
+P00374,Electronics Accessories,Phone Cases,Qorex,False,2829.0,3.0,1102,S0240,Seller
+P00375,Fashion - Women,Tops & T-Shirts,Velvo,True,2059.0,3.6,102,S0149,Seller
+P00376,Grocery,Beverages,Lumora,False,229.0,3.9,73,S0333,Seller
+P00377,Appliances,Mixer Grinders,Yavva,False,2279.0,4.0,16,S0288,Seller
+P00378,Electronics Accessories,Headphones,Orika,False,1179.0,4.9,731,S0135,Seller
+P00379,Books,Exam Prep,Iratra,False,189.0,4.0,213,S0073,Marketplace Warehouse
+P00380,Home & Kitchen,Storage,Bhatra,False,619.0,4.2,28,S0258,Marketplace Warehouse
+P00381,Footwear,Sandals & Floaters,Tejva,True,1159.0,4.2,6,S0227,Seller
+P00382,Toys & Baby,School Supplies,Bhavo,False,599.0,4.1,189,S0004,Marketplace Warehouse
+P00383,Appliances,Washing Machines,Velex,False,3219.0,4.1,223,S0172,Seller
+P00384,Fashion - Women,Kurtas & Suits,Bhaon,True,789.0,4.2,243,S0316,Seller
+P00385,Books,Children,Qorka,False,619.0,3.6,113,S0230,Marketplace Warehouse
+P00386,Electronics Accessories,Phone Cases,Oriina,False,529.0,4.4,160,S0019,Seller
+P00387,Sports & Fitness,Sportswear,Tejka,True,819.0,4.1,788,S0143,Marketplace Warehouse
+P00388,Fashion - Men,T-Shirts,Aarora,True,359.0,4.0,845,S0293,Seller
+P00389,Grocery,Beverages,Eskex,False,259.0,4.5,139,S0008,Seller
+P00390,Home & Kitchen,Home Decor,Qoron,False,1179.0,3.9,425,S0066,Seller
+P00391,Home & Kitchen,Storage,Oriix,False,659.0,4.0,25,S0073,Marketplace Warehouse
+P00392,Beauty & Personal Care,Grooming,Oriex,False,199.0,4.1,732,S0183,Marketplace Warehouse
+P00393,Grocery,Dry Fruits,Lumvo,False,169.0,4.3,23,S0075,Marketplace Warehouse
+P00394,Fashion - Men,Kurtas,Tejora,True,359.0,3.6,403,S0331,Seller
+P00395,Toys & Baby,School Supplies,Oritra,False,1049.0,4.1,164,S0069,Seller
+P00396,Grocery,Beverages,Mirex,False,159.0,4.4,459,S0082,Marketplace Warehouse
+P00397,Beauty & Personal Care,Fragrances,Dhrka,False,399.0,4.4,140,S0388,Marketplace Warehouse
+P00398,Electronics Accessories,Chargers & Cables,Iraka,False,879.0,4.6,258,S0357,Seller
+P00399,Electronics Accessories,Power Banks,Tejex,False,1049.0,3.8,31,S0248,Marketplace Warehouse
+P00400,Mobiles,Smartphones,Yavex,False,16499.0,4.4,14,S0286,Seller
+P00401,Fashion - Women,Tops & T-Shirts,Yavix,True,979.0,3.8,886,S0042,Seller
+P00402,Appliances,Mixer Grinders,Dhrvo,False,7639.0,4.1,97,S0042,Seller
+P00403,Fashion - Men,Jeans,Eskora,True,919.0,3.6,42,S0106,Seller
+P00404,Home & Kitchen,Cookware,Zenvo,False,589.0,3.5,79,S0307,Marketplace Warehouse
+P00405,Electronics Accessories,Earbuds,Ulaex,False,1889.0,4.6,187,S0009,Seller
+P00406,Footwear,Casual Shoes,Zenix,True,2089.0,3.9,28,S0245,Seller
+P00407,Footwear,Sports Shoes,Kriex,True,849.0,3.9,179,S0108,Marketplace Warehouse
+P00408,Footwear,Formal Shoes,Eskix,True,4109.0,4.3,40,S0379,Seller
+P00409,Mobiles,Feature Phones,Praora,False,19469.0,3.5,55,S0219,Marketplace Warehouse
+P00410,Footwear,Formal Shoes,Krion,True,469.0,3.8,276,S0009,Seller
+P00411,Sports & Fitness,Cricket,Zenka,True,839.0,4.7,432,S0162,Marketplace Warehouse
+P00412,Footwear,Heels,Bhaex,True,1509.0,4.2,46,S0129,Marketplace Warehouse
+P00413,Fashion - Men,Kurtas,Krika,True,1059.0,4.3,83,S0280,Seller
+P00414,Fashion - Women,Kurtas & Suits,Dhrora,True,1409.0,4.4,83,S0305,Marketplace Warehouse
+P00415,Fashion - Women,Tops & T-Shirts,Mirka,True,1159.0,3.6,287,S0167,Seller
+P00416,Fashion - Women,Tops & T-Shirts,Tejex,True,509.0,3.7,54,S0393,Seller
+P00417,Appliances,Air Fryers,Velora,False,3499.0,4.0,97,S0072,Seller
+P00418,Home & Kitchen,Storage,Mirix,False,459.0,3.5,503,S0135,Seller
+P00419,Electronics Accessories,Smartwatches,Lumtra,False,779.0,4.6,84,S0203,Seller
+P00420,Home & Kitchen,Storage,Irati,False,499.0,3.9,41,S0263,Seller
+P00421,Electronics Accessories,Chargers & Cables,Ulava,False,1089.0,3.7,292,S0292,Marketplace Warehouse
+P00422,Fashion - Women,Tops & T-Shirts,Qorlyn,True,549.0,4.3,154,S0309,Marketplace Warehouse
+P00423,Home & Kitchen,Lighting,Oriora,False,799.0,3.4,11,S0036,Marketplace Warehouse
+P00424,Grocery,Staples,Qorka,False,839.0,3.8,245,S0004,Marketplace Warehouse
+P00425,Fashion - Men,T-Shirts,Oriora,True,1139.0,4.7,66,S0241,Marketplace Warehouse
+P00426,Fashion - Women,Dresses,Praix,True,609.0,3.8,63,S0121,Seller
+P00427,Toys & Baby,Toys,Tejon,False,379.0,3.7,117,S0094,Seller
+P00428,Fashion - Men,T-Shirts,Eskti,True,979.0,4.1,122,S0213,Seller
+P00429,Fashion - Men,Trousers,Suvex,True,1279.0,3.5,8,S0340,Marketplace Warehouse
+P00430,Home & Kitchen,Cookware,Tejina,False,439.0,3.9,37,S0187,Marketplace Warehouse
+P00431,Fashion - Men,T-Shirts,Bhaon,True,589.0,3.8,190,S0044,Seller
+P00432,Electronics Accessories,Power Banks,Oriina,False,2399.0,3.5,265,S0050,Seller
+P00433,Electronics Accessories,Smartwatches,Ulaka,False,1549.0,4.2,62,S0140,Seller
+P00434,Mobiles,Feature Phones,Dhrora,False,30589.0,4.6,279,S0195,Marketplace Warehouse
+P00435,Mobiles,Feature Phones,Qorti,False,19699.0,4.7,78,S0378,Seller
+P00436,Home & Kitchen,Lighting,Ulaina,False,809.0,4.4,201,S0141,Seller
+P00437,Mobiles,Smartphones,Mirina,False,30459.0,3.7,24,S0098,Seller
+P00438,Electronics Accessories,Headphones,Tejlyn,False,389.0,4.3,506,S0264,Seller
+P00439,Electronics,Televisions,Dhrka,False,41629.0,3.6,69,S0049,Seller
+P00440,Footwear,Casual Shoes,Kriora,True,1629.0,4.2,196,S0103,Seller
+P00441,Home & Kitchen,Home Decor,Ulati,False,319.0,4.4,280,S0381,Marketplace Warehouse
+P00442,Fashion - Women,Kurtas & Suits,Praora,True,1619.0,3.5,119,S0062,Marketplace Warehouse
+P00443,Grocery,Snacks,Ulati,False,289.0,3.5,123,S0316,Seller
+P00444,Footwear,Heels,Vellyn,True,2059.0,4.3,151,S0340,Marketplace Warehouse
+P00445,Home & Kitchen,Lighting,Pravo,False,1679.0,3.8,13,S0028,Marketplace Warehouse
+P00446,Fashion - Men,Trousers,Aarva,True,649.0,3.3,627,S0152,Marketplace Warehouse
+P00447,Electronics Accessories,Phone Cases,Krilyn,False,709.0,4.2,48,S0139,Marketplace Warehouse
+P00448,Fashion - Men,Jeans,Yavon,True,1229.0,4.9,143,S0001,Marketplace Warehouse
+P00449,Fashion - Women,Jeans,Praex,True,659.0,4.6,46,S0026,Seller
+P00450,Beauty & Personal Care,Makeup,Dhrex,False,529.0,4.2,115,S0166,Seller
+P00451,Fashion - Men,Jeans,Yavina,True,509.0,3.6,87,S0056,Marketplace Warehouse
+P00452,Fashion - Women,Kurtas & Suits,Orika,True,1109.0,4.5,163,S0352,Seller
+P00453,Mobiles,Feature Phones,Tejva,False,21049.0,4.4,137,S0211,Seller
+P00454,Fashion - Women,Sarees,Lumlyn,True,809.0,3.8,1978,S0034,Seller
+P00455,Footwear,Sports Shoes,Tejora,True,589.0,3.6,42,S0179,Seller
+P00456,Books,Exam Prep,Dhrtra,False,409.0,4.5,58,S0373,Seller
+P00457,Fashion - Women,Ethnic Sets,Oriix,True,1359.0,3.9,57,S0395,Seller
+P00458,Home & Kitchen,Lighting,Tejva,False,499.0,4.2,124,S0302,Seller
+P00459,Toys & Baby,School Supplies,Qorina,False,469.0,4.1,59,S0133,Marketplace Warehouse
+P00460,Sports & Fitness,Cycling,Suvvo,True,429.0,3.4,557,S0087,Seller
+P00461,Beauty & Personal Care,Fragrances,Iraex,False,299.0,4.4,451,S0323,Seller
+P00462,Footwear,Sports Shoes,Yavon,True,599.0,4.7,68,S0214,Marketplace Warehouse
+P00463,Fashion - Women,Tops & T-Shirts,Zenora,True,1249.0,4.3,110,S0366,Marketplace Warehouse
+P00464,Fashion - Women,Sarees,Lumlyn,True,469.0,4.5,340,S0125,Seller
+P00465,Books,Fiction,Suvex,False,409.0,3.8,79,S0378,Seller
+P00466,Books,Self-Help,Iraex,False,189.0,3.4,45,S0199,Seller
+P00467,Mobiles,Smartphones,Mirina,False,38889.0,3.8,297,S0398,Seller
+P00468,Home & Kitchen,Cookware,Oritra,False,299.0,4.1,1205,S0150,Marketplace Warehouse
+P00469,Beauty & Personal Care,Grooming,Tejvo,False,229.0,3.6,352,S0282,Seller
+P00470,Books,Self-Help,Bhati,False,269.0,4.6,307,S0176,Seller
+P00471,Mobiles,Smartphones,Novix,False,8069.0,3.8,603,S0067,Marketplace Warehouse
+P00472,Fashion - Women,Tops & T-Shirts,Bhaora,True,489.0,4.3,1800,S0195,Marketplace Warehouse
+P00473,Grocery,Snacks,Suvex,False,539.0,3.9,89,S0010,Seller
+P00474,Mobiles,Smartphones,Suvina,False,16939.0,2.9,18,S0153,Seller
+P00475,Sports & Fitness,Sportswear,Zenix,True,1719.0,4.2,45,S0290,Marketplace Warehouse
+P00476,Home & Kitchen,Storage,Eskon,False,779.0,4.3,150,S0380,Marketplace Warehouse
+P00477,Electronics,Laptops,Suvex,False,80039.0,3.6,208,S0190,Marketplace Warehouse
+P00478,Fashion - Women,Sarees,Eskva,True,529.0,4.2,950,S0400,Marketplace Warehouse
+P00479,Beauty & Personal Care,Makeup,Velora,False,449.0,4.0,633,S0005,Marketplace Warehouse
+P00480,Appliances,Water Purifiers,Suvex,False,5009.0,3.7,69,S0232,Marketplace Warehouse
+P00481,Grocery,Snacks,Lumora,False,589.0,4.0,1001,S0161,Marketplace Warehouse
+P00482,Appliances,Fans,Eskina,False,8189.0,3.4,90,S0366,Marketplace Warehouse
+P00483,Footwear,Casual Shoes,Zenex,True,1729.0,4.5,43,S0342,Seller
+P00484,Fashion - Men,Shirts,Bhaka,True,369.0,3.5,36,S0092,Seller
+P00485,Home & Kitchen,Kitchen Tools,Yavka,False,2749.0,4.2,344,S0170,Seller
+P00486,Fashion - Men,Trousers,Suvva,True,1299.0,4.5,151,S0315,Seller
+P00487,Grocery,Household,Krivo,False,129.0,4.1,14,S0201,Seller
+P00488,Grocery,Beverages,Suvtra,False,99.0,3.2,193,S0291,Marketplace Warehouse
+P00489,Beauty & Personal Care,Skincare,Qorlyn,False,1049.0,4.2,192,S0391,Marketplace Warehouse
+P00490,Electronics Accessories,Power Banks,Dhrka,False,4679.0,4.0,161,S0230,Marketplace Warehouse
+P00491,Beauty & Personal Care,Grooming,Eskex,False,429.0,4.2,188,S0092,Seller
+P00492,Electronics Accessories,Phone Cases,Zentra,False,839.0,3.7,67,S0297,Seller
+P00493,Footwear,Sandals & Floaters,Aarina,True,1299.0,4.2,291,S0215,Marketplace Warehouse
+P00494,Home & Kitchen,Bedsheets,Yavtra,False,719.0,4.6,29,S0040,Marketplace Warehouse
+P00495,Footwear,Sports Shoes,Kriti,True,1909.0,3.5,32,S0364,Marketplace Warehouse
+P00496,Fashion - Women,Sarees,Krilyn,True,1329.0,4.1,341,S0005,Marketplace Warehouse
+P00497,Electronics Accessories,Phone Cases,Kriora,False,4429.0,4.3,320,S0299,Seller
+P00498,Electronics Accessories,Smartwatches,Tejka,False,619.0,3.7,372,S0052,Seller
+P00499,Footwear,Sports Shoes,Lumka,True,1429.0,4.5,4721,S0335,Marketplace Warehouse
+P00500,Footwear,Heels,Vellyn,True,1899.0,4.6,158,S0350,Seller
+P00501,Beauty & Personal Care,Grooming,Iraka,False,819.0,4.9,97,S0371,Marketplace Warehouse
+P00502,Mobiles,Feature Phones,Zenora,False,7859.0,4.1,899,S0244,Marketplace Warehouse
+P00503,Fashion - Women,Ethnic Sets,Qorlyn,True,639.0,4.4,160,S0221,Seller
+P00504,Fashion - Men,Shirts,Esktra,True,1459.0,3.5,240,S0334,Marketplace Warehouse
+P00505,Beauty & Personal Care,Grooming,Kriti,False,839.0,4.6,189,S0106,Seller
+P00506,Toys & Baby,Board Games,Tejora,False,319.0,3.6,145,S0088,Marketplace Warehouse
+P00507,Sports & Fitness,Yoga,Tejva,True,289.0,4.0,30,S0038,Seller
+P00508,Electronics,Speakers,Qoron,False,32379.0,4.3,138,S0170,Seller
+P00509,Toys & Baby,Board Games,Novlyn,False,339.0,4.1,386,S0237,Marketplace Warehouse
+P00510,Fashion - Women,Dresses,Ulatra,True,999.0,4.1,32,S0137,Seller
+P00511,Mobiles,Feature Phones,Praora,False,10409.0,4.3,100,S0134,Marketplace Warehouse
+P00512,Electronics Accessories,Chargers & Cables,Oriora,False,4389.0,3.6,48,S0122,Marketplace Warehouse
+P00513,Home & Kitchen,Home Decor,Bhaina,False,499.0,4.4,56,S0212,Seller
+P00514,Sports & Fitness,Fitness Equipment,Lumti,True,1209.0,4.0,65,S0307,Marketplace Warehouse
+P00515,Fashion - Women,Sarees,Bhaka,True,829.0,3.7,304,S0277,Marketplace Warehouse
+P00516,Mobiles,Smartphones,Eskina,False,17759.0,3.7,409,S0189,Seller
+P00517,Fashion - Women,Ethnic Sets,Suvka,True,2389.0,4.0,11,S0230,Marketplace Warehouse
+P00518,Mobiles,Feature Phones,Praora,False,4459.0,4.2,21,S0236,Seller
+P00519,Home & Kitchen,Storage,Oriix,False,479.0,3.8,53,S0094,Seller
+P00520,Fashion - Women,Jeans,Dhrix,True,459.0,3.8,720,S0211,Seller
+P00521,Sports & Fitness,Cycling,Suvon,True,979.0,3.5,12,S0304,Seller
+P00522,Footwear,Sandals & Floaters,Prava,True,809.0,4.1,771,S0259,Seller
+P00523,Footwear,Sandals & Floaters,Dhrora,True,1649.0,3.5,8,S0372,Seller
+P00524,Fashion - Men,Trousers,Praora,True,589.0,3.9,168,S0042,Seller
+P00525,Grocery,Snacks,Yavora,False,379.0,4.3,443,S0325,Seller
+P00526,Beauty & Personal Care,Haircare,Kriex,False,609.0,4.2,63,S0380,Marketplace Warehouse
+P00527,Home & Kitchen,Cookware,Zenix,False,769.0,3.9,31,S0052,Seller
+P00528,Home & Kitchen,Kitchen Tools,Eskora,False,1879.0,4.4,122,S0119,Marketplace Warehouse
+P00529,Fashion - Men,T-Shirts,Novex,True,1549.0,3.2,198,S0212,Seller
+P00530,Fashion - Women,Kurtas & Suits,Yavlyn,True,579.0,4.4,110,S0110,Seller
+P00531,Home & Kitchen,Home Decor,Tejti,False,729.0,4.2,91,S0278,Seller
+P00532,Footwear,Sports Shoes,Iraix,True,1029.0,3.4,670,S0163,Seller
+P00533,Toys & Baby,Toys,Zenvo,False,389.0,4.1,591,S0204,Marketplace Warehouse
+P00534,Beauty & Personal Care,Grooming,Praex,False,269.0,3.9,17,S0155,Seller
+P00535,Electronics Accessories,Headphones,Velina,False,589.0,3.6,159,S0093,Marketplace Warehouse
+P00536,Fashion - Men,T-Shirts,Novon,True,199.0,3.8,373,S0187,Marketplace Warehouse
+P00537,Electronics Accessories,Earbuds,Ulava,False,219.0,4.3,49,S0030,Marketplace Warehouse
+P00538,Fashion - Women,Jeans,Ulalyn,True,709.0,4.1,169,S0374,Seller
+P00539,Electronics Accessories,Phone Cases,Irava,False,3959.0,3.7,158,S0026,Seller
+P00540,Home & Kitchen,Storage,Dhrti,False,1219.0,3.6,99,S0215,Marketplace Warehouse
+P00541,Fashion - Men,Trousers,Tejon,True,1619.0,4.3,54,S0247,Seller
+P00542,Electronics Accessories,Headphones,Irati,False,959.0,3.6,97,S0223,Seller
+P00543,Grocery,Dry Fruits,Mirtra,False,199.0,4.7,1053,S0361,Marketplace Warehouse
+P00544,Footwear,Casual Shoes,Kriti,True,1659.0,4.3,163,S0057,Seller
+P00545,Electronics Accessories,Chargers & Cables,Oriix,False,269.0,3.8,16,S0390,Seller
+P00546,Mobiles,Smartphones,Krilyn,False,9849.0,3.9,122,S0048,Marketplace Warehouse
+P00547,Mobiles,Smartphones,Yavti,False,30859.0,4.2,42,S0199,Seller
+P00548,Electronics Accessories,Smartwatches,Kriora,False,549.0,4.2,200,S0048,Marketplace Warehouse
+P00549,Electronics Accessories,Chargers & Cables,Krion,False,319.0,4.2,113,S0276,Seller
+P00550,Mobiles,Smartphones,Praex,False,18469.0,4.2,71,S0184,Seller
+P00551,Mobiles,Feature Phones,Iratra,False,35579.0,4.1,104,S0225,Seller
+P00552,Fashion - Men,Shirts,Yavka,True,459.0,4.6,612,S0298,Seller
+P00553,Home & Kitchen,Storage,Qorina,False,189.0,3.8,589,S0233,Seller
+P00554,Fashion - Women,Tops & T-Shirts,Lumina,True,659.0,4.4,1071,S0346,Seller
+P00555,Home & Kitchen,Cookware,Tejex,False,459.0,4.0,104,S0059,Marketplace Warehouse
+P00556,Fashion - Women,Kurtas & Suits,Aarti,True,849.0,3.7,1449,S0194,Marketplace Warehouse
+P00557,Footwear,Formal Shoes,Zenon,True,1199.0,3.7,140,S0371,Marketplace Warehouse
+P00558,Mobiles,Smartphones,Iraka,False,9729.0,4.2,117,S0037,Seller
+P00559,Fashion - Women,Jeans,Yavina,True,1019.0,4.3,88,S0378,Seller
+P00560,Beauty & Personal Care,Haircare,Dhrina,False,299.0,4.2,262,S0105,Seller
+P00561,Beauty & Personal Care,Skincare,Dhrina,False,149.0,4.9,282,S0087,Seller
+P00562,Mobiles,Feature Phones,Velora,False,20159.0,4.3,226,S0150,Marketplace Warehouse
+P00563,Fashion - Women,Sarees,Mirtra,True,1849.0,4.0,144,S0389,Seller
+P00564,Toys & Baby,Toys,Qortra,False,819.0,3.3,27,S0258,Marketplace Warehouse
+P00565,Electronics Accessories,Smartwatches,Tejlyn,False,929.0,4.1,39,S0029,Seller
+P00566,Footwear,Casual Shoes,Aarva,True,1399.0,3.5,135,S0382,Seller
+P00567,Mobiles,Smartphones,Velina,False,28829.0,4.2,110,S0015,Seller
+P00568,Home & Kitchen,Lighting,Kriex,False,229.0,4.1,275,S0319,Seller
+P00569,Home & Kitchen,Storage,Bhati,False,289.0,4.7,150,S0024,Marketplace Warehouse
+P00570,Fashion - Men,T-Shirts,Aarva,True,1089.0,4.0,69,S0268,Seller
+P00571,Fashion - Men,Jackets,Zenon,True,1069.0,4.4,855,S0047,Seller
+P00572,Appliances,Water Purifiers,Novva,False,8819.0,3.6,339,S0081,Seller
+P00573,Electronics Accessories,Phone Cases,Yavix,False,309.0,4.2,498,S0051,Seller
+P00574,Sports & Fitness,Fitness Equipment,Suvti,True,859.0,3.9,48,S0063,Seller
+P00575,Grocery,Household,Eskora,False,189.0,4.2,78,S0187,Marketplace Warehouse
+P00576,Electronics,Televisions,Miron,False,80759.0,4.0,171,S0386,Marketplace Warehouse
+P00577,Appliances,Air Fryers,Dhrlyn,False,4909.0,4.3,201,S0082,Marketplace Warehouse
+P00578,Electronics Accessories,Phone Cases,Ulava,False,619.0,4.3,92,S0140,Seller
+P00579,Footwear,Sandals & Floaters,Yavina,True,1069.0,4.5,61,S0164,Marketplace Warehouse
+P00580,Electronics,Tablets,Yavora,False,20559.0,3.8,235,S0293,Seller
+P00581,Home & Kitchen,Cookware,Bhaix,False,799.0,3.7,179,S0009,Seller
+P00582,Home & Kitchen,Kitchen Tools,Ulaora,False,1009.0,3.4,379,S0239,Marketplace Warehouse
+P00583,Electronics Accessories,Smartwatches,Ulatra,False,3549.0,4.6,170,S0233,Seller
+P00584,Home & Kitchen,Cookware,Praora,False,789.0,4.0,57,S0065,Marketplace Warehouse
+P00585,Home & Kitchen,Lighting,Irava,False,219.0,4.4,434,S0318,Seller
+P00586,Beauty & Personal Care,Makeup,Novora,False,309.0,3.9,1510,S0080,Marketplace Warehouse
+P00587,Home & Kitchen,Storage,Praka,False,339.0,3.7,315,S0191,Seller
+P00588,Home & Kitchen,Lighting,Eskix,False,1249.0,3.8,58,S0385,Marketplace Warehouse
+P00589,Fashion - Women,Dresses,Dhrva,True,1759.0,4.0,25,S0180,Seller
+P00590,Beauty & Personal Care,Haircare,Mirva,False,539.0,3.8,83,S0210,Seller
+P00591,Electronics Accessories,Headphones,Tejina,False,1109.0,4.3,40,S0313,Marketplace Warehouse
+P00592,Fashion - Women,Kurtas & Suits,Oriina,True,939.0,4.2,27,S0385,Marketplace Warehouse
+P00593,Fashion - Men,Shirts,Dhrina,True,1429.0,3.8,349,S0237,Marketplace Warehouse
+P00594,Electronics Accessories,Phone Cases,Ulaon,False,1029.0,4.0,14,S0230,Marketplace Warehouse
+P00595,Toys & Baby,Toys,Aarora,False,849.0,4.1,406,S0294,Seller
+P00596,Sports & Fitness,Fitness Equipment,Zentra,True,649.0,3.9,403,S0301,Seller
+P00597,Grocery,Beverages,Eskka,False,529.0,3.8,16,S0142,Seller
+P00598,Appliances,Washing Machines,Miron,False,2269.0,3.9,29,S0352,Seller
+P00599,Fashion - Women,Sarees,Zenex,True,729.0,4.1,556,S0310,Seller
+P00600,Fashion - Women,Jeans,Tejka,True,1829.0,4.1,388,S0338,Seller
+P00601,Fashion - Women,Jeans,Qoron,True,619.0,4.4,17,S0298,Seller
+P00602,Beauty & Personal Care,Haircare,Vellyn,False,789.0,4.2,124,S0203,Seller
+P00603,Books,Academic,Mirti,False,349.0,4.3,707,S0145,Seller
+P00604,Electronics Accessories,Smartwatches,Pratra,False,3659.0,3.7,164,S0190,Marketplace Warehouse
+P00605,Fashion - Women,Tops & T-Shirts,Kriex,True,1059.0,3.6,8,S0001,Marketplace Warehouse
+P00606,Fashion - Women,Kurtas & Suits,Ulaka,True,899.0,4.4,28,S0201,Seller
+P00607,Appliances,Washing Machines,Qortra,False,6629.0,3.9,226,S0147,Marketplace Warehouse
+P00608,Fashion - Women,Sarees,Yavex,True,599.0,3.3,405,S0169,Marketplace Warehouse
+P00609,Sports & Fitness,Fitness Equipment,Dhrix,True,609.0,3.4,82,S0385,Marketplace Warehouse
+P00610,Footwear,Sports Shoes,Tejex,True,979.0,4.2,854,S0112,Seller
+P00611,Appliances,Air Fryers,Tejix,False,9839.0,3.6,413,S0055,Seller
+P00612,Grocery,Staples,Ulaex,False,149.0,3.4,132,S0211,Seller
+P00613,Beauty & Personal Care,Makeup,Dhrex,False,389.0,3.9,25,S0036,Marketplace Warehouse
+P00614,Sports & Fitness,Cricket,Suvora,True,709.0,4.3,179,S0118,Marketplace Warehouse
+P00615,Books,Exam Prep,Dhron,False,509.0,3.9,5,S0391,Marketplace Warehouse
+P00616,Beauty & Personal Care,Makeup,Tejvo,False,319.0,4.7,68,S0084,Marketplace Warehouse
+P00617,Fashion - Men,Jackets,Bhaora,True,589.0,3.4,982,S0110,Seller
+P00618,Grocery,Dry Fruits,Dhrvo,False,429.0,3.9,75,S0063,Seller
+P00619,Fashion - Men,Trousers,Velex,True,289.0,3.7,184,S0340,Marketplace Warehouse
+P00620,Fashion - Men,Shirts,Kriti,True,879.0,3.9,44,S0333,Seller
+P00621,Home & Kitchen,Storage,Lumti,False,719.0,3.0,301,S0397,Marketplace Warehouse
+P00622,Fashion - Men,Shirts,Suvti,True,939.0,4.4,650,S0185,Marketplace Warehouse
+P00623,Fashion - Women,Kurtas & Suits,Lumora,True,419.0,4.4,39,S0169,Marketplace Warehouse
+P00624,Home & Kitchen,Cookware,Mirti,False,549.0,4.0,626,S0055,Seller
+P00625,Appliances,Irons,Velva,False,6459.0,3.9,306,S0018,Marketplace Warehouse
+P00626,Fashion - Men,T-Shirts,Yavtra,True,519.0,4.1,377,S0046,Seller
+P00627,Mobiles,Feature Phones,Suvlyn,False,21419.0,4.0,55,S0343,Marketplace Warehouse
+P00628,Toys & Baby,Toys,Oriti,False,199.0,3.9,112,S0202,Seller
+P00629,Footwear,Sports Shoes,Veltra,True,1229.0,4.2,505,S0020,Seller
+P00630,Home & Kitchen,Cookware,Praina,False,1309.0,3.8,495,S0219,Marketplace Warehouse
+P00631,Home & Kitchen,Bedsheets,Iraina,False,1999.0,4.2,217,S0076,Marketplace Warehouse
+P00632,Electronics Accessories,Chargers & Cables,Novti,False,749.0,3.8,242,S0105,Seller
+P00633,Footwear,Formal Shoes,Ulaka,True,1109.0,4.2,524,S0125,Seller
+P00634,Fashion - Women,Sarees,Dhrka,True,779.0,4.8,726,S0377,Marketplace Warehouse
+P00635,Electronics Accessories,Phone Cases,Dhrlyn,False,2859.0,3.6,12,S0354,Seller
+P00636,Electronics Accessories,Smartwatches,Ulaka,False,689.0,4.4,353,S0168,Marketplace Warehouse
+P00637,Footwear,Sports Shoes,Lumvo,True,869.0,4.1,190,S0199,Seller
+P00638,Home & Kitchen,Kitchen Tools,Suvlyn,False,2089.0,4.0,515,S0152,Marketplace Warehouse
+P00639,Electronics,Laptops,Mirva,False,21909.0,4.4,4474,S0350,Seller
+P00640,Beauty & Personal Care,Grooming,Ulalyn,False,529.0,3.8,71,S0201,Seller
+P00641,Fashion - Women,Jeans,Dhrora,True,1869.0,4.1,201,S0400,Marketplace Warehouse
+P00642,Fashion - Women,Dresses,Ulatra,True,639.0,3.7,778,S0355,Seller
+P00643,Footwear,Casual Shoes,Novtra,True,829.0,4.0,569,S0119,Marketplace Warehouse
+P00644,Grocery,Snacks,Velora,False,409.0,3.8,1217,S0117,Marketplace Warehouse
+P00645,Beauty & Personal Care,Skincare,Krivo,False,399.0,4.4,24,S0212,Seller
+P00646,Appliances,Washing Machines,Veltra,False,3399.0,3.9,213,S0098,Seller
+P00647,Fashion - Women,Sarees,Tejina,True,1059.0,3.7,73,S0393,Seller
+P00648,Home & Kitchen,Lighting,Zenlyn,False,219.0,4.5,98,S0013,Seller
+P00649,Fashion - Men,Shirts,Aarora,True,1419.0,4.1,95,S0155,Seller
+P00650,Appliances,Mixer Grinders,Prava,False,7079.0,4.3,110,S0319,Seller
+P00651,Fashion - Women,Sarees,Dhrlyn,True,1389.0,4.5,12,S0180,Seller
+P00652,Grocery,Beverages,Ulaora,False,99.0,4.3,235,S0292,Marketplace Warehouse
+P00653,Fashion - Men,Jackets,Dhrti,True,1389.0,4.9,163,S0040,Marketplace Warehouse
+P00654,Home & Kitchen,Cookware,Mirlyn,False,359.0,3.9,224,S0382,Seller
+P00655,Footwear,Sandals & Floaters,Kritra,True,669.0,3.9,68,S0131,Seller
+P00656,Home & Kitchen,Bedsheets,Oriora,False,349.0,4.3,45,S0087,Seller
+P00657,Mobiles,Smartphones,Veltra,False,35359.0,4.5,791,S0257,Marketplace Warehouse
+P00658,Home & Kitchen,Home Decor,Aarvo,False,1439.0,4.8,3637,S0016,Seller
+P00659,Footwear,Heels,Bhavo,True,1279.0,4.2,75,S0395,Seller
+P00660,Home & Kitchen,Cookware,Dhrvo,False,209.0,4.4,126,S0327,Marketplace Warehouse
+P00661,Appliances,Fans,Novex,False,1209.0,4.0,23,S0263,Seller
+P00662,Home & Kitchen,Bedsheets,Ulaix,False,199.0,3.9,16436,S0342,Seller
+P00663,Grocery,Dry Fruits,Bhava,False,339.0,3.6,869,S0082,Marketplace Warehouse
+P00664,Home & Kitchen,Storage,Ulaka,False,1389.0,4.8,35,S0010,Seller
+P00665,Electronics Accessories,Power Banks,Oriora,False,909.0,4.3,1804,S0271,Seller
+P00666,Electronics,Speakers,Oriex,False,32959.0,4.3,1244,S0166,Seller
+P00667,Footwear,Sandals & Floaters,Zenlyn,True,1889.0,3.9,479,S0358,Marketplace Warehouse
+P00668,Electronics Accessories,Smartwatches,Miron,False,419.0,4.3,56,S0306,Seller
+P00669,Home & Kitchen,Kitchen Tools,Eskvo,False,359.0,4.3,221,S0268,Seller
+P00670,Electronics Accessories,Power Banks,Qorti,False,199.0,3.8,1091,S0366,Marketplace Warehouse
+P00671,Fashion - Men,Jackets,Mirva,True,579.0,4.1,595,S0178,Seller
+P00672,Sports & Fitness,Fitness Equipment,Iraix,True,179.0,3.8,70,S0256,Seller
+P00673,Electronics Accessories,Earbuds,Qorva,False,529.0,4.5,16,S0341,Seller
+P00674,Footwear,Heels,Novti,True,2499.0,3.5,59,S0273,Marketplace Warehouse
+P00675,Books,Academic,Aarix,False,489.0,4.3,76,S0342,Seller
+P00676,Mobiles,Smartphones,Eskora,False,34149.0,3.7,40,S0101,Marketplace Warehouse
+P00677,Grocery,Staples,Suvtra,False,139.0,4.1,226,S0275,Seller
+P00678,Fashion - Women,Tops & T-Shirts,Lumina,True,619.0,4.4,310,S0124,Seller
+P00679,Mobiles,Smartphones,Velka,False,20869.0,4.0,285,S0066,Seller
+P00680,Appliances,Washing Machines,Qorora,False,11859.0,4.3,30,S0213,Seller
+P00681,Fashion - Women,Jeans,Yavix,True,549.0,3.9,734,S0230,Marketplace Warehouse
+P00682,Fashion - Men,Trousers,Dhrlyn,True,779.0,4.2,45,S0151,Seller
+P00683,Fashion - Women,Sarees,Bhavo,True,1139.0,4.4,1582,S0195,Marketplace Warehouse
+P00684,Electronics Accessories,Smartwatches,Suvora,False,1699.0,4.7,35,S0253,Seller
+P00685,Grocery,Household,Ulava,False,409.0,3.9,79,S0182,Marketplace Warehouse
+P00686,Electronics,Speakers,Qoron,False,86029.0,3.3,209,S0271,Seller
+P00687,Mobiles,Feature Phones,Yavora,False,16389.0,4.6,324,S0046,Seller
+P00688,Fashion - Men,Jeans,Suvti,True,719.0,3.9,45,S0251,Marketplace Warehouse
+P00689,Electronics Accessories,Smartwatches,Lumex,False,789.0,4.0,85,S0271,Seller
+P00690,Appliances,Washing Machines,Dhron,False,2159.0,3.7,108,S0292,Marketplace Warehouse
+P00691,Sports & Fitness,Cycling,Zenva,True,429.0,4.0,398,S0024,Marketplace Warehouse
+P00692,Electronics,Speakers,Kriva,False,52229.0,4.0,69,S0161,Marketplace Warehouse
+P00693,Electronics,Tablets,Esktra,False,28589.0,3.7,1485,S0056,Marketplace Warehouse
+P00694,Mobiles,Feature Phones,Mirva,False,9459.0,4.0,223,S0332,Seller
+P00695,Fashion - Men,Jackets,Eskka,True,799.0,4.1,51,S0157,Marketplace Warehouse
+P00696,Fashion - Women,Sarees,Krion,True,859.0,4.5,204,S0120,Seller
+P00697,Fashion - Men,Kurtas,Ulaix,True,739.0,3.4,499,S0103,Seller
+P00698,Beauty & Personal Care,Fragrances,Suvina,False,859.0,3.7,1351,S0261,Seller
+P00699,Sports & Fitness,Cricket,Mirora,True,389.0,3.9,447,S0224,Seller
+P00700,Electronics Accessories,Chargers & Cables,Aarix,False,549.0,4.0,351,S0045,Marketplace Warehouse
+P00701,Books,Exam Prep,Tejka,False,199.0,3.8,228,S0373,Seller
+P00702,Appliances,Water Purifiers,Mirti,False,4139.0,4.1,1558,S0028,Marketplace Warehouse
+P00703,Toys & Baby,Toys,Velex,False,1029.0,3.6,1364,S0195,Marketplace Warehouse
+P00704,Books,Academic,Suvvo,False,299.0,3.6,2210,S0378,Seller
+P00705,Beauty & Personal Care,Makeup,Aarora,False,359.0,3.8,297,S0176,Seller
+P00706,Fashion - Men,Jeans,Dhrora,True,729.0,4.1,78,S0158,Marketplace Warehouse
+P00707,Beauty & Personal Care,Makeup,Dhrora,False,329.0,4.0,133,S0340,Marketplace Warehouse
+P00708,Footwear,Formal Shoes,Dhrka,True,1329.0,4.3,66,S0052,Seller
+P00709,Sports & Fitness,Yoga,Mirvo,True,479.0,4.2,10,S0111,Marketplace Warehouse
+P00710,Footwear,Casual Shoes,Mirva,True,1219.0,3.5,3246,S0212,Seller
+P00711,Footwear,Formal Shoes,Mirvo,True,529.0,3.7,157,S0178,Seller
+P00712,Home & Kitchen,Kitchen Tools,Iravo,False,549.0,4.3,248,S0048,Marketplace Warehouse
+P00713,Fashion - Women,Dresses,Mirina,True,529.0,4.5,189,S0161,Marketplace Warehouse
+P00714,Fashion - Women,Sarees,Irati,True,779.0,4.2,582,S0067,Marketplace Warehouse
+P00715,Fashion - Women,Dresses,Pravo,True,679.0,4.6,235,S0119,Marketplace Warehouse
+P00716,Mobiles,Smartphones,Bhaina,False,14099.0,4.3,731,S0064,Marketplace Warehouse
+P00717,Electronics Accessories,Headphones,Dhrvo,False,829.0,4.4,716,S0368,Marketplace Warehouse
+P00718,Beauty & Personal Care,Grooming,Novora,False,789.0,3.1,53,S0159,Seller
+P00719,Home & Kitchen,Bedsheets,Lumva,False,1139.0,4.1,482,S0330,Marketplace Warehouse
+P00720,Beauty & Personal Care,Fragrances,Dhrina,False,419.0,3.9,1263,S0194,Marketplace Warehouse
+P00721,Footwear,Heels,Velex,True,1919.0,3.8,47,S0288,Seller
+P00722,Fashion - Men,Trousers,Novina,True,909.0,4.5,285,S0351,Marketplace Warehouse
+P00723,Footwear,Sandals & Floaters,Iravo,True,1399.0,3.8,12,S0166,Seller
+P00724,Fashion - Women,Sarees,Qorora,True,1859.0,4.1,168,S0242,Seller
+P00725,Sports & Fitness,Cycling,Iraex,True,1119.0,4.3,774,S0009,Seller
+P00726,Fashion - Women,Kurtas & Suits,Velon,True,409.0,3.8,24,S0212,Seller
+P00727,Books,Children,Bhava,False,259.0,4.1,169,S0382,Seller
+P00728,Footwear,Sports Shoes,Novti,True,2379.0,4.2,41,S0370,Marketplace Warehouse
+P00729,Home & Kitchen,Kitchen Tools,Qorora,False,769.0,4.5,116,S0331,Seller
+P00730,Toys & Baby,Baby Care,Yavina,False,379.0,4.3,328,S0201,Seller
+P00731,Appliances,Mixer Grinders,Mirlyn,False,17109.0,4.2,257,S0230,Marketplace Warehouse
+P00732,Home & Kitchen,Lighting,Pralyn,False,639.0,3.8,226,S0314,Marketplace Warehouse
+P00733,Home & Kitchen,Storage,Yavti,False,1049.0,3.6,12,S0159,Seller
+P00734,Appliances,Mixer Grinders,Ulaka,False,4459.0,4.0,10,S0171,Seller
+P00735,Books,Academic,Lumina,False,419.0,3.9,233,S0235,Seller
+P00736,Footwear,Casual Shoes,Lumvo,True,1529.0,3.8,648,S0089,Marketplace Warehouse
+P00737,Books,Fiction,Pratra,False,259.0,4.4,190,S0256,Seller
+P00738,Grocery,Staples,Yavon,False,289.0,4.0,321,S0251,Marketplace Warehouse
+P00739,Mobiles,Feature Phones,Mirti,False,11239.0,4.0,1134,S0217,Marketplace Warehouse
+P00740,Beauty & Personal Care,Haircare,Iraon,False,199.0,4.4,298,S0084,Marketplace Warehouse
+P00741,Electronics Accessories,Phone Cases,Lumka,False,609.0,4.0,17,S0356,Marketplace Warehouse
+P00742,Footwear,Heels,Yavon,True,419.0,4.6,49,S0242,Seller
+P00743,Grocery,Dry Fruits,Praora,False,189.0,4.2,499,S0127,Seller
+P00744,Footwear,Sandals & Floaters,Kriex,True,3189.0,4.3,114,S0359,Seller
+P00745,Electronics Accessories,Power Banks,Zenvo,False,449.0,4.3,57,S0340,Marketplace Warehouse
+P00746,Electronics Accessories,Earbuds,Ulalyn,False,2199.0,4.2,131,S0276,Seller
+P00747,Home & Kitchen,Home Decor,Vellyn,False,739.0,4.4,120,S0265,Marketplace Warehouse
+P00748,Fashion - Women,Tops & T-Shirts,Qorora,True,1339.0,4.2,611,S0395,Seller
+P00749,Fashion - Women,Sarees,Krilyn,True,1879.0,4.1,1790,S0349,Seller
+P00750,Sports & Fitness,Cycling,Qorora,True,749.0,3.7,146,S0327,Marketplace Warehouse
+P00751,Appliances,Mixer Grinders,Mirina,False,8519.0,3.7,104,S0008,Seller
+P00752,Fashion - Women,Tops & T-Shirts,Yavlyn,True,729.0,3.2,366,S0356,Marketplace Warehouse
+P00753,Footwear,Sandals & Floaters,Velix,True,719.0,4.2,109,S0012,Seller
+P00754,Fashion - Men,Jackets,Ulaora,True,509.0,4.6,31,S0345,Marketplace Warehouse
+P00755,Home & Kitchen,Storage,Dhrva,False,1159.0,3.8,297,S0189,Seller
+P00756,Fashion - Men,Trousers,Novon,True,649.0,3.7,565,S0344,Seller
+P00757,Footwear,Sports Shoes,Mirora,True,699.0,4.0,379,S0184,Seller
+P00758,Toys & Baby,School Supplies,Dhrix,False,599.0,4.1,69,S0113,Seller
+P00759,Grocery,Household,Praix,False,269.0,3.5,662,S0334,Marketplace Warehouse
+P00760,Home & Kitchen,Lighting,Tejix,False,529.0,3.7,112,S0036,Marketplace Warehouse
+P00761,Electronics Accessories,Headphones,Aarex,False,1899.0,4.0,19,S0304,Seller
+P00762,Beauty & Personal Care,Haircare,Zenti,False,419.0,4.4,182,S0046,Seller
+P00763,Footwear,Heels,Bhati,True,819.0,4.2,68,S0345,Marketplace Warehouse
+P00764,Fashion - Women,Jeans,Aarlyn,True,659.0,4.3,87,S0043,Marketplace Warehouse
+P00765,Home & Kitchen,Cookware,Tejti,False,519.0,4.2,57,S0280,Seller
+P00766,Home & Kitchen,Cookware,Kriva,False,1029.0,3.6,35,S0326,Seller
+P00767,Electronics Accessories,Earbuds,Lumix,False,2909.0,4.4,464,S0033,Marketplace Warehouse
+P00768,Home & Kitchen,Storage,Dhrix,False,2069.0,4.8,242,S0346,Seller
+P00769,Fashion - Men,Trousers,Velora,True,1159.0,4.1,282,S0291,Marketplace Warehouse
+P00770,Fashion - Men,Kurtas,Tejtra,True,769.0,4.2,467,S0205,Seller
+P00771,Fashion - Men,Jackets,Krilyn,True,649.0,4.2,214,S0131,Seller
+P00772,Fashion - Women,Sarees,Yavlyn,True,1339.0,4.7,217,S0211,Seller
+P00773,Beauty & Personal Care,Fragrances,Eskix,False,269.0,3.8,408,S0310,Seller
+P00774,Footwear,Sports Shoes,Qorvo,True,1679.0,4.0,78,S0274,Marketplace Warehouse
+P00775,Beauty & Personal Care,Skincare,Zenix,False,169.0,4.2,88,S0176,Seller
+P00776,Sports & Fitness,Fitness Equipment,Tejvo,True,1019.0,4.9,79,S0395,Seller
+P00777,Grocery,Dry Fruits,Oriex,False,209.0,4.6,58,S0215,Marketplace Warehouse
+P00778,Home & Kitchen,Storage,Eskora,False,1029.0,3.6,56,S0280,Seller
+P00779,Home & Kitchen,Kitchen Tools,Mirtra,False,889.0,4.2,43,S0164,Marketplace Warehouse
+P00780,Fashion - Women,Dresses,Ulatra,True,1069.0,3.9,87,S0041,Seller
+P00781,Fashion - Women,Ethnic Sets,Yavti,True,559.0,3.7,1002,S0319,Seller
+P00782,Mobiles,Smartphones,Kriina,False,5689.0,4.3,16,S0322,Seller
+P00783,Electronics Accessories,Headphones,Irava,False,1349.0,3.8,569,S0067,Marketplace Warehouse
+P00784,Fashion - Men,Kurtas,Tejtra,True,1089.0,3.7,58,S0248,Marketplace Warehouse
+P00785,Toys & Baby,School Supplies,Suvvo,False,1039.0,3.0,285,S0294,Seller
+P00786,Electronics Accessories,Headphones,Prava,False,3529.0,3.8,135,S0328,Marketplace Warehouse
+P00787,Home & Kitchen,Kitchen Tools,Qorlyn,False,729.0,3.8,5405,S0366,Marketplace Warehouse
+P00788,Fashion - Women,Jeans,Zenix,True,829.0,4.1,511,S0070,Marketplace Warehouse
+P00789,Fashion - Men,Jeans,Lumtra,True,919.0,4.1,37,S0335,Marketplace Warehouse
+P00790,Fashion - Women,Sarees,Bhaex,True,1269.0,3.8,11,S0262,Seller
+P00791,Mobiles,Feature Phones,Zenka,False,8909.0,4.7,197,S0301,Seller
+P00792,Electronics Accessories,Power Banks,Bhavo,False,669.0,4.6,73,S0394,Marketplace Warehouse
+P00793,Home & Kitchen,Cookware,Velka,False,529.0,4.2,56,S0218,Seller
+P00794,Footwear,Heels,Oriex,True,629.0,4.1,113,S0333,Seller
+P00795,Fashion - Women,Tops & T-Shirts,Zenina,True,729.0,3.9,68,S0328,Marketplace Warehouse
+P00796,Grocery,Dry Fruits,Miron,False,169.0,3.7,73,S0302,Seller
+P00797,Footwear,Casual Shoes,Orilyn,True,1409.0,4.5,174,S0010,Seller
+P00798,Sports & Fitness,Cycling,Iraora,True,689.0,3.9,169,S0347,Seller
+P00799,Sports & Fitness,Cricket,Novlyn,True,929.0,4.1,82,S0329,Marketplace Warehouse
+P00800,Home & Kitchen,Kitchen Tools,Velka,False,1499.0,4.2,546,S0296,Marketplace Warehouse
+P00801,Electronics Accessories,Earbuds,Mirina,False,3529.0,4.7,367,S0353,Seller
+P00802,Electronics Accessories,Phone Cases,Aartra,False,2469.0,3.9,286,S0063,Seller
+P00803,Appliances,Air Fryers,Praina,False,6779.0,3.4,86,S0357,Seller
+P00804,Beauty & Personal Care,Grooming,Velti,False,239.0,3.8,102,S0124,Seller
+P00805,Electronics Accessories,Headphones,Bhaka,False,1259.0,4.1,549,S0290,Marketplace Warehouse
+P00806,Electronics Accessories,Earbuds,Zenka,False,579.0,3.7,40,S0201,Seller
+P00807,Sports & Fitness,Sportswear,Velka,True,1509.0,4.1,49,S0237,Marketplace Warehouse
+P00808,Electronics,Cameras,Orion,False,22109.0,4.5,391,S0267,Seller
+P00809,Footwear,Formal Shoes,Dhrina,True,1449.0,4.1,109,S0076,Marketplace Warehouse
+P00810,Electronics Accessories,Earbuds,Suvon,False,689.0,4.2,157,S0109,Seller
+P00811,Footwear,Formal Shoes,Dhrvo,True,1379.0,4.1,231,S0352,Seller
+P00812,Mobiles,Feature Phones,Kriora,False,30349.0,4.0,31,S0084,Marketplace Warehouse
+P00813,Beauty & Personal Care,Fragrances,Velva,False,519.0,3.6,172,S0065,Marketplace Warehouse
+P00814,Mobiles,Feature Phones,Qorva,False,18679.0,3.6,108,S0363,Seller
+P00815,Electronics Accessories,Phone Cases,Lumix,False,1149.0,3.8,499,S0075,Marketplace Warehouse
+P00816,Fashion - Women,Kurtas & Suits,Bhava,True,719.0,4.0,7,S0113,Seller
+P00817,Toys & Baby,Board Games,Lumora,False,219.0,4.4,215,S0188,Seller
+P00818,Electronics,Laptops,Ulati,False,33559.0,4.0,168,S0084,Marketplace Warehouse
+P00819,Fashion - Men,Jackets,Yavora,True,669.0,4.3,827,S0314,Marketplace Warehouse
+P00820,Electronics,Televisions,Qorora,False,34869.0,3.5,556,S0228,Seller
+P00821,Beauty & Personal Care,Haircare,Zenon,False,429.0,3.9,153,S0106,Seller
+P00822,Fashion - Men,Jackets,Eskon,True,879.0,3.6,623,S0092,Seller
+P00823,Sports & Fitness,Cycling,Dhron,True,919.0,4.5,19,S0287,Seller
+P00824,Beauty & Personal Care,Makeup,Mirora,False,549.0,4.0,75,S0043,Marketplace Warehouse
+P00825,Fashion - Women,Kurtas & Suits,Yavora,True,489.0,4.0,126,S0060,Marketplace Warehouse
+P00826,Fashion - Men,Jeans,Velora,True,1499.0,3.9,34,S0086,Marketplace Warehouse
+P00827,Electronics Accessories,Phone Cases,Aarka,False,1349.0,4.1,79,S0282,Seller
+P00828,Books,Exam Prep,Suvka,False,459.0,3.8,39,S0319,Seller
+P00829,Mobiles,Smartphones,Velix,False,11599.0,4.0,1401,S0341,Seller
+P00830,Books,Academic,Suvora,False,179.0,4.7,309,S0038,Seller
+P00831,Grocery,Household,Oriva,False,309.0,4.2,248,S0223,Seller
+P00832,Fashion - Women,Sarees,Qorvo,True,1519.0,3.8,373,S0139,Marketplace Warehouse
+P00833,Footwear,Formal Shoes,Kriina,True,739.0,4.5,373,S0115,Marketplace Warehouse
+P00834,Mobiles,Smartphones,Suvora,False,14329.0,4.3,1115,S0217,Marketplace Warehouse
+P00835,Footwear,Sandals & Floaters,Dhrix,True,689.0,3.9,184,S0039,Seller
+P00836,Fashion - Women,Ethnic Sets,Bhati,True,729.0,4.1,221,S0360,Marketplace Warehouse
+P00837,Electronics Accessories,Headphones,Eskka,False,4849.0,4.2,310,S0005,Marketplace Warehouse
+P00838,Electronics,Televisions,Orika,False,21949.0,4.2,1171,S0159,Seller
+P00839,Books,Academic,Yavix,False,659.0,3.6,320,S0240,Seller
+P00840,Fashion - Women,Ethnic Sets,Eskvo,True,639.0,4.3,41,S0300,Seller
+P00841,Appliances,Washing Machines,Lumtra,False,2969.0,4.5,325,S0114,Marketplace Warehouse
+P00842,Fashion - Men,Jackets,Krivo,True,3769.0,4.3,62,S0389,Seller
+P00843,Fashion - Women,Kurtas & Suits,Iralyn,True,409.0,3.8,29,S0101,Marketplace Warehouse
+P00844,Beauty & Personal Care,Fragrances,Lumvo,False,359.0,3.9,163,S0391,Marketplace Warehouse
+P00845,Beauty & Personal Care,Haircare,Qorina,False,269.0,4.0,68,S0097,Seller
+P00846,Fashion - Women,Tops & T-Shirts,Iraora,True,1009.0,3.9,356,S0371,Marketplace Warehouse
+P00847,Home & Kitchen,Bedsheets,Yavtra,False,379.0,4.3,340,S0040,Marketplace Warehouse
+P00848,Sports & Fitness,Sportswear,Oriex,True,479.0,3.9,99,S0122,Marketplace Warehouse
+P00849,Toys & Baby,Toys,Dhrka,False,1299.0,4.3,60,S0314,Marketplace Warehouse
+P00850,Home & Kitchen,Bedsheets,Tejti,False,749.0,4.4,197,S0219,Marketplace Warehouse
+P00851,Sports & Fitness,Cricket,Mirti,True,3399.0,4.1,310,S0205,Seller
+P00852,Fashion - Men,T-Shirts,Yavva,True,879.0,4.3,726,S0149,Seller
+P00853,Books,Self-Help,Eskti,False,369.0,3.7,69,S0262,Seller
+P00854,Home & Kitchen,Bedsheets,Mirva,False,579.0,4.3,257,S0214,Marketplace Warehouse
+P00855,Grocery,Snacks,Orilyn,False,689.0,4.4,220,S0285,Seller
+P00856,Fashion - Women,Dresses,Mirora,True,689.0,3.7,52,S0143,Marketplace Warehouse
+P00857,Footwear,Formal Shoes,Bhaora,True,519.0,3.8,100,S0398,Seller
+P00858,Fashion - Women,Sarees,Qorvo,True,969.0,4.2,77,S0370,Marketplace Warehouse
+P00859,Electronics Accessories,Power Banks,Ulaina,False,639.0,3.5,942,S0171,Seller
+P00860,Home & Kitchen,Lighting,Qorina,False,419.0,3.7,185,S0122,Marketplace Warehouse
+P00861,Beauty & Personal Care,Skincare,Iralyn,False,359.0,4.7,107,S0173,Seller
+P00862,Home & Kitchen,Lighting,Suvtra,False,1809.0,4.0,37,S0345,Marketplace Warehouse
+P00863,Sports & Fitness,Fitness Equipment,Kriti,True,479.0,3.9,19,S0326,Seller
+P00864,Electronics Accessories,Headphones,Eskvo,False,2529.0,4.3,55,S0182,Marketplace Warehouse
+P00865,Electronics Accessories,Chargers & Cables,Tejti,False,2019.0,4.5,155,S0177,Seller
+P00866,Fashion - Women,Sarees,Iraora,True,1589.0,3.8,445,S0349,Seller
+P00867,Grocery,Beverages,Veltra,False,579.0,4.0,30,S0399,Seller
+P00868,Fashion - Women,Dresses,Iraon,True,849.0,4.9,189,S0151,Seller
+P00869,Footwear,Heels,Velex,True,609.0,4.2,138,S0103,Seller
+P00870,Beauty & Personal Care,Skincare,Yavina,False,229.0,4.4,257,S0300,Seller
+P00871,Books,Children,Ulaex,False,629.0,4.1,43,S0145,Seller
+P00872,Appliances,Irons,Bhaon,False,4119.0,4.2,40,S0007,Seller
+P00873,Footwear,Formal Shoes,Yavora,True,1389.0,4.0,3394,S0036,Marketplace Warehouse
+P00874,Home & Kitchen,Storage,Krilyn,False,529.0,4.3,280,S0107,Marketplace Warehouse
+P00875,Books,Exam Prep,Zenix,False,649.0,4.1,244,S0400,Marketplace Warehouse
+P00876,Beauty & Personal Care,Makeup,Yavora,False,329.0,4.2,141,S0046,Seller
+P00877,Electronics Accessories,Headphones,Qortra,False,749.0,4.8,642,S0147,Marketplace Warehouse
+P00878,Appliances,Water Purifiers,Kriex,False,6929.0,3.8,114,S0309,Marketplace Warehouse
+P00879,Fashion - Men,Shirts,Qorina,True,979.0,4.1,208,S0297,Seller
+P00880,Fashion - Women,Tops & T-Shirts,Yavlyn,True,1329.0,4.3,145,S0261,Seller
+P00881,Appliances,Irons,Bhaex,False,1759.0,4.0,9,S0299,Seller
+P00882,Fashion - Women,Jeans,Orilyn,True,1189.0,4.3,28,S0316,Seller
+P00883,Electronics Accessories,Phone Cases,Yavix,False,1389.0,3.8,143,S0371,Marketplace Warehouse
+P00884,Electronics Accessories,Chargers & Cables,Krivo,False,2419.0,3.7,609,S0327,Marketplace Warehouse
+P00885,Grocery,Staples,Velka,False,139.0,4.4,35,S0359,Seller
+P00886,Electronics Accessories,Phone Cases,Krivo,False,2009.0,4.2,31,S0262,Seller
+P00887,Sports & Fitness,Yoga,Oritra,True,1769.0,4.0,49,S0390,Seller
+P00888,Footwear,Sports Shoes,Krivo,True,1209.0,4.6,178,S0319,Seller
+P00889,Mobiles,Feature Phones,Oriex,False,59069.0,4.1,22,S0144,Seller
+P00890,Home & Kitchen,Cookware,Novvo,False,489.0,3.9,894,S0263,Seller
+P00891,Grocery,Snacks,Novora,False,599.0,4.6,136,S0121,Seller
+P00892,Toys & Baby,Toys,Eskex,False,399.0,3.8,54,S0358,Marketplace Warehouse
+P00893,Home & Kitchen,Kitchen Tools,Esklyn,False,279.0,4.2,132,S0380,Marketplace Warehouse
+P00894,Fashion - Men,Kurtas,Zenva,True,739.0,3.5,42,S0048,Marketplace Warehouse
+P00895,Fashion - Men,Jackets,Aarina,True,719.0,4.0,174,S0152,Marketplace Warehouse
+P00896,Beauty & Personal Care,Skincare,Dhrix,False,579.0,3.6,41,S0226,Seller
+P00897,Home & Kitchen,Lighting,Bhaina,False,549.0,3.7,511,S0055,Seller
+P00898,Electronics Accessories,Headphones,Lumina,False,949.0,4.5,227,S0367,Marketplace Warehouse
+P00899,Sports & Fitness,Fitness Equipment,Krion,True,1649.0,3.8,175,S0362,Seller
+P00900,Home & Kitchen,Bedsheets,Velon,False,1169.0,3.9,142,S0372,Seller
+P00901,Fashion - Women,Jeans,Tejti,True,609.0,4.5,98,S0281,Seller
+P00902,Mobiles,Feature Phones,Velka,False,19849.0,4.1,184,S0097,Seller
+P00903,Beauty & Personal Care,Haircare,Bhalyn,False,189.0,4.0,239,S0207,Marketplace Warehouse
+P00904,Beauty & Personal Care,Makeup,Novlyn,False,1019.0,4.2,81,S0323,Seller
+P00905,Beauty & Personal Care,Makeup,Dhrex,False,179.0,4.4,284,S0283,Seller
+P00906,Beauty & Personal Care,Fragrances,Suvon,False,449.0,4.1,413,S0192,Seller
+P00907,Toys & Baby,Toys,Yavka,False,319.0,4.3,4463,S0115,Marketplace Warehouse
+P00908,Home & Kitchen,Kitchen Tools,Oriora,False,609.0,4.3,297,S0375,Marketplace Warehouse
+P00909,Toys & Baby,Baby Care,Ulaina,False,259.0,3.9,294,S0056,Marketplace Warehouse
+P00910,Home & Kitchen,Lighting,Kriora,False,579.0,4.4,69,S0176,Seller
+P00911,Fashion - Men,Shirts,Suvora,True,889.0,4.3,34,S0240,Seller
+P00912,Grocery,Snacks,Pralyn,False,209.0,4.0,973,S0387,Marketplace Warehouse
+P00913,Fashion - Men,Jeans,Velora,True,699.0,4.2,282,S0310,Seller
+P00914,Toys & Baby,Board Games,Mirka,False,499.0,3.7,89,S0147,Marketplace Warehouse
+P00915,Fashion - Women,Ethnic Sets,Bhati,True,929.0,4.6,239,S0349,Seller
+P00916,Appliances,Air Fryers,Dhron,False,549.0,4.2,32,S0326,Seller
+P00917,Beauty & Personal Care,Grooming,Qorlyn,False,169.0,4.1,1541,S0310,Seller
+P00918,Electronics Accessories,Earbuds,Tejex,False,909.0,4.6,23,S0065,Marketplace Warehouse
+P00919,Appliances,Mixer Grinders,Ulaix,False,4409.0,4.4,16,S0330,Marketplace Warehouse
+P00920,Electronics Accessories,Chargers & Cables,Mirex,False,749.0,4.2,131,S0041,Seller
+P00921,Books,Academic,Lumka,False,229.0,3.6,366,S0327,Marketplace Warehouse
+P00922,Home & Kitchen,Kitchen Tools,Iraora,False,339.0,3.2,95,S0137,Seller
+P00923,Grocery,Beverages,Kriix,False,289.0,4.1,120,S0132,Seller
+P00924,Electronics Accessories,Smartwatches,Bhalyn,False,949.0,4.1,34,S0372,Seller
+P00925,Mobiles,Smartphones,Iraix,False,31639.0,4.3,139,S0109,Seller
+P00926,Appliances,Mixer Grinders,Suvex,False,3389.0,4.3,197,S0169,Marketplace Warehouse
+P00927,Electronics Accessories,Earbuds,Kritra,False,909.0,4.7,81,S0259,Seller
+P00928,Fashion - Women,Dresses,Krilyn,True,559.0,4.1,263,S0387,Marketplace Warehouse
+P00929,Fashion - Women,Sarees,Oriva,True,1099.0,4.0,88,S0196,Seller
+P00930,Sports & Fitness,Yoga,Qorora,True,919.0,4.5,48,S0079,Marketplace Warehouse
+P00931,Electronics Accessories,Power Banks,Velora,False,619.0,4.3,309,S0075,Marketplace Warehouse
+P00932,Books,Exam Prep,Tejex,False,289.0,4.5,556,S0064,Marketplace Warehouse
+P00933,Sports & Fitness,Cricket,Krivo,True,1839.0,4.7,487,S0362,Seller
+P00934,Electronics Accessories,Earbuds,Bhaka,False,1549.0,3.6,77,S0179,Seller
+P00935,Toys & Baby,Board Games,Ulaina,False,569.0,4.3,4,S0179,Seller
+P00936,Electronics Accessories,Smartwatches,Yavva,False,3129.0,3.5,182,S0346,Seller
+P00937,Grocery,Beverages,Oriva,False,269.0,3.9,60,S0344,Seller
+P00938,Electronics Accessories,Earbuds,Ulaina,False,1029.0,4.4,15,S0120,Seller
+P00939,Electronics Accessories,Earbuds,Velka,False,2869.0,4.7,162,S0215,Marketplace Warehouse
+P00940,Books,Exam Prep,Iralyn,False,399.0,3.8,282,S0154,Marketplace Warehouse
+P00941,Fashion - Women,Sarees,Esktra,True,3309.0,3.8,170,S0299,Seller
+P00942,Books,Self-Help,Yavti,False,299.0,3.8,572,S0202,Seller
+P00943,Fashion - Men,Jackets,Ulava,True,529.0,3.7,88,S0058,Marketplace Warehouse
+P00944,Beauty & Personal Care,Haircare,Qorva,False,399.0,4.0,64,S0194,Marketplace Warehouse
+P00945,Books,Self-Help,Ulatra,False,429.0,4.1,1112,S0033,Marketplace Warehouse
+P00946,Books,Exam Prep,Prava,False,309.0,4.2,77,S0263,Seller
+P00947,Fashion - Men,Trousers,Oriva,True,599.0,4.3,120,S0033,Marketplace Warehouse
+P00948,Electronics Accessories,Chargers & Cables,Suvlyn,False,499.0,4.0,417,S0139,Marketplace Warehouse
+P00949,Electronics Accessories,Power Banks,Tejti,False,1709.0,4.0,97,S0117,Marketplace Warehouse
+P00950,Sports & Fitness,Fitness Equipment,Velina,True,1379.0,3.8,477,S0091,Seller
+P00951,Fashion - Men,Jeans,Novka,True,609.0,4.6,185,S0364,Marketplace Warehouse
+P00952,Beauty & Personal Care,Haircare,Mirora,False,489.0,4.3,115,S0246,Seller
+P00953,Electronics,Tablets,Orion,False,33559.0,4.8,1010,S0284,Seller
+P00954,Books,Children,Dhrvo,False,499.0,4.1,207,S0243,Marketplace Warehouse
+P00955,Footwear,Sports Shoes,Velka,True,1869.0,4.1,229,S0102,Marketplace Warehouse
+P00956,Mobiles,Smartphones,Suvtra,False,16929.0,4.8,219,S0025,Marketplace Warehouse
+P00957,Grocery,Staples,Kriex,False,619.0,3.7,497,S0394,Marketplace Warehouse
+P00958,Fashion - Women,Sarees,Qorora,True,309.0,3.8,231,S0151,Seller
+P00959,Appliances,Mixer Grinders,Qorex,False,2399.0,4.2,338,S0202,Seller
+P00960,Electronics Accessories,Power Banks,Praon,False,849.0,3.5,24,S0230,Marketplace Warehouse
+P00961,Mobiles,Feature Phones,Velora,False,26519.0,4.5,50,S0391,Marketplace Warehouse
+P00962,Fashion - Women,Dresses,Mirtra,True,959.0,4.2,140,S0031,Marketplace Warehouse
+P00963,Fashion - Women,Jeans,Qorina,True,409.0,3.6,296,S0148,Marketplace Warehouse
+P00964,Fashion - Men,Jackets,Krion,True,649.0,4.5,686,S0010,Seller
+P00965,Home & Kitchen,Lighting,Lumvo,False,529.0,4.5,36,S0260,Marketplace Warehouse
+P00966,Fashion - Men,Kurtas,Tejon,True,739.0,3.6,43,S0344,Seller
+P00967,Fashion - Women,Dresses,Praix,True,829.0,3.9,78,S0397,Marketplace Warehouse
+P00968,Fashion - Women,Ethnic Sets,Dhrlyn,True,899.0,3.9,189,S0323,Seller
+P00969,Fashion - Women,Jeans,Pralyn,True,519.0,3.7,462,S0304,Seller
+P00970,Footwear,Casual Shoes,Tejti,True,1839.0,3.6,50,S0333,Seller
+P00971,Home & Kitchen,Bedsheets,Iraix,False,469.0,3.8,20,S0095,Seller
+P00972,Beauty & Personal Care,Makeup,Qorina,False,209.0,4.2,268,S0251,Marketplace Warehouse
+P00973,Fashion - Women,Kurtas & Suits,Tejlyn,True,1209.0,4.7,15,S0167,Seller
+P00974,Fashion - Men,T-Shirts,Esktra,True,859.0,3.8,548,S0326,Seller
+P00975,Grocery,Snacks,Bhaon,False,439.0,4.2,154,S0125,Seller
+P00976,Fashion - Women,Jeans,Bhaix,True,269.0,4.2,59,S0006,Seller
+P00977,Fashion - Women,Tops & T-Shirts,Tejti,True,529.0,3.6,39,S0320,Marketplace Warehouse
+P00978,Footwear,Sandals & Floaters,Ulaora,True,999.0,3.9,124,S0303,Marketplace Warehouse
+P00979,Books,Exam Prep,Ulalyn,False,459.0,4.6,5,S0235,Seller
+P00980,Footwear,Sandals & Floaters,Aarora,True,679.0,4.0,181,S0032,Marketplace Warehouse
+P00981,Home & Kitchen,Bedsheets,Bhaora,False,609.0,3.9,16,S0096,Seller
+P00982,Fashion - Men,T-Shirts,Novina,True,249.0,3.7,280,S0137,Seller
+P00983,Sports & Fitness,Cycling,Prati,True,1839.0,4.3,194,S0330,Marketplace Warehouse
+P00984,Electronics,Tablets,Dhrva,False,26309.0,4.0,25,S0250,Seller
+P00985,Home & Kitchen,Storage,Eskora,False,609.0,3.9,161,S0019,Seller
+P00986,Fashion - Women,Kurtas & Suits,Ulalyn,True,499.0,3.8,21,S0325,Seller
+P00987,Footwear,Sandals & Floaters,Aarti,True,469.0,3.6,292,S0178,Seller
+P00988,Home & Kitchen,Lighting,Yavora,False,159.0,3.4,24,S0012,Seller
+P00989,Home & Kitchen,Cookware,Lumtra,False,879.0,4.3,166,S0231,Marketplace Warehouse
+P00990,Beauty & Personal Care,Skincare,Eskix,False,209.0,4.2,84,S0305,Marketplace Warehouse
+P00991,Fashion - Men,Kurtas,Suvora,True,529.0,4.3,85,S0357,Seller
+P00992,Fashion - Men,Jackets,Aarka,True,549.0,4.5,56,S0331,Seller
+P00993,Fashion - Men,Shirts,Iraix,True,629.0,3.3,138,S0387,Marketplace Warehouse
+P00994,Appliances,Irons,Qorina,False,9739.0,4.1,127,S0296,Marketplace Warehouse
+P00995,Books,Self-Help,Zentra,False,599.0,4.1,1110,S0025,Marketplace Warehouse
+P00996,Electronics Accessories,Power Banks,Lumvo,False,809.0,4.2,6185,S0383,Marketplace Warehouse
+P00997,Toys & Baby,Board Games,Novina,False,499.0,3.6,34,S0050,Seller
+P00998,Beauty & Personal Care,Haircare,Novon,False,169.0,4.0,82,S0361,Marketplace Warehouse
+P00999,Home & Kitchen,Storage,Yavva,False,1669.0,4.2,43,S0384,Seller
+P01000,Home & Kitchen,Home Decor,Dhrora,False,269.0,4.3,3391,S0116,Seller
+P01001,Electronics Accessories,Smartwatches,Zentra,False,309.0,3.3,1830,S0179,Seller
+P01002,Electronics Accessories,Earbuds,Novti,False,439.0,4.3,68,S0250,Seller
+P01003,Beauty & Personal Care,Makeup,Eskix,False,609.0,4.6,60,S0100,Seller
+P01004,Mobiles,Feature Phones,Mirva,False,36729.0,4.2,624,S0096,Seller
+P01005,Beauty & Personal Care,Fragrances,Dhrlyn,False,239.0,3.6,214,S0359,Seller
+P01006,Beauty & Personal Care,Fragrances,Tejora,False,429.0,4.0,86,S0251,Marketplace Warehouse
+P01007,Grocery,Staples,Yavina,False,129.0,4.3,511,S0007,Seller
+P01008,Books,Fiction,Suvix,False,199.0,3.2,33,S0090,Marketplace Warehouse
+P01009,Fashion - Men,T-Shirts,Novon,True,319.0,4.3,184,S0374,Seller
+P01010,Beauty & Personal Care,Fragrances,Dhrora,False,769.0,3.5,299,S0350,Seller
+P01011,Beauty & Personal Care,Fragrances,Tejka,False,319.0,3.8,192,S0374,Seller
+P01012,Electronics,Tablets,Novora,False,8159.0,4.6,13,S0350,Seller
+P01013,Home & Kitchen,Home Decor,Dhrva,False,959.0,3.6,54,S0358,Marketplace Warehouse
+P01014,Beauty & Personal Care,Grooming,Velina,False,299.0,4.2,179,S0281,Seller
+P01015,Footwear,Heels,Prati,True,2289.0,4.3,2887,S0206,Marketplace Warehouse
+P01016,Fashion - Women,Jeans,Ulaon,True,2159.0,3.9,39,S0062,Marketplace Warehouse
+P01017,Footwear,Formal Shoes,Zenina,True,479.0,4.0,847,S0373,Seller
+P01018,Home & Kitchen,Home Decor,Lumon,False,639.0,3.4,12617,S0023,Seller
+P01019,Fashion - Women,Tops & T-Shirts,Qorva,True,569.0,3.9,822,S0269,Marketplace Warehouse
+P01020,Beauty & Personal Care,Grooming,Kriex,False,149.0,3.5,83,S0019,Seller
+P01021,Footwear,Heels,Bhaora,True,559.0,4.1,83,S0355,Seller
+P01022,Fashion - Men,Trousers,Bhaex,True,1209.0,4.1,46,S0360,Marketplace Warehouse
+P01023,Sports & Fitness,Fitness Equipment,Velora,True,659.0,3.7,112,S0326,Seller
+P01024,Fashion - Men,Jeans,Aarvo,True,779.0,3.7,197,S0359,Seller
+P01025,Electronics,Cameras,Mirka,False,29329.0,4.2,284,S0203,Seller
+P01026,Sports & Fitness,Yoga,Tejora,True,1149.0,3.9,52,S0028,Marketplace Warehouse
+P01027,Grocery,Staples,Pravo,False,839.0,4.4,1120,S0147,Marketplace Warehouse
+P01028,Home & Kitchen,Kitchen Tools,Ulaora,False,759.0,4.0,86,S0333,Seller
+P01029,Fashion - Women,Jeans,Praon,True,849.0,4.4,447,S0054,Seller
+P01030,Books,Self-Help,Aarora,False,419.0,3.7,353,S0029,Seller
+P01031,Electronics Accessories,Power Banks,Ulaix,False,559.0,3.7,290,S0248,Marketplace Warehouse
+P01032,Home & Kitchen,Home Decor,Lumti,False,1039.0,4.4,142,S0031,Marketplace Warehouse
+P01033,Fashion - Men,Kurtas,Suvora,True,1479.0,4.4,429,S0317,Seller
+P01034,Home & Kitchen,Storage,Tejora,False,899.0,4.1,419,S0180,Seller
+P01035,Footwear,Casual Shoes,Prava,True,849.0,4.5,644,S0050,Seller
+P01036,Footwear,Formal Shoes,Miron,True,4189.0,4.5,33,S0047,Seller
+P01037,Mobiles,Smartphones,Novti,False,16579.0,4.0,55,S0288,Seller
+P01038,Footwear,Sandals & Floaters,Iraex,True,2109.0,4.1,39,S0036,Marketplace Warehouse
+P01039,Home & Kitchen,Kitchen Tools,Oriva,False,1149.0,3.9,9,S0325,Seller
+P01040,Electronics,Laptops,Dhrora,False,66319.0,4.5,269,S0054,Seller
+P01041,Books,Children,Oriva,False,529.0,3.4,105,S0224,Seller
+P01042,Home & Kitchen,Home Decor,Yavti,False,419.0,3.8,49,S0351,Marketplace Warehouse
+P01043,Books,Self-Help,Krivo,False,459.0,3.7,128,S0172,Seller
+P01044,Fashion - Women,Kurtas & Suits,Zentra,True,619.0,4.3,384,S0187,Marketplace Warehouse
+P01045,Grocery,Household,Dhrva,False,129.0,4.3,537,S0132,Seller
+P01046,Fashion - Men,Kurtas,Mirvo,True,1489.0,4.0,152,S0281,Seller
+P01047,Fashion - Women,Ethnic Sets,Dhrlyn,True,999.0,3.4,25,S0135,Seller
+P01048,Footwear,Heels,Tejex,True,1189.0,4.1,118,S0336,Marketplace Warehouse
+P01049,Books,Self-Help,Zenti,False,309.0,4.4,52,S0060,Marketplace Warehouse
+P01050,Sports & Fitness,Fitness Equipment,Miron,True,339.0,3.5,65,S0194,Marketplace Warehouse
+P01051,Appliances,Fans,Zenina,False,4689.0,4.3,738,S0141,Seller
+P01052,Grocery,Beverages,Novva,False,229.0,4.2,47,S0315,Seller
+P01053,Fashion - Men,Shirts,Tejvo,True,969.0,4.3,148,S0070,Marketplace Warehouse
+P01054,Footwear,Heels,Zenora,True,1049.0,4.8,1263,S0159,Seller
+P01055,Fashion - Men,Shirts,Mirka,True,1329.0,4.0,1214,S0223,Seller
+P01056,Beauty & Personal Care,Makeup,Prava,False,349.0,4.7,435,S0041,Seller
+P01057,Home & Kitchen,Storage,Aarka,False,1129.0,4.2,1241,S0290,Marketplace Warehouse
+P01058,Fashion - Women,Kurtas & Suits,Ulaon,True,889.0,4.2,273,S0267,Seller
+P01059,Fashion - Women,Dresses,Suvka,True,1819.0,3.7,253,S0045,Marketplace Warehouse
+P01060,Fashion - Women,Ethnic Sets,Qorex,True,299.0,4.2,135,S0286,Seller
+P01061,Mobiles,Smartphones,Tejlyn,False,7629.0,3.6,16,S0060,Marketplace Warehouse
+P01062,Footwear,Sandals & Floaters,Suvex,True,979.0,3.6,61,S0294,Seller
+P01063,Books,Self-Help,Suvtra,False,559.0,4.1,315,S0204,Marketplace Warehouse
+P01064,Grocery,Beverages,Orilyn,False,179.0,4.2,161,S0227,Seller
+P01065,Grocery,Household,Velon,False,579.0,4.2,137,S0003,Seller
+P01066,Fashion - Men,Jackets,Mirina,True,1259.0,4.2,132,S0128,Marketplace Warehouse
+P01067,Footwear,Sports Shoes,Krivo,True,1199.0,4.3,304,S0280,Seller
+P01068,Home & Kitchen,Cookware,Yavina,False,549.0,3.7,14,S0390,Seller
+P01069,Fashion - Women,Dresses,Novora,True,2419.0,4.3,54,S0391,Marketplace Warehouse
+P01070,Electronics Accessories,Headphones,Bhati,False,1659.0,3.7,571,S0129,Marketplace Warehouse
+P01071,Fashion - Men,Kurtas,Velva,True,659.0,4.0,42,S0086,Marketplace Warehouse
+P01072,Fashion - Women,Dresses,Iraex,True,569.0,4.4,41,S0098,Seller
+P01073,Electronics,Televisions,Lumtra,False,59009.0,3.6,308,S0251,Marketplace Warehouse
+P01074,Toys & Baby,Board Games,Iraka,False,369.0,3.9,56,S0192,Seller
+P01075,Beauty & Personal Care,Grooming,Tejti,False,189.0,3.7,739,S0326,Seller
+P01076,Fashion - Men,Trousers,Dhrlyn,True,1359.0,4.3,679,S0217,Marketplace Warehouse
+P01077,Electronics Accessories,Phone Cases,Novvo,False,1119.0,3.8,693,S0335,Marketplace Warehouse
+P01078,Home & Kitchen,Lighting,Kritra,False,129.0,4.7,207,S0278,Seller
+P01079,Grocery,Beverages,Eskon,False,119.0,4.0,76,S0118,Marketplace Warehouse
+P01080,Home & Kitchen,Lighting,Tejon,False,779.0,4.1,112,S0327,Marketplace Warehouse
+P01081,Fashion - Women,Kurtas & Suits,Mirex,True,1319.0,4.4,65,S0161,Marketplace Warehouse
+P01082,Fashion - Men,Kurtas,Lumka,True,609.0,4.0,30,S0368,Marketplace Warehouse
+P01083,Fashion - Men,Shirts,Lumka,True,1109.0,3.6,15,S0178,Seller
+P01084,Fashion - Women,Sarees,Kriix,True,919.0,3.9,88,S0327,Marketplace Warehouse
+P01085,Fashion - Women,Tops & T-Shirts,Lumka,True,949.0,3.7,957,S0228,Seller
+P01086,Electronics Accessories,Phone Cases,Yavora,False,749.0,4.5,39,S0333,Seller
+P01087,Books,Academic,Pralyn,False,759.0,4.9,437,S0146,Seller
+P01088,Electronics Accessories,Smartwatches,Kriva,False,609.0,3.7,240,S0187,Marketplace Warehouse
+P01089,Electronics Accessories,Headphones,Zentra,False,559.0,4.2,60,S0035,Seller
+P01090,Fashion - Women,Sarees,Praka,True,629.0,4.1,439,S0013,Seller
+P01091,Footwear,Heels,Kriina,True,1679.0,4.0,20,S0356,Marketplace Warehouse
+P01092,Appliances,Water Purifiers,Zenti,False,859.0,3.4,19,S0105,Seller
+P01093,Beauty & Personal Care,Grooming,Yavva,False,269.0,4.1,10,S0231,Marketplace Warehouse
+P01094,Fashion - Men,Shirts,Kriva,True,1079.0,4.6,982,S0024,Marketplace Warehouse
+P01095,Mobiles,Smartphones,Velti,False,24829.0,3.9,176,S0220,Marketplace Warehouse
+P01096,Toys & Baby,Baby Care,Velora,False,389.0,3.7,708,S0017,Seller
+P01097,Toys & Baby,Toys,Orivo,False,1659.0,4.0,227,S0130,Marketplace Warehouse
+P01098,Beauty & Personal Care,Grooming,Tejtra,False,429.0,3.3,304,S0249,Marketplace Warehouse
+P01099,Mobiles,Smartphones,Oritra,False,14429.0,4.4,484,S0293,Seller
+P01100,Fashion - Women,Tops & T-Shirts,Suvora,True,1409.0,3.3,180,S0224,Seller
+P01101,Footwear,Formal Shoes,Ulaina,True,1059.0,4.1,381,S0299,Seller
+P01102,Beauty & Personal Care,Haircare,Kriina,False,839.0,4.3,131,S0290,Marketplace Warehouse
+P01103,Toys & Baby,Toys,Tejvo,False,719.0,4.1,295,S0320,Marketplace Warehouse
+P01104,Footwear,Casual Shoes,Vellyn,True,769.0,3.0,30,S0055,Seller
+P01105,Home & Kitchen,Storage,Tejix,False,389.0,4.4,342,S0379,Seller
+P01106,Footwear,Casual Shoes,Bhava,True,759.0,3.7,96,S0063,Seller
+P01107,Sports & Fitness,Cycling,Aarina,True,3359.0,4.1,64,S0097,Seller
+P01108,Home & Kitchen,Kitchen Tools,Ulaix,False,1389.0,3.8,188,S0231,Marketplace Warehouse
+P01109,Electronics Accessories,Headphones,Qoron,False,1469.0,3.7,279,S0308,Seller
+P01110,Home & Kitchen,Kitchen Tools,Lumtra,False,679.0,4.3,31,S0126,Marketplace Warehouse
+P01111,Fashion - Men,Shirts,Qortra,True,1869.0,4.3,246,S0090,Marketplace Warehouse
+P01112,Home & Kitchen,Lighting,Ulalyn,False,1049.0,3.9,7,S0196,Seller
+P01113,Fashion - Men,Trousers,Yavon,True,1119.0,4.1,7,S0110,Seller
+P01114,Fashion - Men,Jeans,Ulaon,True,1129.0,4.5,63,S0328,Marketplace Warehouse
+P01115,Home & Kitchen,Storage,Bhaix,False,229.0,3.8,46,S0227,Seller
+P01116,Electronics Accessories,Headphones,Bhalyn,False,549.0,4.6,258,S0132,Seller
+P01117,Electronics Accessories,Earbuds,Kriex,False,2099.0,3.9,654,S0265,Marketplace Warehouse
+P01118,Fashion - Men,Shirts,Lumora,True,779.0,4.7,510,S0296,Marketplace Warehouse
+P01119,Fashion - Men,Trousers,Yavlyn,True,1559.0,3.5,240,S0065,Marketplace Warehouse
+P01120,Electronics Accessories,Earbuds,Suvtra,False,1309.0,4.0,617,S0124,Seller
+P01121,Books,Fiction,Yavvo,False,409.0,3.4,35,S0195,Marketplace Warehouse
+P01122,Home & Kitchen,Home Decor,Praon,False,1259.0,4.0,265,S0075,Marketplace Warehouse
+P01123,Fashion - Women,Tops & T-Shirts,Iraon,True,1829.0,3.9,600,S0146,Seller
+P01124,Footwear,Heels,Eskora,True,2829.0,3.4,1655,S0329,Marketplace Warehouse
+P01125,Fashion - Women,Kurtas & Suits,Ulaix,True,569.0,4.1,1828,S0020,Seller
+P01126,Home & Kitchen,Home Decor,Novvo,False,1979.0,4.3,461,S0332,Seller
+P01127,Grocery,Household,Mirka,False,709.0,3.6,211,S0382,Seller
+P01128,Grocery,Staples,Zenina,False,189.0,4.1,36,S0297,Seller
+P01129,Beauty & Personal Care,Grooming,Velva,False,429.0,3.8,1532,S0195,Marketplace Warehouse
+P01130,Fashion - Men,Kurtas,Praina,True,279.0,3.6,2884,S0001,Marketplace Warehouse
+P01131,Grocery,Beverages,Aarina,False,329.0,3.5,441,S0373,Seller
+P01132,Fashion - Women,Ethnic Sets,Aarora,True,1679.0,4.1,1334,S0041,Seller
+P01133,Footwear,Casual Shoes,Bhati,True,899.0,4.2,65,S0283,Seller
+P01134,Electronics,Televisions,Mirora,False,104679.0,3.6,50,S0025,Marketplace Warehouse
+P01135,Beauty & Personal Care,Haircare,Ulati,False,429.0,4.2,327,S0274,Marketplace Warehouse
+P01136,Electronics,Laptops,Ulaix,False,12989.0,4.7,69,S0397,Marketplace Warehouse
+P01137,Fashion - Men,Jackets,Mirora,True,1129.0,4.0,19,S0187,Marketplace Warehouse
+P01138,Toys & Baby,Board Games,Ulaora,False,379.0,4.5,695,S0217,Marketplace Warehouse
+P01139,Beauty & Personal Care,Makeup,Aarti,False,499.0,4.2,384,S0072,Seller
+P01140,Beauty & Personal Care,Grooming,Qorex,False,559.0,3.9,83,S0260,Marketplace Warehouse
+P01141,Electronics Accessories,Chargers & Cables,Tejva,False,379.0,4.2,59,S0058,Marketplace Warehouse
+P01142,Fashion - Women,Ethnic Sets,Zenora,True,759.0,4.1,1154,S0017,Seller
+P01143,Books,Exam Prep,Qorora,False,549.0,4.8,399,S0319,Seller
+P01144,Fashion - Women,Jeans,Tejora,True,969.0,4.1,216,S0022,Marketplace Warehouse
+P01145,Fashion - Women,Dresses,Mirora,True,529.0,4.2,10,S0220,Marketplace Warehouse
+P01146,Fashion - Women,Kurtas & Suits,Krilyn,True,1319.0,3.9,302,S0052,Seller
+P01147,Fashion - Women,Dresses,Mirora,True,1899.0,4.5,40,S0069,Seller
+P01148,Fashion - Men,Trousers,Novora,True,1719.0,4.2,427,S0161,Marketplace Warehouse
+P01149,Electronics Accessories,Smartwatches,Lumti,False,1639.0,4.2,346,S0133,Marketplace Warehouse
+P01150,Electronics Accessories,Power Banks,Bhatra,False,889.0,4.1,1909,S0279,Marketplace Warehouse
+P01151,Grocery,Staples,Suvex,False,239.0,4.5,642,S0369,Marketplace Warehouse
+P01152,Beauty & Personal Care,Makeup,Qorina,False,779.0,4.2,255,S0016,Seller
+P01153,Electronics Accessories,Earbuds,Bhava,False,1149.0,4.0,300,S0222,Marketplace Warehouse
+P01154,Grocery,Household,Tejix,False,459.0,3.8,51,S0251,Marketplace Warehouse
+P01155,Footwear,Casual Shoes,Zenon,True,1569.0,3.5,262,S0079,Marketplace Warehouse
+P01156,Fashion - Women,Kurtas & Suits,Qorora,True,529.0,4.0,93,S0049,Seller
+P01157,Home & Kitchen,Kitchen Tools,Tejina,False,929.0,4.2,36,S0140,Seller
+P01158,Fashion - Men,Kurtas,Oriix,True,1189.0,4.3,168,S0129,Marketplace Warehouse
+P01159,Beauty & Personal Care,Grooming,Iraina,False,609.0,4.2,72,S0014,Seller
+P01160,Fashion - Women,Kurtas & Suits,Zenora,True,339.0,3.6,54,S0154,Marketplace Warehouse
+P01161,Beauty & Personal Care,Skincare,Aarora,False,109.0,4.0,123,S0349,Seller
+P01162,Electronics Accessories,Earbuds,Kriix,False,1139.0,3.6,2079,S0060,Marketplace Warehouse
+P01163,Beauty & Personal Care,Makeup,Bhaix,False,299.0,4.3,2012,S0110,Seller
+P01164,Fashion - Men,Trousers,Oriva,True,679.0,3.8,173,S0398,Seller
+P01165,Home & Kitchen,Bedsheets,Orivo,False,1099.0,4.1,754,S0261,Seller
+P01166,Mobiles,Smartphones,Dhrti,False,15159.0,3.6,12,S0354,Seller
+P01167,Home & Kitchen,Kitchen Tools,Velti,False,449.0,3.7,11,S0144,Seller
+P01168,Electronics Accessories,Earbuds,Velex,False,389.0,3.9,32,S0032,Marketplace Warehouse
+P01169,Mobiles,Feature Phones,Velti,False,15779.0,4.4,57,S0315,Seller
+P01170,Electronics Accessories,Chargers & Cables,Kriina,False,459.0,4.1,86,S0379,Seller
+P01171,Home & Kitchen,Bedsheets,Suvlyn,False,489.0,3.6,245,S0066,Seller
+P01172,Toys & Baby,School Supplies,Aarlyn,False,309.0,3.7,139,S0298,Seller
+P01173,Books,Children,Yavti,False,499.0,3.9,165,S0051,Seller
+P01174,Fashion - Men,Shirts,Qorex,True,1039.0,3.6,288,S0144,Seller
+P01175,Appliances,Water Purifiers,Tejlyn,False,1749.0,4.2,414,S0299,Seller
+P01176,Footwear,Formal Shoes,Suvtra,True,989.0,3.9,57,S0295,Seller
+P01177,Fashion - Women,Tops & T-Shirts,Praora,True,979.0,4.4,388,S0036,Marketplace Warehouse
+P01178,Books,Academic,Eskora,False,129.0,3.6,419,S0364,Marketplace Warehouse
+P01179,Footwear,Heels,Lumex,True,1649.0,3.9,190,S0096,Seller
+P01180,Appliances,Washing Machines,Veltra,False,5369.0,3.5,119,S0304,Seller
+P01181,Toys & Baby,Board Games,Oriva,False,359.0,3.9,29,S0366,Marketplace Warehouse
+P01182,Appliances,Fans,Ulaex,False,4169.0,4.7,110,S0382,Seller
+P01183,Books,Children,Lumon,False,1029.0,4.3,44,S0352,Seller
+P01184,Fashion - Women,Tops & T-Shirts,Novvo,True,1089.0,3.6,64,S0057,Seller
+P01185,Fashion - Men,Jeans,Qortra,True,579.0,3.7,261,S0075,Marketplace Warehouse
+P01186,Home & Kitchen,Cookware,Oriva,False,1379.0,3.3,16,S0149,Seller
+P01187,Home & Kitchen,Home Decor,Aaron,False,479.0,4.7,1809,S0232,Marketplace Warehouse
+P01188,Mobiles,Feature Phones,Esktra,False,21939.0,3.3,29,S0053,Seller
+P01189,Books,Children,Zenon,False,259.0,3.8,138,S0281,Seller
+P01190,Sports & Fitness,Cycling,Zenora,True,869.0,3.5,63,S0383,Marketplace Warehouse
+P01191,Books,Self-Help,Krivo,False,519.0,3.5,85,S0001,Marketplace Warehouse
+P01192,Beauty & Personal Care,Fragrances,Orilyn,False,349.0,3.8,57,S0223,Seller
+P01193,Fashion - Men,Trousers,Suvlyn,True,619.0,3.8,220,S0369,Marketplace Warehouse
+P01194,Electronics Accessories,Phone Cases,Yavtra,False,2169.0,4.7,6,S0182,Marketplace Warehouse
+P01195,Fashion - Men,Trousers,Zenon,True,579.0,3.6,111,S0180,Seller
+P01196,Sports & Fitness,Yoga,Dhrvo,True,1529.0,3.8,86,S0112,Seller
+P01197,Fashion - Men,T-Shirts,Mirti,True,739.0,4.0,1596,S0294,Seller
+P01198,Home & Kitchen,Kitchen Tools,Suvlyn,False,329.0,4.0,182,S0391,Marketplace Warehouse
+P01199,Fashion - Women,Jeans,Dhrva,True,309.0,4.0,83,S0372,Seller
+P01200,Home & Kitchen,Kitchen Tools,Zenlyn,False,469.0,3.9,2407,S0336,Marketplace Warehouse
+P01201,Electronics,Cameras,Dhrex,False,51169.0,4.1,69,S0220,Marketplace Warehouse
+P01202,Fashion - Women,Tops & T-Shirts,Eskvo,True,479.0,4.3,56,S0343,Marketplace Warehouse
+P01203,Mobiles,Smartphones,Bhati,False,11749.0,3.2,4523,S0242,Seller
+P01204,Grocery,Staples,Yavka,False,989.0,3.9,41,S0176,Seller
+P01205,Electronics Accessories,Chargers & Cables,Zenti,False,1979.0,4.5,773,S0045,Marketplace Warehouse
+P01206,Fashion - Women,Jeans,Zenon,True,559.0,4.9,345,S0302,Seller
+P01207,Electronics Accessories,Chargers & Cables,Praora,False,1199.0,3.8,262,S0222,Marketplace Warehouse
+P01208,Mobiles,Smartphones,Ulaix,False,17089.0,3.6,59,S0212,Seller
+P01209,Fashion - Men,Jackets,Pratra,True,779.0,4.1,360,S0262,Seller
+P01210,Beauty & Personal Care,Haircare,Suvtra,False,249.0,3.9,81,S0153,Seller
+P01211,Sports & Fitness,Cycling,Oritra,True,839.0,4.0,856,S0089,Marketplace Warehouse
+P01212,Sports & Fitness,Sportswear,Pralyn,True,1989.0,4.4,1684,S0074,Marketplace Warehouse
+P01213,Footwear,Heels,Tejvo,True,829.0,4.0,488,S0188,Seller
+P01214,Fashion - Men,Shirts,Qoron,True,269.0,4.0,358,S0281,Seller
+P01215,Fashion - Men,Jeans,Pralyn,True,2049.0,4.1,914,S0053,Seller
+P01216,Books,Academic,Zenora,False,199.0,4.3,115,S0138,Seller
+P01217,Fashion - Men,T-Shirts,Kriex,True,1069.0,3.8,362,S0062,Marketplace Warehouse
+P01218,Appliances,Water Purifiers,Kritra,False,14049.0,4.2,60,S0038,Seller
+P01219,Beauty & Personal Care,Makeup,Suvora,False,259.0,4.4,19,S0239,Marketplace Warehouse
+P01220,Fashion - Women,Sarees,Irati,True,799.0,4.0,242,S0283,Seller
+P01221,Footwear,Casual Shoes,Velora,True,759.0,4.4,143,S0144,Seller
+P01222,Fashion - Women,Jeans,Vellyn,True,1549.0,4.1,73,S0067,Marketplace Warehouse
+P01223,Electronics Accessories,Chargers & Cables,Aartra,False,5759.0,3.5,198,S0359,Seller
+P01224,Footwear,Sports Shoes,Dhrora,True,2199.0,3.9,78,S0294,Seller
+P01225,Electronics Accessories,Power Banks,Kriora,False,529.0,4.4,114,S0105,Seller
+P01226,Fashion - Women,Kurtas & Suits,Lumora,True,2729.0,4.1,17,S0098,Seller
+P01227,Fashion - Women,Ethnic Sets,Oriti,True,1109.0,3.9,167,S0085,Seller
+P01228,Fashion - Men,Kurtas,Orika,True,589.0,3.6,258,S0205,Seller
+P01229,Fashion - Men,Trousers,Zenora,True,1479.0,4.3,747,S0397,Marketplace Warehouse
+P01230,Electronics Accessories,Phone Cases,Bhaex,False,1529.0,3.8,229,S0088,Marketplace Warehouse
+P01231,Beauty & Personal Care,Haircare,Suvora,False,369.0,4.2,39,S0007,Seller
+P01232,Electronics Accessories,Smartwatches,Zenlyn,False,1259.0,4.2,334,S0302,Seller
+P01233,Toys & Baby,School Supplies,Yavex,False,1229.0,4.6,343,S0118,Marketplace Warehouse
+P01234,Fashion - Men,Shirts,Mirva,True,869.0,4.0,329,S0199,Seller
+P01235,Grocery,Staples,Tejvo,False,319.0,3.7,1525,S0217,Marketplace Warehouse
+P01236,Fashion - Men,T-Shirts,Ulaora,True,569.0,3.8,1162,S0085,Seller
+P01237,Home & Kitchen,Cookware,Ulava,False,689.0,3.9,1053,S0022,Marketplace Warehouse
+P01238,Appliances,Mixer Grinders,Kriti,False,5619.0,4.0,291,S0023,Seller
+P01239,Beauty & Personal Care,Skincare,Bhaora,False,219.0,4.3,156,S0219,Marketplace Warehouse
+P01240,Fashion - Men,Shirts,Mirka,True,309.0,4.3,16,S0098,Seller
+P01241,Mobiles,Smartphones,Velti,False,25589.0,3.9,83,S0060,Marketplace Warehouse
+P01242,Sports & Fitness,Fitness Equipment,Iraora,True,229.0,4.2,38,S0083,Seller
+P01243,Appliances,Fans,Lumora,False,12019.0,3.7,404,S0178,Seller
+P01244,Toys & Baby,Baby Care,Veltra,False,979.0,3.7,65,S0070,Marketplace Warehouse
+P01245,Fashion - Men,Jackets,Ulati,True,649.0,4.3,110,S0345,Marketplace Warehouse
+P01246,Beauty & Personal Care,Grooming,Kriex,False,429.0,4.3,342,S0260,Marketplace Warehouse
+P01247,Mobiles,Feature Phones,Lumti,False,14839.0,4.3,513,S0315,Seller
+P01248,Footwear,Casual Shoes,Suvora,True,1109.0,3.3,27,S0224,Seller
+P01249,Home & Kitchen,Storage,Tejtra,False,209.0,3.8,585,S0358,Marketplace Warehouse
+P01250,Sports & Fitness,Cricket,Irava,True,809.0,4.3,752,S0325,Seller
+P01251,Electronics Accessories,Power Banks,Zenora,False,1499.0,4.4,152,S0048,Marketplace Warehouse
+P01252,Fashion - Men,Trousers,Velon,True,1249.0,3.3,307,S0024,Marketplace Warehouse
+P01253,Fashion - Men,Jeans,Velina,True,509.0,4.0,114,S0317,Seller
+P01254,Appliances,Air Fryers,Dhrtra,False,1429.0,4.5,414,S0283,Seller
+P01255,Footwear,Sports Shoes,Mirix,True,2179.0,4.4,130,S0081,Seller
+P01256,Mobiles,Smartphones,Bhaka,False,25599.0,4.6,55,S0039,Seller
+P01257,Sports & Fitness,Yoga,Yavka,True,1219.0,4.1,57,S0323,Seller
+P01258,Fashion - Women,Tops & T-Shirts,Tejora,True,559.0,4.4,730,S0222,Marketplace Warehouse
+P01259,Fashion - Women,Ethnic Sets,Ulaka,True,1109.0,4.2,29,S0151,Seller
+P01260,Electronics,Televisions,Praix,False,44549.0,4.5,180,S0081,Seller
+P01261,Footwear,Sports Shoes,Mirvo,True,2969.0,3.5,85,S0073,Marketplace Warehouse
+P01262,Sports & Fitness,Yoga,Yavtra,True,2459.0,3.6,336,S0203,Seller
+P01263,Appliances,Fans,Qorora,False,1419.0,4.0,706,S0163,Seller
+P01264,Sports & Fitness,Yoga,Orivo,True,719.0,3.6,6,S0329,Marketplace Warehouse
+P01265,Beauty & Personal Care,Skincare,Zentra,False,229.0,4.1,33,S0064,Marketplace Warehouse
+P01266,Beauty & Personal Care,Haircare,Prati,False,279.0,3.4,27,S0034,Seller
+P01267,Fashion - Women,Sarees,Aartra,True,909.0,4.1,58,S0102,Marketplace Warehouse
+P01268,Electronics Accessories,Headphones,Yavti,False,269.0,4.2,293,S0367,Marketplace Warehouse
+P01269,Grocery,Snacks,Mirlyn,False,129.0,4.2,34,S0167,Seller
+P01270,Mobiles,Smartphones,Miron,False,19299.0,3.8,1582,S0028,Marketplace Warehouse
+P01271,Fashion - Women,Sarees,Novvo,True,869.0,4.3,109,S0285,Seller
+P01272,Fashion - Women,Tops & T-Shirts,Oriti,True,1029.0,4.3,33,S0096,Seller
+P01273,Fashion - Men,Shirts,Velva,True,1289.0,4.7,555,S0055,Seller
+P01274,Home & Kitchen,Kitchen Tools,Velon,False,729.0,4.5,154,S0174,Marketplace Warehouse
+P01275,Electronics Accessories,Chargers & Cables,Esktra,False,2569.0,4.4,2028,S0254,Seller
+P01276,Toys & Baby,Board Games,Dhrora,False,1049.0,4.2,70,S0172,Seller
+P01277,Fashion - Men,Kurtas,Qorex,True,1429.0,3.7,10,S0330,Marketplace Warehouse
+P01278,Electronics Accessories,Headphones,Aarka,False,709.0,3.8,24,S0351,Marketplace Warehouse
+P01279,Electronics Accessories,Smartwatches,Iralyn,False,319.0,4.9,83,S0141,Seller
+P01280,Beauty & Personal Care,Makeup,Mirora,False,239.0,3.4,489,S0216,Seller
+P01281,Footwear,Formal Shoes,Iratra,True,1369.0,4.1,701,S0167,Seller
+P01282,Mobiles,Smartphones,Tejvo,False,9819.0,4.0,478,S0142,Seller
+P01283,Electronics Accessories,Phone Cases,Qortra,False,3499.0,4.3,46,S0254,Seller
+P01284,Footwear,Sports Shoes,Aarora,True,1049.0,4.2,75,S0368,Marketplace Warehouse
+P01285,Beauty & Personal Care,Grooming,Tejtra,False,279.0,4.0,77,S0207,Marketplace Warehouse
+P01286,Home & Kitchen,Cookware,Novon,False,2799.0,3.3,124,S0153,Seller
+P01287,Fashion - Men,Trousers,Iravo,True,579.0,4.5,20,S0382,Seller
+P01288,Fashion - Women,Sarees,Praon,True,879.0,3.7,1392,S0227,Seller
+P01289,Mobiles,Smartphones,Suvon,False,39819.0,4.1,163,S0399,Seller
+P01290,Home & Kitchen,Home Decor,Ulaix,False,289.0,4.1,39,S0115,Marketplace Warehouse
+P01291,Electronics,Cameras,Novlyn,False,11849.0,3.9,83,S0240,Seller
+P01292,Electronics Accessories,Smartwatches,Bhaora,False,249.0,3.7,302,S0086,Marketplace Warehouse
+P01293,Beauty & Personal Care,Skincare,Zentra,False,299.0,4.4,16,S0339,Seller
+P01294,Fashion - Women,Sarees,Tejtra,True,489.0,4.6,1422,S0118,Marketplace Warehouse
+P01295,Footwear,Sandals & Floaters,Oriex,True,1619.0,3.9,80,S0135,Seller
+P01296,Sports & Fitness,Yoga,Bhaina,True,749.0,4.1,394,S0262,Seller
+P01297,Home & Kitchen,Storage,Iraora,False,579.0,4.2,176,S0189,Seller
+P01298,Home & Kitchen,Kitchen Tools,Zenora,False,219.0,4.0,2578,S0194,Marketplace Warehouse
+P01299,Fashion - Men,Jeans,Bhati,True,399.0,3.9,512,S0229,Seller
+P01300,Fashion - Women,Sarees,Suvlyn,True,399.0,3.8,185,S0365,Marketplace Warehouse
+P01301,Home & Kitchen,Kitchen Tools,Tejix,False,1259.0,4.3,336,S0376,Seller
+P01302,Footwear,Sports Shoes,Veltra,True,479.0,4.0,299,S0249,Marketplace Warehouse
+P01303,Grocery,Snacks,Suvtra,False,459.0,4.1,53,S0062,Marketplace Warehouse
+P01304,Fashion - Men,Jackets,Qorora,True,1619.0,4.7,208,S0187,Marketplace Warehouse
+P01305,Sports & Fitness,Yoga,Prati,True,519.0,3.4,1269,S0253,Seller
+P01306,Electronics Accessories,Power Banks,Kriti,False,1109.0,4.1,222,S0147,Marketplace Warehouse
+P01307,Electronics,Cameras,Pratra,False,24879.0,4.3,419,S0295,Seller
+P01308,Fashion - Men,T-Shirts,Eskva,True,1689.0,4.4,79,S0171,Seller
+P01309,Mobiles,Smartphones,Oriina,False,15089.0,4.1,23,S0080,Marketplace Warehouse
+P01310,Fashion - Men,Kurtas,Tejka,True,1869.0,4.0,297,S0194,Marketplace Warehouse
+P01312,Electronics Accessories,Power Banks,Kriix,False,559.0,3.8,233,S0069,Seller
+P01313,Fashion - Men,Jeans,Miron,True,1019.0,3.7,11,S0023,Seller
+P01314,Home & Kitchen,Kitchen Tools,Tejora,False,579.0,3.9,356,S0111,Marketplace Warehouse
+P01315,Mobiles,Smartphones,Orion,False,12199.0,4.4,86,S0299,Seller
+P01316,Footwear,Sandals & Floaters,Velti,True,429.0,4.2,295,S0260,Marketplace Warehouse
+P01317,Fashion - Women,Tops & T-Shirts,Novon,True,439.0,3.9,24,S0324,Seller
+P01318,Fashion - Women,Tops & T-Shirts,Velora,True,1089.0,3.7,15,S0347,Seller
+P01319,Home & Kitchen,Home Decor,Yavlyn,False,769.0,4.0,91,S0400,Marketplace Warehouse
+P01320,Sports & Fitness,Cycling,Tejtra,True,999.0,4.5,168,S0267,Seller
+P01321,Toys & Baby,Baby Care,Oriex,False,529.0,4.2,280,S0076,Marketplace Warehouse
+P01322,Beauty & Personal Care,Haircare,Lumix,False,639.0,4.3,360,S0222,Marketplace Warehouse
+P01323,Fashion - Men,Jackets,Velka,True,529.0,4.3,105,S0059,Marketplace Warehouse
+P01324,Grocery,Household,Irati,False,149.0,3.7,53,S0283,Seller
+P01325,Home & Kitchen,Home Decor,Suvora,False,949.0,4.1,286,S0328,Marketplace Warehouse
+P01326,Home & Kitchen,Bedsheets,Oriora,False,659.0,4.0,306,S0151,Seller
+P01327,Electronics Accessories,Power Banks,Iraora,False,939.0,3.6,219,S0366,Marketplace Warehouse
+P01328,Home & Kitchen,Cookware,Bhaix,False,359.0,3.5,25,S0169,Marketplace Warehouse
+P01329,Beauty & Personal Care,Fragrances,Praora,False,229.0,4.3,127,S0280,Seller
+P01330,Footwear,Formal Shoes,Praora,True,1429.0,4.4,114,S0109,Seller
+P01331,Fashion - Women,Jeans,Zenix,True,1249.0,4.0,133,S0271,Seller
+P01332,Appliances,Water Purifiers,Yavka,False,4759.0,3.9,198,S0041,Seller
+P01333,Beauty & Personal Care,Skincare,Suvora,False,209.0,3.2,186,S0374,Seller
+P01334,Home & Kitchen,Kitchen Tools,Yavon,False,2379.0,3.8,682,S0244,Marketplace Warehouse
+P01335,Books,Self-Help,Novon,False,509.0,4.0,73,S0186,Seller
+P01336,Beauty & Personal Care,Haircare,Dhrlyn,False,499.0,3.9,18,S0230,Marketplace Warehouse
+P01337,Electronics Accessories,Chargers & Cables,Praex,False,629.0,3.1,157,S0134,Marketplace Warehouse
+P01338,Footwear,Heels,Aarora,True,1459.0,3.9,80,S0049,Seller
+P01339,Electronics Accessories,Chargers & Cables,Qorva,False,3789.0,3.9,68,S0211,Seller
+P01340,Beauty & Personal Care,Fragrances,Oriix,False,259.0,4.1,1090,S0090,Marketplace Warehouse
+P01341,Fashion - Men,Trousers,Velina,True,749.0,3.8,57,S0262,Seller
+P01342,Fashion - Women,Ethnic Sets,Krion,True,739.0,4.2,924,S0108,Marketplace Warehouse
+P01343,Fashion - Men,T-Shirts,Bhaka,True,579.0,4.1,174,S0162,Marketplace Warehouse
+P01344,Sports & Fitness,Cricket,Iralyn,True,519.0,4.3,833,S0391,Marketplace Warehouse
+P01345,Grocery,Staples,Iraon,False,199.0,3.9,118,S0385,Marketplace Warehouse
+P01346,Electronics,Cameras,Yavlyn,False,60729.0,4.0,244,S0304,Seller
+P01347,Footwear,Sports Shoes,Mirora,True,1339.0,3.8,14,S0320,Marketplace Warehouse
+P01348,Home & Kitchen,Home Decor,Dhrka,False,669.0,4.5,113,S0004,Marketplace Warehouse
+P01349,Fashion - Women,Sarees,Praka,True,1229.0,4.4,150,S0128,Marketplace Warehouse
+P01350,Fashion - Women,Jeans,Lumix,True,1299.0,4.1,127,S0273,Marketplace Warehouse
+P01351,Footwear,Sandals & Floaters,Krilyn,True,579.0,3.9,161,S0190,Marketplace Warehouse
+P01352,Beauty & Personal Care,Grooming,Yavon,False,859.0,4.0,89,S0239,Marketplace Warehouse
+P01353,Appliances,Fans,Bhatra,False,23759.0,3.9,734,S0257,Marketplace Warehouse
+P01354,Footwear,Sandals & Floaters,Praka,True,399.0,3.9,154,S0005,Marketplace Warehouse
+P01355,Toys & Baby,Toys,Yavora,False,709.0,4.7,24,S0250,Seller
+P01356,Fashion - Men,Trousers,Suvina,True,439.0,4.1,28,S0078,Seller
+P01357,Appliances,Irons,Bhava,False,2259.0,4.4,154,S0118,Marketplace Warehouse
+P01358,Fashion - Women,Sarees,Qoron,True,479.0,4.5,13,S0366,Marketplace Warehouse
+P01359,Fashion - Women,Tops & T-Shirts,Bhaex,True,1259.0,3.6,741,S0149,Seller
+P01360,Fashion - Men,Kurtas,Mirvo,True,419.0,3.7,288,S0335,Marketplace Warehouse
+P01361,Books,Children,Eskix,False,279.0,3.9,721,S0262,Seller
+P01362,Electronics Accessories,Earbuds,Novora,False,1249.0,3.8,348,S0391,Marketplace Warehouse
+P01363,Fashion - Men,T-Shirts,Qorora,True,829.0,4.2,494,S0155,Seller
+P01364,Mobiles,Smartphones,Mirka,False,8209.0,4.2,196,S0006,Seller
+P01365,Fashion - Women,Jeans,Bhaora,True,759.0,4.6,281,S0217,Marketplace Warehouse
+P01366,Fashion - Men,T-Shirts,Velina,True,849.0,3.7,5,S0389,Seller
+P01367,Footwear,Formal Shoes,Eskva,True,689.0,3.6,74,S0380,Marketplace Warehouse
+P01368,Grocery,Snacks,Pravo,False,379.0,4.2,34,S0047,Seller
+P01369,Appliances,Irons,Oriina,False,3199.0,4.1,646,S0300,Seller
+P01370,Sports & Fitness,Sportswear,Lumka,True,469.0,3.8,599,S0303,Marketplace Warehouse
+P01371,Fashion - Men,Jackets,Dhrina,True,1739.0,4.2,93,S0316,Seller
+P01372,Books,Fiction,Praora,False,469.0,4.3,746,S0369,Marketplace Warehouse
+P01373,Mobiles,Feature Phones,Velka,False,21709.0,3.8,97,S0218,Seller
+P01374,Home & Kitchen,Home Decor,Iraora,False,1019.0,4.1,759,S0102,Marketplace Warehouse
+P01375,Sports & Fitness,Cycling,Kriina,True,319.0,3.2,360,S0313,Marketplace Warehouse
+P01376,Sports & Fitness,Yoga,Zenex,True,489.0,4.5,457,S0099,Marketplace Warehouse
+P01377,Beauty & Personal Care,Haircare,Krion,False,369.0,4.0,25,S0257,Marketplace Warehouse
+P01378,Appliances,Air Fryers,Eskti,False,7519.0,4.0,77,S0315,Seller
+P01379,Appliances,Washing Machines,Bhalyn,False,3119.0,3.9,102,S0182,Marketplace Warehouse
+P01380,Fashion - Women,Tops & T-Shirts,Mirva,True,399.0,4.1,161,S0088,Marketplace Warehouse
+P01381,Electronics Accessories,Smartwatches,Praora,False,2109.0,4.0,478,S0329,Marketplace Warehouse
+P01382,Fashion - Women,Jeans,Mirka,True,1129.0,4.4,1668,S0234,Seller
+P01383,Mobiles,Smartphones,Velva,False,12409.0,4.8,123,S0062,Marketplace Warehouse
+P01384,Appliances,Irons,Suvora,False,1119.0,3.8,56,S0385,Marketplace Warehouse
+P01385,Electronics Accessories,Smartwatches,Pravo,False,639.0,4.1,57,S0310,Seller
+P01386,Home & Kitchen,Home Decor,Praora,False,469.0,4.5,33,S0065,Marketplace Warehouse
+P01387,Home & Kitchen,Kitchen Tools,Qorti,False,549.0,4.2,544,S0044,Seller
+P01388,Footwear,Sports Shoes,Bhaex,True,1429.0,3.8,34,S0353,Seller
+P01389,Beauty & Personal Care,Fragrances,Ulaon,False,449.0,3.9,45,S0012,Seller
+P01390,Appliances,Fans,Lumina,False,15679.0,3.7,80,S0228,Seller
+P01391,Mobiles,Feature Phones,Kriex,False,14409.0,4.5,26,S0176,Seller
+P01392,Mobiles,Feature Phones,Novina,False,39159.0,3.8,893,S0350,Seller
+P01393,Home & Kitchen,Home Decor,Velina,False,259.0,3.9,240,S0110,Seller
+P01394,Footwear,Casual Shoes,Suvina,True,4389.0,3.4,293,S0197,Seller
+P01395,Home & Kitchen,Home Decor,Yavora,False,719.0,4.3,49,S0020,Seller
+P01396,Sports & Fitness,Sportswear,Aarix,True,619.0,3.6,667,S0071,Seller
+P01397,Toys & Baby,Toys,Zentra,False,379.0,3.5,12,S0359,Seller
+P01398,Fashion - Women,Ethnic Sets,Aarva,True,589.0,3.5,556,S0319,Seller
+P01399,Mobiles,Smartphones,Aarex,False,18149.0,4.2,25,S0114,Marketplace Warehouse
+P01400,Fashion - Women,Sarees,Aarora,True,1109.0,3.9,203,S0214,Marketplace Warehouse
+P01401,Books,Exam Prep,Eskora,False,439.0,4.0,199,S0332,Seller
+P01402,Fashion - Women,Jeans,Orivo,True,2059.0,4.2,444,S0127,Seller
+P01403,Beauty & Personal Care,Grooming,Orion,False,439.0,3.6,148,S0233,Seller
+P01404,Fashion - Women,Jeans,Dhrex,True,379.0,3.9,106,S0102,Marketplace Warehouse
+P01405,Home & Kitchen,Bedsheets,Aartra,False,949.0,4.2,87,S0367,Marketplace Warehouse
+P01406,Beauty & Personal Care,Fragrances,Ulaina,False,449.0,4.1,279,S0161,Marketplace Warehouse
+P01407,Home & Kitchen,Cookware,Mirlyn,False,259.0,4.3,262,S0367,Marketplace Warehouse
+P01408,Mobiles,Smartphones,Miron,False,4639.0,3.7,134,S0048,Marketplace Warehouse
+P01409,Home & Kitchen,Storage,Mirora,False,439.0,4.9,139,S0059,Marketplace Warehouse
+P01410,Fashion - Women,Kurtas & Suits,Dhrti,True,1119.0,4.1,590,S0389,Seller
+P01411,Footwear,Heels,Qorka,True,789.0,4.0,445,S0139,Marketplace Warehouse
+P01412,Beauty & Personal Care,Skincare,Iraex,False,169.0,3.7,144,S0187,Marketplace Warehouse
+P01413,Electronics,Laptops,Ulatra,False,66279.0,4.5,21,S0048,Marketplace Warehouse
+P01414,Home & Kitchen,Home Decor,Dhrora,False,929.0,4.3,257,S0220,Marketplace Warehouse
+P01415,Mobiles,Feature Phones,Dhrora,False,8419.0,4.1,32,S0198,Marketplace Warehouse
+P01416,Fashion - Women,Tops & T-Shirts,Velva,True,369.0,4.2,1179,S0169,Marketplace Warehouse
+P01417,Fashion - Women,Jeans,Orion,True,1009.0,4.3,26,S0333,Seller
+P01418,Fashion - Women,Sarees,Dhrka,True,929.0,4.4,27,S0126,Marketplace Warehouse
+P01419,Fashion - Women,Kurtas & Suits,Prava,True,479.0,3.9,47,S0140,Seller
+P01420,Electronics Accessories,Phone Cases,Dhrtra,False,1129.0,3.6,31,S0122,Marketplace Warehouse
+P01421,Grocery,Beverages,Oriti,False,339.0,4.1,10,S0393,Seller
+P01422,Fashion - Men,T-Shirts,Velva,True,499.0,4.0,34,S0299,Seller
+P01423,Home & Kitchen,Storage,Yavon,False,2509.0,3.9,165,S0380,Marketplace Warehouse
+P01424,Fashion - Women,Dresses,Eskka,True,589.0,4.0,389,S0188,Seller
+P01425,Toys & Baby,Board Games,Aarvo,False,519.0,4.4,236,S0093,Marketplace Warehouse
+P01426,Fashion - Women,Dresses,Qorina,True,709.0,4.1,129,S0122,Marketplace Warehouse
+P01427,Footwear,Heels,Qorlyn,True,3259.0,4.6,217,S0356,Marketplace Warehouse
+P01428,Fashion - Men,T-Shirts,Ulati,True,1299.0,3.5,24,S0044,Seller
+P01429,Fashion - Men,Jeans,Eskex,True,1079.0,4.2,43,S0035,Seller
+P01430,Electronics Accessories,Power Banks,Qorlyn,False,1959.0,4.3,8,S0338,Seller
+P01431,Electronics Accessories,Chargers & Cables,Oriora,False,859.0,3.7,999,S0014,Seller
+P01432,Books,Exam Prep,Zenlyn,False,359.0,3.9,13,S0223,Seller
+P01433,Home & Kitchen,Lighting,Suvtra,False,2349.0,4.1,101,S0286,Seller
+P01434,Electronics Accessories,Power Banks,Mirora,False,1189.0,4.5,283,S0136,Seller
+P01435,Fashion - Women,Dresses,Velex,True,809.0,4.1,419,S0114,Marketplace Warehouse
+P01436,Grocery,Staples,Tejora,False,519.0,3.7,92,S0167,Seller
+P01437,Books,Self-Help,Suvtra,False,639.0,4.0,476,S0081,Seller
+P01438,Sports & Fitness,Yoga,Tejora,True,619.0,4.4,374,S0365,Marketplace Warehouse
+P01439,Sports & Fitness,Cricket,Ulaex,True,409.0,4.1,1245,S0340,Marketplace Warehouse
+P01440,Books,Exam Prep,Esklyn,False,299.0,3.6,148,S0178,Seller
+P01441,Toys & Baby,Board Games,Bhalyn,False,349.0,3.8,258,S0056,Marketplace Warehouse
+P01442,Mobiles,Feature Phones,Mirora,False,7929.0,4.4,65,S0392,Marketplace Warehouse
+P01443,Beauty & Personal Care,Grooming,Dhrix,False,479.0,3.7,35,S0027,Marketplace Warehouse
+P01444,Fashion - Men,Trousers,Novora,True,559.0,4.1,33,S0116,Seller
+P01445,Beauty & Personal Care,Haircare,Aarlyn,False,819.0,4.4,25,S0276,Seller
+P01446,Fashion - Men,Shirts,Bhava,True,1329.0,3.7,362,S0217,Marketplace Warehouse
+P01447,Beauty & Personal Care,Haircare,Eskina,False,429.0,4.0,197,S0360,Marketplace Warehouse
+P01448,Fashion - Men,Trousers,Mirora,True,1419.0,4.2,535,S0078,Seller
+P01449,Beauty & Personal Care,Haircare,Kriva,False,359.0,4.1,90,S0189,Seller
+P01450,Electronics Accessories,Phone Cases,Lumina,False,539.0,4.9,23,S0316,Seller
+P01451,Fashion - Women,Kurtas & Suits,Zenora,True,599.0,3.8,188,S0003,Seller
+P01452,Footwear,Sports Shoes,Krilyn,True,1239.0,4.6,289,S0033,Marketplace Warehouse
+P01453,Fashion - Women,Dresses,Novlyn,True,619.0,3.9,373,S0203,Seller
+P01454,Footwear,Sports Shoes,Suvvo,True,2509.0,4.3,500,S0235,Seller
+P01455,Footwear,Casual Shoes,Dhrex,True,459.0,4.1,384,S0072,Seller
+P01456,Mobiles,Smartphones,Ulalyn,False,21619.0,4.3,434,S0311,Seller
+P01457,Home & Kitchen,Cookware,Iraix,False,489.0,4.0,51,S0270,Seller
+P01458,Home & Kitchen,Home Decor,Esktra,False,509.0,3.9,811,S0154,Marketplace Warehouse
+P01459,Electronics Accessories,Earbuds,Bhati,False,509.0,4.1,51,S0281,Seller
+P01460,Books,Academic,Krion,False,499.0,3.8,30,S0281,Seller
+P01461,Beauty & Personal Care,Skincare,Novora,False,179.0,4.2,291,S0032,Marketplace Warehouse
+P01462,Fashion - Men,Trousers,Bhaex,True,939.0,4.1,24,S0026,Seller
+P01463,Appliances,Irons,Zenina,False,3339.0,4.3,50,S0027,Marketplace Warehouse
+P01464,Toys & Baby,Board Games,Zenka,False,269.0,4.0,88,S0284,Seller
+P01465,Sports & Fitness,Cricket,Novex,True,1039.0,3.7,147,S0266,Seller
+P01466,Fashion - Men,Shirts,Kriora,True,459.0,4.0,81,S0085,Seller
+P01467,Beauty & Personal Care,Skincare,Praon,False,369.0,3.9,129,S0093,Marketplace Warehouse
+P01468,Fashion - Men,Shirts,Oriex,True,1059.0,3.6,38,S0335,Marketplace Warehouse
+P01469,Electronics Accessories,Headphones,Zenina,False,429.0,4.0,1218,S0045,Marketplace Warehouse
+P01470,Electronics,Laptops,Tejora,False,67569.0,4.4,286,S0178,Seller
+P01471,Grocery,Staples,Eskix,False,1379.0,4.0,160,S0229,Seller
+P01472,Footwear,Heels,Oriva,True,1019.0,4.2,240,S0021,Seller
+P01473,Fashion - Men,Trousers,Novka,True,2199.0,4.4,600,S0083,Seller
+P01474,Grocery,Dry Fruits,Oriva,False,419.0,4.2,190,S0094,Seller
+P01475,Grocery,Beverages,Tejlyn,False,149.0,3.6,157,S0392,Marketplace Warehouse
+P01476,Grocery,Staples,Aarora,False,209.0,4.2,969,S0355,Seller
+P01477,Home & Kitchen,Cookware,Lumina,False,839.0,3.9,89,S0327,Marketplace Warehouse
+P01478,Mobiles,Smartphones,Eskina,False,39069.0,3.7,72,S0317,Seller
+P01479,Electronics Accessories,Phone Cases,Eskora,False,169.0,4.2,120,S0100,Seller
+P01480,Appliances,Irons,Zenti,False,3659.0,4.2,626,S0387,Marketplace Warehouse
+P01481,Fashion - Women,Ethnic Sets,Kriti,True,529.0,4.4,590,S0131,Seller
+P01482,Books,Children,Ulaex,False,349.0,4.3,109,S0279,Marketplace Warehouse
+P01483,Fashion - Men,T-Shirts,Ulaix,True,649.0,4.4,54,S0071,Seller
+P01484,Toys & Baby,Toys,Velti,False,1769.0,4.1,80,S0335,Marketplace Warehouse
+P01485,Sports & Fitness,Cricket,Qorina,True,679.0,3.9,249,S0131,Seller
+P01486,Footwear,Heels,Kriex,True,2349.0,3.5,72,S0200,Seller
+P01487,Footwear,Sandals & Floaters,Aaron,True,1719.0,4.0,34,S0009,Seller
+P01488,Fashion - Men,Jeans,Yavva,True,1199.0,4.2,113,S0333,Seller
+P01489,Mobiles,Smartphones,Qorex,False,18979.0,3.7,104,S0368,Marketplace Warehouse
+P01490,Books,Fiction,Iraora,False,379.0,4.1,148,S0057,Seller
+P01491,Home & Kitchen,Storage,Iraka,False,219.0,4.1,318,S0391,Marketplace Warehouse
+P01492,Fashion - Women,Tops & T-Shirts,Zenon,True,589.0,3.9,485,S0343,Marketplace Warehouse
+P01493,Grocery,Staples,Dhrva,False,169.0,3.7,863,S0391,Marketplace Warehouse
+P01494,Fashion - Women,Dresses,Velti,True,489.0,4.7,258,S0270,Seller
+P01495,Mobiles,Feature Phones,Zenvo,False,18019.0,4.8,63,S0168,Marketplace Warehouse
+P01496,Mobiles,Feature Phones,Krika,False,8519.0,4.3,740,S0231,Marketplace Warehouse
+P01497,Mobiles,Feature Phones,Praka,False,10119.0,4.1,136,S0324,Seller
+P01498,Mobiles,Feature Phones,Mirina,False,9279.0,4.5,198,S0297,Seller
+P01499,Beauty & Personal Care,Grooming,Suvlyn,False,179.0,3.7,67,S0271,Seller
+P01500,Books,Children,Eskora,False,289.0,3.9,1869,S0192,Seller
+P01501,Electronics Accessories,Phone Cases,Dhrex,False,1169.0,4.4,100,S0187,Marketplace Warehouse
+P01502,Electronics Accessories,Phone Cases,Suvora,False,1109.0,3.4,190,S0080,Marketplace Warehouse
+P01503,Fashion - Women,Sarees,Yavtra,True,619.0,3.8,941,S0354,Seller
+P01504,Toys & Baby,School Supplies,Zentra,False,289.0,4.7,34,S0233,Seller
+P01505,Beauty & Personal Care,Grooming,Suvlyn,False,289.0,3.7,122,S0186,Seller
+P01506,Toys & Baby,Baby Care,Iraix,False,479.0,4.4,557,S0175,Marketplace Warehouse
+P01507,Fashion - Women,Dresses,Oriva,True,349.0,4.2,783,S0269,Marketplace Warehouse
+P01508,Electronics Accessories,Phone Cases,Bhatra,False,2119.0,4.3,59,S0036,Marketplace Warehouse
+P01509,Electronics,Speakers,Zenix,False,40569.0,4.5,101,S0054,Seller
+P01510,Beauty & Personal Care,Skincare,Vellyn,False,459.0,3.7,203,S0321,Seller
+P01511,Toys & Baby,School Supplies,Qorvo,False,429.0,3.7,87,S0288,Seller
+P01512,Home & Kitchen,Cookware,Esktra,False,439.0,3.8,130,S0007,Seller
+P01513,Fashion - Men,Jackets,Mirina,True,949.0,3.6,196,S0191,Seller
+P01514,Electronics Accessories,Headphones,Dhrora,False,1569.0,4.1,815,S0351,Marketplace Warehouse
+P01515,Fashion - Men,Kurtas,Mirora,True,1099.0,4.0,108,S0178,Seller
+P01516,Toys & Baby,Baby Care,Oritra,False,639.0,4.0,205,S0254,Seller
+P01517,Appliances,Mixer Grinders,Suvix,False,999.0,4.2,339,S0222,Marketplace Warehouse
+P01518,Books,Exam Prep,Lumti,False,249.0,4.1,361,S0187,Marketplace Warehouse
+P01519,Fashion - Men,Jackets,Oriva,True,1269.0,4.1,74,S0327,Marketplace Warehouse
+P01520,Beauty & Personal Care,Fragrances,Iratra,False,289.0,4.5,737,S0213,Seller
+P01521,Books,Academic,Suvex,False,509.0,4.5,1076,S0182,Marketplace Warehouse
+P01522,Toys & Baby,School Supplies,Bhaora,False,1349.0,3.3,909,S0167,Seller
+P01523,Fashion - Men,Jackets,Zenina,True,1029.0,4.4,32,S0012,Seller
+P01524,Sports & Fitness,Yoga,Suvina,True,359.0,4.4,350,S0247,Seller
+P01525,Home & Kitchen,Cookware,Oriina,False,919.0,4.5,98,S0278,Seller
+P01526,Electronics,Laptops,Yavvo,False,61679.0,4.1,247,S0398,Seller
+P01527,Fashion - Men,Kurtas,Iralyn,True,669.0,3.4,83,S0077,Marketplace Warehouse
+P01528,Electronics Accessories,Phone Cases,Velon,False,899.0,4.0,250,S0300,Seller
+P01529,Toys & Baby,School Supplies,Velora,False,649.0,4.3,981,S0058,Marketplace Warehouse
+P01530,Appliances,Air Fryers,Prava,False,3059.0,3.6,103,S0057,Seller
+P01531,Footwear,Formal Shoes,Kriora,True,2129.0,3.8,10,S0261,Seller
+P01532,Sports & Fitness,Yoga,Velex,True,2459.0,4.1,350,S0028,Marketplace Warehouse
+P01533,Electronics,Cameras,Lumvo,False,52329.0,4.8,208,S0284,Seller
+P01534,Appliances,Fans,Novka,False,769.0,4.1,50,S0131,Seller
+P01535,Electronics Accessories,Power Banks,Lumva,False,359.0,4.4,104,S0027,Marketplace Warehouse
+P01536,Fashion - Women,Ethnic Sets,Lumina,True,789.0,3.9,129,S0206,Marketplace Warehouse
+P01537,Electronics,Cameras,Yavlyn,False,32029.0,3.8,754,S0381,Marketplace Warehouse
+P01538,Footwear,Heels,Aarti,True,1089.0,4.4,51,S0354,Seller
+P01539,Fashion - Men,Kurtas,Tejti,True,969.0,3.7,66,S0176,Seller
+P01540,Fashion - Men,Shirts,Iraex,True,1209.0,3.9,132,S0357,Seller
+P01541,Beauty & Personal Care,Haircare,Eskva,False,349.0,3.7,446,S0027,Marketplace Warehouse
+P01542,Grocery,Snacks,Velina,False,669.0,4.6,371,S0182,Marketplace Warehouse
+P01543,Books,Academic,Eskon,False,539.0,4.2,105,S0298,Seller
+P01544,Fashion - Men,T-Shirts,Velva,True,609.0,3.9,120,S0202,Seller
+P01545,Home & Kitchen,Bedsheets,Mirtra,False,749.0,4.2,129,S0025,Marketplace Warehouse
+P01546,Footwear,Sandals & Floaters,Iraora,True,1419.0,3.7,38,S0286,Seller
+P01547,Fashion - Women,Dresses,Aarvo,True,799.0,4.5,293,S0122,Marketplace Warehouse
+P01548,Appliances,Mixer Grinders,Dhrex,False,499.0,3.5,16,S0353,Seller
+P01549,Sports & Fitness,Cycling,Dhrva,True,699.0,4.1,281,S0068,Seller
+P01550,Electronics Accessories,Smartwatches,Zenina,False,499.0,4.0,71,S0301,Seller
+P01551,Appliances,Water Purifiers,Mirora,False,3719.0,4.9,141,S0237,Marketplace Warehouse
+P01552,Fashion - Men,Shirts,Kriina,True,549.0,3.9,1390,S0359,Seller
+P01553,Fashion - Women,Kurtas & Suits,Ulati,True,2539.0,3.3,115,S0115,Marketplace Warehouse
+P01554,Home & Kitchen,Bedsheets,Novina,False,1609.0,3.8,193,S0114,Marketplace Warehouse
+P01555,Home & Kitchen,Storage,Suvvo,False,269.0,3.3,31,S0390,Seller
+P01556,Fashion - Women,Dresses,Ulaina,True,779.0,4.1,476,S0007,Seller
+P01557,Grocery,Staples,Qorora,False,179.0,3.6,236,S0321,Seller
+P01558,Electronics Accessories,Phone Cases,Iraora,False,2199.0,3.9,48,S0358,Marketplace Warehouse
+P01559,Fashion - Women,Ethnic Sets,Esktra,True,1939.0,3.1,16,S0395,Seller
+P01560,Electronics Accessories,Chargers & Cables,Aaron,False,369.0,3.9,171,S0172,Seller
+P01561,Mobiles,Feature Phones,Praora,False,4669.0,4.2,1442,S0241,Marketplace Warehouse
+P01562,Home & Kitchen,Home Decor,Qorex,False,619.0,4.0,61,S0091,Seller
+P01563,Mobiles,Feature Phones,Ulaora,False,16579.0,4.2,69,S0099,Marketplace Warehouse
+P01564,Fashion - Men,Trousers,Irava,True,879.0,4.0,377,S0064,Marketplace Warehouse
+P01565,Sports & Fitness,Yoga,Dhrora,True,2189.0,3.9,79,S0133,Marketplace Warehouse
+P01566,Electronics Accessories,Chargers & Cables,Dhrvo,False,1359.0,4.0,435,S0213,Seller
+P01567,Grocery,Staples,Bhaka,False,169.0,3.4,146,S0097,Seller
+P01568,Home & Kitchen,Bedsheets,Iraina,False,499.0,4.0,115,S0177,Seller
+P01569,Electronics Accessories,Smartwatches,Qorex,False,1449.0,3.7,81,S0239,Marketplace Warehouse
+P01570,Home & Kitchen,Cookware,Qorora,False,759.0,3.7,148,S0377,Marketplace Warehouse
+P01571,Beauty & Personal Care,Makeup,Qorva,False,339.0,4.0,200,S0242,Seller
+P01572,Grocery,Dry Fruits,Qorex,False,289.0,4.1,431,S0304,Seller
+P01573,Books,Academic,Aarora,False,159.0,3.7,250,S0351,Marketplace Warehouse
+P01574,Sports & Fitness,Cricket,Praora,True,469.0,3.2,220,S0160,Marketplace Warehouse
+P01575,Appliances,Fans,Velka,False,2519.0,3.7,284,S0113,Seller
+P01576,Mobiles,Smartphones,Novix,False,7459.0,3.7,255,S0146,Seller
+P01577,Fashion - Men,Kurtas,Dhrva,True,459.0,4.0,149,S0269,Marketplace Warehouse
+P01578,Toys & Baby,School Supplies,Orika,False,349.0,3.8,1651,S0222,Marketplace Warehouse
+P01579,Fashion - Women,Tops & T-Shirts,Bhalyn,True,879.0,4.0,1394,S0222,Marketplace Warehouse
+P01580,Appliances,Irons,Kriex,False,12719.0,4.2,626,S0344,Seller
+P01581,Grocery,Staples,Novtra,False,639.0,4.0,627,S0276,Seller
+P01582,Mobiles,Feature Phones,Dhrora,False,23209.0,4.3,90,S0234,Seller
+P01583,Fashion - Women,Sarees,Eskti,True,969.0,3.8,115,S0026,Seller
+P01584,Fashion - Men,Jackets,Iraon,True,389.0,4.2,856,S0394,Marketplace Warehouse
+P01585,Fashion - Women,Jeans,Iraon,True,949.0,3.9,145,S0122,Marketplace Warehouse
+P01586,Books,Fiction,Yavon,False,409.0,4.1,72,S0349,Seller
+P01587,Mobiles,Smartphones,Yavora,False,30989.0,4.3,20,S0378,Seller
+P01588,Fashion - Women,Tops & T-Shirts,Yavix,True,449.0,4.4,91,S0117,Marketplace Warehouse
+P01589,Electronics,Speakers,Lumon,False,67689.0,4.4,1048,S0397,Marketplace Warehouse
+P01590,Fashion - Women,Tops & T-Shirts,Esklyn,True,1099.0,3.2,55,S0372,Seller
+P01591,Grocery,Staples,Qorva,False,99.0,4.1,340,S0033,Marketplace Warehouse
+P01592,Electronics Accessories,Power Banks,Zenora,False,3569.0,4.0,2323,S0257,Marketplace Warehouse
+P01593,Home & Kitchen,Lighting,Yavvo,False,1169.0,4.1,461,S0155,Seller
+P01594,Electronics Accessories,Chargers & Cables,Dhrti,False,959.0,3.6,156,S0059,Marketplace Warehouse
+P01595,Fashion - Women,Jeans,Tejora,True,469.0,4.1,38,S0204,Marketplace Warehouse
+P01596,Fashion - Women,Jeans,Suvvo,True,1129.0,4.3,79,S0174,Marketplace Warehouse
+P01597,Home & Kitchen,Cookware,Dhrtra,False,379.0,4.4,18,S0168,Marketplace Warehouse
+P01598,Mobiles,Smartphones,Eskix,False,12399.0,4.5,118,S0243,Marketplace Warehouse
+P01599,Sports & Fitness,Sportswear,Aarora,True,969.0,4.3,492,S0200,Seller
+P01600,Footwear,Sandals & Floaters,Velon,True,959.0,3.8,1759,S0276,Seller
+P01601,Fashion - Women,Ethnic Sets,Orion,True,1289.0,3.8,246,S0397,Marketplace Warehouse
+P01602,Grocery,Household,Ulaon,False,259.0,3.5,129,S0050,Seller
+P01603,Mobiles,Feature Phones,Lumvo,False,11929.0,3.9,184,S0057,Seller
+P01604,Mobiles,Smartphones,Oriva,False,19299.0,3.7,735,S0100,Seller
+P01605,Fashion - Women,Jeans,Velex,True,519.0,4.3,250,S0304,Seller
+P01606,Sports & Fitness,Yoga,Eskvo,True,759.0,4.3,72,S0286,Seller
+P01607,Footwear,Casual Shoes,Orion,True,2819.0,3.9,133,S0184,Seller
+P01608,Mobiles,Smartphones,Krika,False,30029.0,3.9,53,S0086,Marketplace Warehouse
+P01609,Electronics,Cameras,Velora,False,55949.0,3.6,669,S0159,Seller
+P01610,Fashion - Men,Jackets,Mirex,True,989.0,4.6,65,S0294,Seller
+P01612,Mobiles,Feature Phones,Irati,False,8569.0,4.5,38,S0261,Seller
+P01613,Footwear,Heels,Ulaora,True,469.0,4.2,235,S0119,Marketplace Warehouse
+P01614,Electronics Accessories,Smartwatches,Zenka,False,349.0,4.3,88,S0033,Marketplace Warehouse
+P01615,Electronics Accessories,Chargers & Cables,Qorix,False,839.0,3.4,30,S0386,Marketplace Warehouse
+P01616,Fashion - Women,Ethnic Sets,Dhrti,True,1119.0,4.8,231,S0017,Seller
+P01617,Fashion - Men,Trousers,Iraora,True,219.0,4.0,48,S0061,Marketplace Warehouse
+P01618,Fashion - Women,Ethnic Sets,Bhava,True,979.0,4.2,29,S0016,Seller
+P01619,Grocery,Snacks,Iraina,False,309.0,4.1,140,S0331,Seller
+P01620,Electronics,Televisions,Aarva,False,30249.0,4.3,334,S0029,Seller
+P01621,Electronics,Televisions,Zenti,False,16069.0,3.6,51,S0357,Seller
+P01622,Footwear,Sports Shoes,Mirix,True,1019.0,3.6,561,S0288,Seller
+P01623,Mobiles,Feature Phones,Tejlyn,False,20229.0,4.0,188,S0141,Seller
+P01624,Mobiles,Feature Phones,Qorlyn,False,28839.0,3.8,3258,S0389,Seller
+P01625,Appliances,Washing Machines,Lumvo,False,1549.0,4.4,316,S0245,Seller
+P01626,Sports & Fitness,Sportswear,Ulavo,True,1609.0,4.3,204,S0132,Seller
+P01627,Appliances,Fans,Tejtra,False,2829.0,4.5,54,S0082,Marketplace Warehouse
+P01628,Mobiles,Smartphones,Suvina,False,19059.0,4.5,51,S0170,Seller
+P01629,Fashion - Men,T-Shirts,Eskka,True,949.0,4.2,57,S0292,Marketplace Warehouse
+P01630,Mobiles,Smartphones,Krilyn,False,17629.0,3.8,168,S0386,Marketplace Warehouse
+P01631,Fashion - Women,Kurtas & Suits,Zenvo,True,1319.0,3.7,243,S0361,Marketplace Warehouse
+P01632,Grocery,Household,Zenva,False,459.0,3.6,113,S0052,Seller
+P01633,Grocery,Dry Fruits,Yavka,False,209.0,4.4,55,S0185,Marketplace Warehouse
+P01634,Beauty & Personal Care,Grooming,Mirex,False,789.0,4.7,180,S0204,Marketplace Warehouse
+P01635,Electronics Accessories,Power Banks,Tejvo,False,1459.0,4.0,85,S0317,Seller
+P01636,Fashion - Women,Ethnic Sets,Dhron,True,739.0,3.8,202,S0120,Seller
+P01637,Fashion - Women,Sarees,Krika,True,1809.0,3.9,261,S0135,Seller
+P01638,Grocery,Snacks,Lumtra,False,719.0,4.4,212,S0014,Seller
+P01639,Mobiles,Feature Phones,Lumix,False,15489.0,3.9,193,S0203,Seller
+P01640,Home & Kitchen,Lighting,Ulaora,False,1249.0,4.4,220,S0097,Seller
+P01641,Electronics Accessories,Phone Cases,Krilyn,False,189.0,4.5,171,S0061,Marketplace Warehouse
+P01642,Footwear,Sandals & Floaters,Velora,True,1199.0,3.7,6,S0308,Seller
+P01643,Sports & Fitness,Cycling,Tejtra,True,1559.0,3.7,181,S0333,Seller
+P01644,Footwear,Heels,Bhaex,True,1589.0,4.0,350,S0072,Seller
+P01645,Mobiles,Feature Phones,Lumlyn,False,22599.0,4.2,81,S0091,Seller
+P01646,Home & Kitchen,Bedsheets,Ulaora,False,319.0,4.3,118,S0322,Seller
+P01647,Appliances,Air Fryers,Novtra,False,1719.0,3.6,890,S0051,Seller
+P01648,Toys & Baby,Toys,Tejvo,False,479.0,3.6,19,S0313,Marketplace Warehouse
+P01649,Books,Children,Yavva,False,239.0,4.1,236,S0002,Seller
+P01650,Fashion - Men,T-Shirts,Yavtra,True,839.0,4.8,221,S0087,Seller
+P01651,Fashion - Women,Kurtas & Suits,Novora,True,789.0,4.1,76,S0015,Seller
+P01652,Electronics Accessories,Earbuds,Tejvo,False,659.0,3.8,226,S0186,Seller
+P01653,Home & Kitchen,Lighting,Praex,False,1319.0,3.2,273,S0046,Seller
+P01654,Fashion - Men,T-Shirts,Lumvo,True,1179.0,3.7,185,S0058,Marketplace Warehouse
+P01655,Beauty & Personal Care,Grooming,Bhaon,False,399.0,4.3,206,S0130,Marketplace Warehouse
+P01656,Footwear,Heels,Yavora,True,659.0,3.8,573,S0137,Seller
+P01657,Beauty & Personal Care,Fragrances,Velti,False,609.0,4.0,827,S0209,Marketplace Warehouse
+P01658,Fashion - Men,Shirts,Qorora,True,1079.0,4.4,64,S0347,Seller
+P01659,Grocery,Dry Fruits,Eskka,False,429.0,3.8,341,S0168,Marketplace Warehouse
+P01660,Toys & Baby,Board Games,Mirva,False,809.0,4.4,134,S0128,Marketplace Warehouse
+P01661,Beauty & Personal Care,Skincare,Oriex,False,569.0,4.5,750,S0200,Seller
+P01662,Beauty & Personal Care,Haircare,Novix,False,219.0,4.6,79,S0281,Seller
+P01663,Electronics,Laptops,Aarix,False,38069.0,3.9,68,S0294,Seller
+P01664,Books,Fiction,Eskina,False,299.0,3.9,21,S0385,Marketplace Warehouse
+P01665,Beauty & Personal Care,Makeup,Ulatra,False,449.0,4.1,813,S0158,Marketplace Warehouse
+P01666,Appliances,Water Purifiers,Novti,False,1599.0,4.3,225,S0216,Seller
+P01667,Footwear,Sandals & Floaters,Orilyn,True,819.0,4.3,329,S0209,Marketplace Warehouse
+P01668,Fashion - Women,Jeans,Tejina,True,1779.0,3.8,175,S0092,Seller
+P01669,Toys & Baby,Board Games,Iralyn,False,779.0,3.9,104,S0014,Seller
+P01670,Toys & Baby,Board Games,Aarex,False,299.0,3.8,270,S0119,Marketplace Warehouse
+P01671,Footwear,Heels,Kriva,True,379.0,4.3,667,S0092,Seller
+P01672,Home & Kitchen,Bedsheets,Dhrina,False,269.0,4.5,90,S0063,Seller
+P01673,Beauty & Personal Care,Makeup,Pravo,False,309.0,4.1,72,S0118,Marketplace Warehouse
+P01674,Fashion - Women,Dresses,Bhaka,True,1049.0,3.8,129,S0109,Seller
+P01675,Fashion - Men,T-Shirts,Ulaora,True,3429.0,3.8,101,S0089,Marketplace Warehouse
+P01676,Home & Kitchen,Storage,Zenex,False,889.0,4.1,55,S0174,Marketplace Warehouse
+P01677,Fashion - Women,Kurtas & Suits,Mirex,True,369.0,3.9,164,S0257,Marketplace Warehouse
+P01678,Books,Children,Dhrtra,False,169.0,3.8,10,S0195,Marketplace Warehouse
+P01679,Fashion - Women,Dresses,Veltra,True,1589.0,4.8,710,S0291,Marketplace Warehouse
+P01680,Fashion - Men,Kurtas,Lumva,True,1199.0,3.7,1028,S0127,Seller
+P01681,Footwear,Casual Shoes,Oriti,True,569.0,3.8,120,S0148,Marketplace Warehouse
+P01682,Appliances,Air Fryers,Velti,False,2769.0,3.7,154,S0285,Seller
+P01683,Beauty & Personal Care,Makeup,Suvex,False,799.0,4.4,255,S0131,Seller
+P01684,Home & Kitchen,Bedsheets,Iraina,False,429.0,4.0,123,S0381,Marketplace Warehouse
+P01685,Toys & Baby,School Supplies,Mirex,False,1919.0,4.2,549,S0069,Seller
+P01686,Home & Kitchen,Bedsheets,Vellyn,False,869.0,3.5,393,S0041,Seller
+P01687,Home & Kitchen,Lighting,Tejva,False,279.0,3.5,830,S0003,Seller
+P01688,Home & Kitchen,Bedsheets,Ulaora,False,719.0,4.1,483,S0226,Seller
+P01689,Home & Kitchen,Cookware,Ulatra,False,1049.0,4.0,258,S0073,Marketplace Warehouse
+P01690,Books,Exam Prep,Aartra,False,679.0,4.1,53,S0107,Marketplace Warehouse
+P01691,Beauty & Personal Care,Fragrances,Lumti,False,369.0,4.4,343,S0273,Marketplace Warehouse
+P01692,Toys & Baby,Toys,Qorex,False,439.0,4.0,311,S0210,Seller
+P01693,Fashion - Men,Jackets,Dhrka,True,1439.0,4.1,295,S0090,Marketplace Warehouse
+P01694,Home & Kitchen,Kitchen Tools,Orika,False,1919.0,3.9,1207,S0104,Seller
+P01695,Grocery,Household,Suvina,False,199.0,3.9,398,S0155,Seller
+P01696,Fashion - Women,Kurtas & Suits,Kriora,True,539.0,4.0,1758,S0376,Seller
+P01697,Beauty & Personal Care,Haircare,Mirora,False,579.0,3.9,55,S0180,Seller
+P01698,Fashion - Men,Jeans,Lumix,True,859.0,4.2,180,S0049,Seller
+P01699,Mobiles,Smartphones,Dhrina,False,33209.0,3.9,433,S0125,Seller
+P01700,Electronics Accessories,Smartwatches,Oriva,False,669.0,4.4,67,S0351,Marketplace Warehouse
+P01701,Books,Self-Help,Tejina,False,309.0,3.7,413,S0363,Seller
+P01702,Beauty & Personal Care,Makeup,Dhrina,False,539.0,4.0,22,S0382,Seller
+P01703,Fashion - Men,Trousers,Iraora,True,719.0,3.5,39,S0007,Seller
+P01704,Sports & Fitness,Yoga,Iraka,True,499.0,4.6,541,S0142,Seller
+P01705,Electronics,Cameras,Yavora,False,20469.0,3.9,370,S0064,Marketplace Warehouse
+P01706,Electronics Accessories,Chargers & Cables,Oriva,False,3659.0,4.6,202,S0267,Seller
+P01707,Electronics Accessories,Headphones,Ulaina,False,1709.0,4.7,176,S0351,Marketplace Warehouse
+P01708,Books,Self-Help,Aarka,False,229.0,3.2,436,S0238,Marketplace Warehouse
+P01709,Fashion - Women,Jeans,Irati,True,1319.0,3.4,170,S0188,Seller
+P01710,Home & Kitchen,Cookware,Eskva,False,509.0,4.9,31,S0325,Seller
+P01711,Fashion - Women,Ethnic Sets,Mirina,True,489.0,3.9,890,S0182,Marketplace Warehouse
+P01712,Electronics Accessories,Phone Cases,Yavlyn,False,299.0,3.6,126,S0296,Marketplace Warehouse
+P01713,Footwear,Casual Shoes,Dhrvo,True,989.0,3.7,1143,S0378,Seller
+P01714,Electronics Accessories,Chargers & Cables,Praix,False,639.0,4.0,40,S0381,Marketplace Warehouse
+P01715,Beauty & Personal Care,Haircare,Kriex,False,449.0,3.9,126,S0188,Seller
+P01716,Home & Kitchen,Lighting,Tejlyn,False,1099.0,4.4,273,S0342,Seller
+P01717,Beauty & Personal Care,Grooming,Ulava,False,449.0,4.0,36,S0140,Seller
+P01718,Footwear,Sandals & Floaters,Yavon,True,1099.0,3.9,78,S0346,Seller
+P01719,Fashion - Women,Ethnic Sets,Bhaix,True,699.0,4.7,56,S0261,Seller
+P01720,Fashion - Women,Tops & T-Shirts,Pravo,True,929.0,4.0,199,S0227,Seller
+P01721,Beauty & Personal Care,Grooming,Lumvo,False,329.0,4.6,106,S0070,Marketplace Warehouse
+P01722,Fashion - Men,Kurtas,Aarora,True,1329.0,3.4,113,S0274,Marketplace Warehouse
+P01723,Footwear,Heels,Qorora,True,1769.0,3.6,290,S0170,Seller
+P01724,Beauty & Personal Care,Haircare,Suvon,False,1519.0,3.7,69,S0327,Marketplace Warehouse
+P01725,Fashion - Men,Shirts,Aarina,True,609.0,4.1,112,S0249,Marketplace Warehouse
+P01726,Fashion - Men,Jeans,Bhavo,True,509.0,4.4,218,S0107,Marketplace Warehouse
+P01727,Fashion - Women,Sarees,Qorora,True,779.0,4.0,58,S0307,Marketplace Warehouse
+P01728,Electronics Accessories,Smartwatches,Bhava,False,1709.0,4.1,116,S0056,Marketplace Warehouse
+P01729,Fashion - Women,Ethnic Sets,Yavlyn,True,459.0,4.9,50,S0117,Marketplace Warehouse
+P01730,Books,Academic,Vellyn,False,289.0,4.9,487,S0002,Seller
+P01731,Home & Kitchen,Home Decor,Bhava,False,1329.0,4.3,1290,S0347,Seller
+P01732,Electronics,Cameras,Tejti,False,76419.0,4.3,45,S0324,Seller
+P01733,Grocery,Beverages,Qorina,False,469.0,3.7,106,S0092,Seller
+P01734,Appliances,Air Fryers,Suvka,False,13329.0,3.9,331,S0101,Marketplace Warehouse
+P01735,Footwear,Sports Shoes,Zenix,True,1939.0,3.6,336,S0385,Marketplace Warehouse
+P01736,Electronics Accessories,Earbuds,Lumix,False,359.0,3.8,263,S0057,Seller
+P01737,Mobiles,Feature Phones,Lumix,False,16689.0,3.6,9,S0333,Seller
+P01738,Beauty & Personal Care,Makeup,Suvex,False,169.0,4.9,15,S0004,Marketplace Warehouse
+P01739,Fashion - Women,Jeans,Lumlyn,True,959.0,4.5,138,S0174,Marketplace Warehouse
+P01740,Toys & Baby,Toys,Ulaora,False,779.0,4.0,121,S0303,Marketplace Warehouse
+P01741,Fashion - Women,Tops & T-Shirts,Novora,True,829.0,3.9,83,S0119,Marketplace Warehouse
+P01742,Sports & Fitness,Sportswear,Zenva,True,549.0,4.4,167,S0096,Seller
+P01743,Sports & Fitness,Sportswear,Esklyn,True,309.0,4.0,918,S0027,Marketplace Warehouse
+P01744,Home & Kitchen,Bedsheets,Tejex,False,319.0,4.3,290,S0062,Marketplace Warehouse
+P01745,Home & Kitchen,Lighting,Praon,False,219.0,3.4,39,S0261,Seller
+P01746,Mobiles,Smartphones,Suvlyn,False,17609.0,4.2,103,S0240,Seller
+P01747,Appliances,Mixer Grinders,Novora,False,14579.0,3.9,20,S0139,Marketplace Warehouse
+P01748,Fashion - Men,Kurtas,Lumon,True,919.0,3.9,47,S0225,Seller
+P01749,Beauty & Personal Care,Makeup,Iraina,False,1219.0,3.5,271,S0213,Seller
+P01750,Fashion - Men,Kurtas,Yavti,True,1479.0,4.1,495,S0328,Marketplace Warehouse
+P01751,Home & Kitchen,Kitchen Tools,Aarlyn,False,349.0,4.6,2097,S0021,Seller
+P01752,Grocery,Snacks,Tejtra,False,119.0,4.2,354,S0317,Seller
+P01753,Sports & Fitness,Yoga,Novina,True,219.0,4.0,1210,S0229,Seller
+P01754,Fashion - Women,Tops & T-Shirts,Qorti,True,829.0,3.9,444,S0100,Seller
+P01755,Footwear,Sports Shoes,Aarka,True,1009.0,4.3,65,S0229,Seller
+P01756,Mobiles,Smartphones,Novina,False,13949.0,3.4,81,S0010,Seller
+P01757,Footwear,Formal Shoes,Irava,True,359.0,4.4,53,S0135,Seller
+P01758,Footwear,Sports Shoes,Qorka,True,1489.0,4.9,43,S0345,Marketplace Warehouse
+P01759,Sports & Fitness,Sportswear,Iraora,True,3019.0,4.1,34,S0145,Seller
+P01760,Grocery,Beverages,Lumti,False,549.0,4.0,65,S0051,Seller
+P01761,Books,Fiction,Yavka,False,299.0,3.5,235,S0165,Marketplace Warehouse
+P01762,Footwear,Sandals & Floaters,Oritra,True,1919.0,4.2,54,S0153,Seller
+P01763,Grocery,Dry Fruits,Lumlyn,False,499.0,4.4,279,S0243,Marketplace Warehouse
+P01764,Grocery,Snacks,Mirlyn,False,179.0,4.1,249,S0234,Seller
+P01765,Fashion - Women,Ethnic Sets,Aarex,True,769.0,3.7,81,S0235,Seller
+P01766,Grocery,Dry Fruits,Pratra,False,179.0,3.6,104,S0175,Marketplace Warehouse
+P01767,Electronics,Televisions,Krika,False,16859.0,4.3,269,S0196,Seller
+P01768,Home & Kitchen,Cookware,Mirix,False,1589.0,3.5,18,S0377,Marketplace Warehouse
+P01769,Fashion - Men,Jeans,Veltra,True,809.0,4.4,135,S0365,Marketplace Warehouse
+P01770,Books,Fiction,Lumlyn,False,359.0,4.0,137,S0286,Seller
+P01771,Sports & Fitness,Fitness Equipment,Krilyn,True,2489.0,3.7,41,S0174,Marketplace Warehouse
+P01772,Beauty & Personal Care,Skincare,Tejon,False,379.0,3.9,755,S0190,Marketplace Warehouse
+P01773,Books,Fiction,Bhaora,False,259.0,4.0,93,S0084,Marketplace Warehouse
+P01774,Mobiles,Smartphones,Yavva,False,16609.0,3.9,179,S0043,Marketplace Warehouse
+P01775,Electronics Accessories,Chargers & Cables,Suvex,False,989.0,4.2,567,S0183,Marketplace Warehouse
+P01776,Appliances,Water Purifiers,Tejina,False,4569.0,3.6,721,S0040,Marketplace Warehouse
+P01777,Mobiles,Smartphones,Aartra,False,15999.0,3.6,263,S0065,Marketplace Warehouse
+P01778,Home & Kitchen,Bedsheets,Iralyn,False,209.0,4.9,184,S0375,Marketplace Warehouse
+P01779,Grocery,Household,Iraix,False,399.0,3.5,402,S0348,Seller
+P01780,Mobiles,Feature Phones,Qorvo,False,11539.0,4.6,79,S0198,Marketplace Warehouse
+P01781,Fashion - Women,Jeans,Bhaka,True,1139.0,4.5,159,S0388,Marketplace Warehouse
+P01782,Home & Kitchen,Home Decor,Dhrvo,False,1259.0,3.8,401,S0015,Seller
+P01783,Appliances,Washing Machines,Mirvo,False,2219.0,3.8,226,S0006,Seller
+P01784,Fashion - Women,Dresses,Velora,True,1669.0,3.7,120,S0050,Seller
+P01785,Electronics Accessories,Earbuds,Eskora,False,259.0,3.5,156,S0336,Marketplace Warehouse
+P01786,Beauty & Personal Care,Skincare,Tejora,False,559.0,3.9,574,S0331,Seller
+P01787,Electronics Accessories,Earbuds,Tejtra,False,2009.0,3.8,9,S0336,Marketplace Warehouse
+P01788,Fashion - Women,Sarees,Mirex,True,1029.0,4.5,94,S0397,Marketplace Warehouse
+P01789,Grocery,Staples,Suvlyn,False,139.0,4.6,130,S0196,Seller
+P01790,Sports & Fitness,Sportswear,Lumex,True,1019.0,3.9,161,S0252,Seller
+P01791,Home & Kitchen,Cookware,Praon,False,319.0,4.2,69,S0125,Seller
+P01792,Footwear,Heels,Bhaora,True,2139.0,4.0,129,S0318,Seller
+P01793,Electronics Accessories,Power Banks,Iraex,False,359.0,3.5,82,S0249,Marketplace Warehouse
+P01794,Home & Kitchen,Cookware,Kriti,False,449.0,4.1,119,S0292,Marketplace Warehouse
+P01795,Beauty & Personal Care,Grooming,Krivo,False,409.0,4.4,259,S0060,Marketplace Warehouse
+P01796,Mobiles,Smartphones,Eskex,False,23059.0,4.6,332,S0202,Seller
+P01797,Fashion - Women,Dresses,Bhalyn,True,879.0,4.2,170,S0248,Marketplace Warehouse
+P01798,Mobiles,Smartphones,Zenora,False,40319.0,3.7,397,S0154,Marketplace Warehouse
+P01799,Grocery,Beverages,Qorka,False,99.0,4.0,1,S0220,Marketplace Warehouse
+P01800,Fashion - Men,T-Shirts,Novina,True,699.0,4.2,54,S0047,Seller

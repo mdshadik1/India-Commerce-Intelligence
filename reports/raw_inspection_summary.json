@@ -1,0 +1,639 @@
+{
+  "files": [
+    {
+      "file_name": "india_ecommerce_orders_returns.csv",
+      "rows": 165157,
+      "columns": 56,
+      "column_names": [
+        "order_id",
+        "order_item_id",
+        "order_datetime",
+        "customer_id",
+        "gender",
+        "age",
+        "city",
+        "state",
+        "region",
+        "city_tier",
+        "signup_date",
+        "is_plus_member",
+        "sale_event",
+        "device",
+        "payment_method",
+        "coupon_used",
+        "coupon_discount",
+        "shipping_fee",
+        "cod_fee",
+        "items_count",
+        "order_value",
+        "amount_paid",
+        "product_id",
+        "category",
+        "sub_category",
+        "brand",
+        "is_size_based",
+        "product_avg_rating",
+        "product_rating_count",
+        "seller_id",
+        "seller_rating",
+        "fulfilled_by",
+        "quantity",
+        "mrp",
+        "discount_pct",
+        "selling_price",
+        "item_total",
+        "courier_partner",
+        "promised_delivery_days",
+        "shipped_datetime",
+        "delivered_datetime",
+        "actual_delivery_days",
+        "is_late_delivery",
+        "order_status",
+        "cancel_reason",
+        "item_status",
+        "is_returned",
+        "review_rating",
+        "return_id",
+        "return_requested_date",
+        "days_to_return",
+        "return_reason",
+        "return_status",
+        "refund_mode",
+        "refund_amount",
+        "refund_days"
+      ],
+      "dtypes": {
+        "order_id": "str",
+        "order_item_id": "int64",
+        "order_datetime": "str",
+        "customer_id": "str",
+        "gender": "str",
+        "age": "int64",
+        "city": "str",
+        "state": "str",
+        "region": "str",
+        "city_tier": "str",
+        "signup_date": "str",
+        "is_plus_member": "bool",
+        "sale_event": "str",
+        "device": "str",
+        "payment_method": "str",
+        "coupon_used": "bool",
+        "coupon_discount": "float64",
+        "shipping_fee": "float64",
+        "cod_fee": "float64",
+        "items_count": "int64",
+        "order_value": "float64",
+        "amount_paid": "float64",
+        "product_id": "str",
+        "category": "str",
+        "sub_category": "str",
+        "brand": "str",
+        "is_size_based": "bool",
+        "product_avg_rating": "float64",
+        "product_rating_count": "int64",
+        "seller_id": "str",
+        "seller_rating": "float64",
+        "fulfilled_by": "str",
+        "quantity": "int64",
+        "mrp": "float64",
+        "discount_pct": "float64",
+        "selling_price": "float64",
+        "item_total": "float64",
+        "courier_partner": "str",
+        "promised_delivery_days": "int64",
+        "shipped_datetime": "str",
+        "delivered_datetime": "str",
+        "actual_delivery_days": "float64",
+        "is_late_delivery": "float64",
+        "order_status": "str",
+        "cancel_reason": "str",
+        "item_status": "str",
+        "is_returned": "bool",
+        "review_rating": "float64",
+        "return_id": "str",
+        "return_requested_date": "str",
+        "days_to_return": "float64",
+        "return_reason": "str",
+        "return_status": "str",
+        "refund_mode": "str",
+        "refund_amount": "float64",
+        "refund_days": "float64"
+      },
+      "missing_values": {
+        "order_id": 0,
+        "order_item_id": 0,
+        "order_datetime": 0,
+        "customer_id": 0,
+        "gender": 0,
+        "age": 0,
+        "city": 0,
+        "state": 0,
+        "region": 0,
+        "city_tier": 0,
+        "signup_date": 0,
+        "is_plus_member": 0,
+        "sale_event": 129416,
+        "device": 0,
+        "payment_method": 0,
+        "coupon_used": 0,
+        "coupon_discount": 0,
+        "shipping_fee": 0,
+        "cod_fee": 0,
+        "items_count": 0,
+        "order_value": 0,
+        "amount_paid": 0,
+        "product_id": 0,
+        "category": 0,
+        "sub_category": 0,
+        "brand": 0,
+        "is_size_based": 0,
+        "product_avg_rating": 0,
+        "product_rating_count": 0,
+        "seller_id": 0,
+        "seller_rating": 0,
+        "fulfilled_by": 0,
+        "quantity": 0,
+        "mrp": 0,
+        "discount_pct": 0,
+        "selling_price": 0,
+        "item_total": 0,
+        "courier_partner": 0,
+        "promised_delivery_days": 0,
+        "shipped_datetime": 7016,
+        "delivered_datetime": 8853,
+        "actual_delivery_days": 8853,
+        "is_late_delivery": 8853,
+        "order_status": 0,
+        "cancel_reason": 158141,
+        "item_status": 0,
+        "is_returned": 0,
+        "review_rating": 115212,
+        "return_id": 144314,
+        "return_requested_date": 144314,
+        "days_to_return": 144314,
+        "return_reason": 144314,
+        "return_status": 144314,
+        "refund_mode": 144314,
+        "refund_amount": 144314,
+        "refund_days": 145386
+      },
+      "missing_pct": {
+        "order_id": 0.0,
+        "order_item_id": 0.0,
+        "order_datetime": 0.0,
+        "customer_id": 0.0,
+        "gender": 0.0,
+        "age": 0.0,
+        "city": 0.0,
+        "state": 0.0,
+        "region": 0.0,
+        "city_tier": 0.0,
+        "signup_date": 0.0,
+        "is_plus_member": 0.0,
+        "sale_event": 78.3594,
+        "device": 0.0,
+        "payment_method": 0.0,
+        "coupon_used": 0.0,
+        "coupon_discount": 0.0,
+        "shipping_fee": 0.0,
+        "cod_fee": 0.0,
+        "items_count": 0.0,
+        "order_value": 0.0,
+        "amount_paid": 0.0,
+        "product_id": 0.0,
+        "category": 0.0,
+        "sub_category": 0.0,
+        "brand": 0.0,
+        "is_size_based": 0.0,
+        "product_avg_rating": 0.0,
+        "product_rating_count": 0.0,
+        "seller_id": 0.0,
+        "seller_rating": 0.0,
+        "fulfilled_by": 0.0,
+        "quantity": 0.0,
+        "mrp": 0.0,
+        "discount_pct": 0.0,
+        "selling_price": 0.0,
+        "item_total": 0.0,
+        "courier_partner": 0.0,
+        "promised_delivery_days": 0.0,
+        "shipped_datetime": 4.2481,
+        "delivered_datetime": 5.3604,
+        "actual_delivery_days": 5.3604,
+        "is_late_delivery": 5.3604,
+        "order_status": 0.0,
+        "cancel_reason": 95.7519,
+        "item_status": 0.0,
+        "is_returned": 0.0,
+        "review_rating": 69.7591,
+        "return_id": 87.3799,
+        "return_requested_date": 87.3799,
+        "days_to_return": 87.3799,
+        "return_reason": 87.3799,
+        "return_status": 87.3799,
+        "refund_mode": 87.3799,
+        "refund_amount": 87.3799,
+        "refund_days": 88.029
+      },
+      "exact_duplicate_rows": 0,
+      "memory_mb": 301.66,
+      "id_column_cardinality": {
+        "order_id": 90000,
+        "order_item_id": 5,
+        "customer_id": 19892,
+        "amount_paid": 20272,
+        "product_id": 1799,
+        "seller_id": 397,
+        "return_id": 20843
+      },
+      "date_coverage": {
+        "order_datetime": {
+          "valid_parsed": 165157,
+          "invalid_or_null": 0,
+          "min_date": "2024-01-01 01:54:00",
+          "max_date": "2026-09-30 23:50:00"
+        },
+        "signup_date": {
+          "valid_parsed": 165157,
+          "invalid_or_null": 0,
+          "min_date": "2023-01-01 00:00:00",
+          "max_date": "2026-09-28 00:00:00"
+        },
+        "shipped_datetime": {
+          "valid_parsed": 158141,
+          "invalid_or_null": 7016,
+          "min_date": "2024-01-01 18:51:00",
+          "max_date": "2026-10-02 05:48:00"
+        },
+        "delivered_datetime": {
+          "valid_parsed": 156304,
+          "invalid_or_null": 8853,
+          "min_date": "2024-01-02 10:20:00",
+          "max_date": "2026-10-07 20:52:00"
+        },
+        "return_requested_date": {
+          "valid_parsed": 20843,
+          "invalid_or_null": 144314,
+          "min_date": "2024-01-03 00:00:00",
+          "max_date": "2026-09-30 00:00:00"
+        }
+      },
+      "sample_values": {
+        "order_id": [
+          "OD100000001",
+          "OD100000002",
+          "OD100000003",
+          "OD100000004",
+          "OD100000005"
+        ],
+        "order_item_id": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "order_datetime": [
+          "2024-01-01 01:54:00",
+          "2024-01-01 08:04:00",
+          "2024-01-01 08:26:00",
+          "2024-01-01 08:59:00",
+          "2024-01-01 09:29:00"
+        ],
+        "customer_id": [
+          "C015511",
+          "C023908",
+          "C019249",
+          "C022437",
+          "C025262"
+        ],
+        "gender": [
+          "Male",
+          "Female"
+        ],
+        "age": [
+          "33",
+          "43",
+          "44",
+          "49",
+          "53"
+        ],
+        "city": [
+          "Coimbatore",
+          "Chandigarh",
+          "Nagpur",
+          "Pune",
+          "Visakhapatnam"
+        ],
+        "state": [
+          "Tamil Nadu",
+          "Chandigarh",
+          "Maharashtra",
+          "Andhra Pradesh",
+          "Karnataka"
+        ],
+        "region": [
+          "South",
+          "North",
+          "West",
+          "Central",
+          "East"
+        ],
+        "city_tier": [
+          "Tier 2",
+          "Tier 1",
+          "Tier 3"
+        ],
+        "signup_date": [
+          "2023-03-08",
+          "2023-02-16",
+          "2023-05-22",
+          "2023-06-10",
+          "2023-12-06"
+        ],
+        "is_plus_member": [
+          "False",
+          "True"
+        ],
+        "sale_event": [
+          "Republic Day Sale",
+          "End of Season Sale",
+          "Independence Day Sale",
+          "Festive Mega Sale",
+          "Diwali Sale"
+        ],
+        "device": [
+          "Android App",
+          "Desktop",
+          "iOS App",
+          "Mobile Web"
+        ],
+        "payment_method": [
+          "Cash on Delivery",
+          "UPI",
+          "Wallet",
+          "Debit Card",
+          "EMI"
+        ],
+        "coupon_used": [
+          "False",
+          "True"
+        ],
+        "coupon_discount": [
+          "0.0",
+          "128.0",
+          "500.0",
+          "68.0",
+          "109.0"
+        ],
+        "shipping_fee": [
+          "0.0",
+          "40.0"
+        ],
+        "cod_fee": [
+          "10.0",
+          "0.0"
+        ],
+        "items_count": [
+          "1",
+          "4",
+          "2",
+          "3",
+          "5"
+        ],
+        "order_value": [
+          "48727.0",
+          "720.0",
+          "709.0",
+          "1501.0",
+          "884.0"
+        ],
+        "amount_paid": [
+          "48737.0",
+          "720.0",
+          "719.0",
+          "1501.0",
+          "884.0"
+        ],
+        "product_id": [
+          "P01040",
+          "P01081",
+          "P00188",
+          "P00915",
+          "P01163"
+        ],
+        "category": [
+          "Electronics",
+          "Fashion - Women",
+          "Footwear",
+          "Beauty & Personal Care",
+          "Grocery"
+        ],
+        "sub_category": [
+          "Laptops",
+          "Kurtas & Suits",
+          "Sandals & Floaters",
+          "Ethnic Sets",
+          "Makeup"
+        ],
+        "brand": [
+          "Dhrora",
+          "Mirex",
+          "Kriti",
+          "Bhati",
+          "Bhaix"
+        ],
+        "is_size_based": [
+          "False",
+          "True"
+        ],
+        "product_avg_rating": [
+          "4.5",
+          "4.4",
+          "4.0",
+          "4.6",
+          "4.3"
+        ],
+        "product_rating_count": [
+          "269",
+          "65",
+          "30",
+          "239",
+          "2012"
+        ],
+        "seller_id": [
+          "S0054",
+          "S0161",
+          "S0056",
+          "S0349",
+          "S0110"
+        ],
+        "seller_rating": [
+          "4.3",
+          "4.7",
+          "4.0",
+          "4.2",
+          "4.4"
+        ],
+        "fulfilled_by": [
+          "Seller",
+          "Marketplace Warehouse"
+        ],
+        "quantity": [
+          "1",
+          "2",
+          "3"
+        ],
+        "mrp": [
+          "66319.0",
+          "1319.0",
+          "1259.0",
+          "929.0",
+          "299.0"
+        ],
+        "discount_pct": [
+          "26.5",
+          "45.4",
+          "43.6",
+          "47.9",
+          "37.2"
+        ],
+        "selling_price": [
+          "48727.0",
+          "720.0",
+          "709.0",
+          "484.0",
+          "188.0"
+        ],
+        "item_total": [
+          "48727.0",
+          "720.0",
+          "709.0",
+          "484.0",
+          "188.0"
+        ],
+        "courier_partner": [
+          "Courier A",
+          "In-house Logistics",
+          "Courier C",
+          "Courier B"
+        ],
+        "promised_delivery_days": [
+          "3",
+          "2",
+          "5",
+          "1",
+          "4"
+        ],
+        "shipped_datetime": [
+          "2024-01-01 18:51:00",
+          "2024-01-02 13:31:00",
+          "2024-01-02 01:46:00",
+          "2024-01-02 09:20:00",
+          "2024-01-01 22:34:00"
+        ],
+        "delivered_datetime": [
+          "2024-01-03 18:09:00",
+          "2024-01-02 19:31:00",
+          "2024-01-04 20:49:00",
+          "2024-01-04 14:00:00",
+          "2024-01-06 11:31:00"
+        ],
+        "actual_delivery_days": [
+          "2.0",
+          "1.0",
+          "3.0",
+          "5.0",
+          "6.0"
+        ],
+        "is_late_delivery": [
+          "0.0",
+          "1.0"
+        ],
+        "order_status": [
+          "Delivered",
+          "Returned",
+          "Partially Returned",
+          "RTO (Returned to Origin)",
+          "Cancelled"
+        ],
+        "cancel_reason": [
+          "Payment issue",
+          "Found cheaper elsewhere",
+          "Delivery time too long",
+          "Changed my mind",
+          "Ordered by mistake"
+        ],
+        "item_status": [
+          "Delivered",
+          "Returned",
+          "RTO",
+          "Cancelled"
+        ],
+        "is_returned": [
+          "False",
+          "True"
+        ],
+        "review_rating": [
+          "4.0",
+          "5.0",
+          "3.0",
+          "2.0",
+          "1.0"
+        ],
+        "return_id": [
+          "RT500001",
+          "RT500002",
+          "RT500003",
+          "RT500004",
+          "RT500005"
+        ],
+        "return_requested_date": [
+          "2024-01-08",
+          "2024-01-05",
+          "2024-01-04",
+          "2024-01-06",
+          "2024-01-10"
+        ],
+        "days_to_return": [
+          "4.0",
+          "2.0",
+          "1.0",
+          "3.0",
+          "7.0"
+        ],
+        "return_reason": [
+          "Quality not as expected",
+          "Size too small",
+          "Changed my mind",
+          "Wrong item delivered",
+          "Arrived late"
+        ],
+        "return_status": [
+          "Approved",
+          "Rejected"
+        ],
+        "refund_mode": [
+          "Bank Transfer",
+          "Original Payment Method",
+          "Store Credit"
+        ],
+        "refund_amount": [
+          "709.0",
+          "680.0",
+          "0.0",
+          "912.0",
+          "13580.0"
+        ],
+        "refund_days": [
+          "8.0",
+          "3.0",
+          "7.0",
+          "5.0",
+          "4.0"
+        ]
+      }
+    }
+  ]
+}

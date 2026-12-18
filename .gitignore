@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables & credentials
+.env
+*.env
+kaggle.json
+
+# Logs and OS files
+logs/*.log
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw/large data files (optional: keep structure, ignore large raw downloads if needed)
+# Note: Adjust below if you want to commit small processed/tableau files to GitHub
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.parquet

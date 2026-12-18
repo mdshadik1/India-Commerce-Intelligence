@@ -1,0 +1,2114 @@
+{
+  "kpis": {
+    "total_orders": 54519,
+    "total_item_rows": 100000,
+    "total_units_quantity": 130761,
+    "unique_customers": 16861,
+    "unique_products": 1798,
+    "unique_sellers": 397,
+    "unique_cities": 32,
+    "unique_states": 18,
+    "date_min": "2024-01-01 08:26:00",
+    "date_max": "2026-09-30 23:50:00",
+    "gross_order_value_inr": 339523989.0,
+    "total_amount_paid_inr": 337800924.0,
+    "total_coupon_discount_inr": 2202715.0,
+    "total_shipping_fee_inr": 348760.0,
+    "total_cod_fee_inr": 130890.0,
+    "average_order_value_gross_inr": 6227.63,
+    "average_order_value_paid_inr": 6196.02,
+    "gross_delivered_item_value_inr": 320468268.0,
+    "approved_refund_total_inr": 25803420.0,
+    "net_realized_item_revenue_inr": 294664848.0,
+    "returned_items_count": 12536,
+    "item_return_rate_pct_of_all_items": 12.54,
+    "item_return_rate_pct_of_delivered": 13.25,
+    "cancelled_items_count": 4312,
+    "cancelled_rate_pct": 4.31,
+    "rto_items_count": 1082,
+    "rto_rate_pct": 1.08,
+    "avg_actual_delivery_days": 2.78,
+    "late_delivery_rate_pct": 24.44
+  },
+  "order_status_summary": [
+    {
+      "order_status": "Delivered",
+      "orders": 40540,
+      "gross_order_value": 245219426.0,
+      "amount_paid": 244049738.0,
+      "avg_order_value": 6048.8264923532,
+      "order_share_pct": 74.36
+    },
+    {
+      "order_status": "Partially Returned",
+      "orders": 7266,
+      "gross_order_value": 65476613.0,
+      "amount_paid": 65045665.0,
+      "avg_order_value": 9011.3698045692,
+      "order_share_pct": 13.33
+    },
+    {
+      "order_status": "Returned",
+      "orders": 3810,
+      "gross_order_value": 9772229.0,
+      "amount_paid": 9739165.0,
+      "avg_order_value": 2564.8895013123,
+      "order_share_pct": 6.99
+    },
+    {
+      "order_status": "Cancelled",
+      "orders": 2310,
+      "gross_order_value": 14830484.0,
+      "amount_paid": 14754097.0,
+      "avg_order_value": 6420.1229437229,
+      "order_share_pct": 4.24
+    },
+    {
+      "order_status": "RTO (Returned to Origin)",
+      "orders": 593,
+      "gross_order_value": 4225237.0,
+      "amount_paid": 4212259.0,
+      "avg_order_value": 7125.1888701518,
+      "order_share_pct": 1.09
+    }
+  ],
+  "item_status_summary": [
+    {
+      "item_status": "Delivered",
+      "items": 82070,
+      "units": 108067,
+      "item_total_value": 293054638.0,
+      "item_share_pct": 82.07
+    },
+    {
+      "item_status": "Returned",
+      "items": 12536,
+      "units": 15642,
+      "item_total_value": 27413630.0,
+      "item_share_pct": 12.54
+    },
+    {
+      "item_status": "Cancelled",
+      "items": 4312,
+      "units": 5635,
+      "item_total_value": 14830484.0,
+      "item_share_pct": 4.31
+    },
+    {
+      "item_status": "RTO",
+      "items": 1082,
+      "units": 1417,
+      "item_total_value": 4225237.0,
+      "item_share_pct": 1.08
+    }
+  ],
+  "monthly_trends": [
+    {
+      "order_year_month": "2024-01",
+      "orders": 1265,
+      "gross_order_value": 6888240.0,
+      "amount_paid": 6850245.0,
+      "aov": 5445.2490118577,
+      "items": 2369,
+      "units": 3109,
+      "net_realized_revenue": 5713348.0,
+      "returned_items": 351,
+      "approved_refunds": 603866.0,
+      "item_return_rate_pct": 14.82
+    },
+    {
+      "order_year_month": "2024-02",
+      "orders": 1010,
+      "gross_order_value": 6576382.0,
+      "amount_paid": 6552640.0,
+      "aov": 6511.2693069307,
+      "items": 1829,
+      "units": 2405,
+      "net_realized_revenue": 5658789.0,
+      "returned_items": 202,
+      "approved_refunds": 404346.0,
+      "item_return_rate_pct": 11.04
+    },
+    {
+      "order_year_month": "2024-03",
+      "orders": 1082,
+      "gross_order_value": 7594013.0,
+      "amount_paid": 7575131.0,
+      "aov": 7018.4963031423,
+      "items": 1942,
+      "units": 2571,
+      "net_realized_revenue": 6436658.0,
+      "returned_items": 225,
+      "approved_refunds": 438854.0,
+      "item_return_rate_pct": 11.59
+    },
+    {
+      "order_year_month": "2024-04",
+      "orders": 970,
+      "gross_order_value": 6058962.0,
+      "amount_paid": 6034695.0,
+      "aov": 6246.3525773196,
+      "items": 1759,
+      "units": 2267,
+      "net_realized_revenue": 5236411.0,
+      "returned_items": 209,
+      "approved_refunds": 562827.0,
+      "item_return_rate_pct": 11.88
+    },
+    {
+      "order_year_month": "2024-05",
+      "orders": 968,
+      "gross_order_value": 5410029.0,
+      "amount_paid": 5396520.0,
+      "aov": 5588.8729338843,
+      "items": 1661,
+      "units": 2199,
+      "net_realized_revenue": 4501137.0,
+      "returned_items": 209,
+      "approved_refunds": 546125.0,
+      "item_return_rate_pct": 12.58
+    },
+    {
+      "order_year_month": "2024-06",
+      "orders": 1190,
+      "gross_order_value": 7287151.0,
+      "amount_paid": 7250522.0,
+      "aov": 6123.656302521,
+      "items": 2204,
+      "units": 2891,
+      "net_realized_revenue": 6288529.0,
+      "returned_items": 306,
+      "approved_refunds": 671841.0,
+      "item_return_rate_pct": 13.88
+    },
+    {
+      "order_year_month": "2024-07",
+      "orders": 1088,
+      "gross_order_value": 6505302.0,
+      "amount_paid": 6480399.0,
+      "aov": 5979.1378676471,
+      "items": 1908,
+      "units": 2482,
+      "net_realized_revenue": 5378830.0,
+      "returned_items": 240,
+      "approved_refunds": 693556.0,
+      "item_return_rate_pct": 12.58
+    },
+    {
+      "order_year_month": "2024-08",
+      "orders": 1405,
+      "gross_order_value": 8846067.0,
+      "amount_paid": 8800102.0,
+      "aov": 6296.1330960854,
+      "items": 2566,
+      "units": 3336,
+      "net_realized_revenue": 7718985.0,
+      "returned_items": 317,
+      "approved_refunds": 599831.0,
+      "item_return_rate_pct": 12.35
+    },
+    {
+      "order_year_month": "2024-09",
+      "orders": 1215,
+      "gross_order_value": 7080442.0,
+      "amount_paid": 7058321.0,
+      "aov": 5827.5242798354,
+      "items": 2171,
+      "units": 2847,
+      "net_realized_revenue": 6225743.0,
+      "returned_items": 273,
+      "approved_refunds": 520540.0,
+      "item_return_rate_pct": 12.57
+    },
+    {
+      "order_year_month": "2024-10",
+      "orders": 2629,
+      "gross_order_value": 18140314.0,
+      "amount_paid": 18005045.0,
+      "aov": 6900.0813997718,
+      "items": 5256,
+      "units": 6883,
+      "net_realized_revenue": 15308636.0,
+      "returned_items": 833,
+      "approved_refunds": 1678099.0,
+      "item_return_rate_pct": 15.85
+    },
+    {
+      "order_year_month": "2024-11",
+      "orders": 1463,
+      "gross_order_value": 8984966.0,
+      "amount_paid": 8947653.0,
+      "aov": 6141.4668489405,
+      "items": 2590,
+      "units": 3344,
+      "net_realized_revenue": 7871208.0,
+      "returned_items": 316,
+      "approved_refunds": 599197.0,
+      "item_return_rate_pct": 12.2
+    },
+    {
+      "order_year_month": "2024-12",
+      "orders": 1805,
+      "gross_order_value": 11686018.0,
+      "amount_paid": 11612423.0,
+      "aov": 6474.248199446,
+      "items": 3470,
+      "units": 4569,
+      "net_realized_revenue": 10005409.0,
+      "returned_items": 435,
+      "approved_refunds": 1008273.0,
+      "item_return_rate_pct": 12.54
+    },
+    {
+      "order_year_month": "2025-01",
+      "orders": 1751,
+      "gross_order_value": 11351353.0,
+      "amount_paid": 11294714.0,
+      "aov": 6482.7829811536,
+      "items": 3273,
+      "units": 4252,
+      "net_realized_revenue": 9926713.0,
+      "returned_items": 463,
+      "approved_refunds": 669438.0,
+      "item_return_rate_pct": 14.15
+    },
+    {
+      "order_year_month": "2025-02",
+      "orders": 1336,
+      "gross_order_value": 8654179.0,
+      "amount_paid": 8623928.0,
+      "aov": 6477.6788922156,
+      "items": 2387,
+      "units": 3147,
+      "net_realized_revenue": 7667494.0,
+      "returned_items": 251,
+      "approved_refunds": 472554.0,
+      "item_return_rate_pct": 10.52
+    },
+    {
+      "order_year_month": "2025-03",
+      "orders": 1480,
+      "gross_order_value": 8782532.0,
+      "amount_paid": 8748637.0,
+      "aov": 5934.1432432432,
+      "items": 2634,
+      "units": 3477,
+      "net_realized_revenue": 7756643.0,
+      "returned_items": 307,
+      "approved_refunds": 661807.0,
+      "item_return_rate_pct": 11.66
+    },
+    {
+      "order_year_month": "2025-04",
+      "orders": 1306,
+      "gross_order_value": 7669947.0,
+      "amount_paid": 7644874.0,
+      "aov": 5872.8537519142,
+      "items": 2293,
+      "units": 3031,
+      "net_realized_revenue": 6539647.0,
+      "returned_items": 293,
+      "approved_refunds": 704040.0,
+      "item_return_rate_pct": 12.78
+    },
+    {
+      "order_year_month": "2025-05",
+      "orders": 1352,
+      "gross_order_value": 8880622.0,
+      "amount_paid": 8849575.0,
+      "aov": 6568.5073964497,
+      "items": 2361,
+      "units": 3092,
+      "net_realized_revenue": 7767223.0,
+      "returned_items": 271,
+      "approved_refunds": 647901.0,
+      "item_return_rate_pct": 11.48
+    },
+    {
+      "order_year_month": "2025-06",
+      "orders": 1452,
+      "gross_order_value": 8143031.0,
+      "amount_paid": 8089626.0,
+      "aov": 5608.1480716253,
+      "items": 2704,
+      "units": 3460,
+      "net_realized_revenue": 7173349.0,
+      "returned_items": 362,
+      "approved_refunds": 757915.0,
+      "item_return_rate_pct": 13.39
+    },
+    {
+      "order_year_month": "2025-07",
+      "orders": 1436,
+      "gross_order_value": 8389483.0,
+      "amount_paid": 8359412.0,
+      "aov": 5842.258356546,
+      "items": 2555,
+      "units": 3353,
+      "net_realized_revenue": 7222042.0,
+      "returned_items": 264,
+      "approved_refunds": 581577.0,
+      "item_return_rate_pct": 10.33
+    },
+    {
+      "order_year_month": "2025-08",
+      "orders": 1823,
+      "gross_order_value": 11904870.0,
+      "amount_paid": 11842339.0,
+      "aov": 6530.3730115195,
+      "items": 3351,
+      "units": 4394,
+      "net_realized_revenue": 10093106.0,
+      "returned_items": 427,
+      "approved_refunds": 880425.0,
+      "item_return_rate_pct": 12.74
+    },
+    {
+      "order_year_month": "2025-09",
+      "orders": 2384,
+      "gross_order_value": 14805228.0,
+      "amount_paid": 14698854.0,
+      "aov": 6210.2466442953,
+      "items": 4556,
+      "units": 5916,
+      "net_realized_revenue": 12936157.0,
+      "returned_items": 607,
+      "approved_refunds": 1191733.0,
+      "item_return_rate_pct": 13.32
+    },
+    {
+      "order_year_month": "2025-10",
+      "orders": 2826,
+      "gross_order_value": 17702714.0,
+      "amount_paid": 17552096.0,
+      "aov": 6264.2300070771,
+      "items": 5485,
+      "units": 7164,
+      "net_realized_revenue": 15526001.0,
+      "returned_items": 825,
+      "approved_refunds": 1188840.0,
+      "item_return_rate_pct": 15.04
+    },
+    {
+      "order_year_month": "2025-11",
+      "orders": 1890,
+      "gross_order_value": 12009976.0,
+      "amount_paid": 11955887.0,
+      "aov": 6354.4846560847,
+      "items": 3368,
+      "units": 4374,
+      "net_realized_revenue": 10632350.0,
+      "returned_items": 374,
+      "approved_refunds": 872908.0,
+      "item_return_rate_pct": 11.1
+    },
+    {
+      "order_year_month": "2025-12",
+      "orders": 2320,
+      "gross_order_value": 13642605.0,
+      "amount_paid": 13554871.0,
+      "aov": 5880.4331896552,
+      "items": 4340,
+      "units": 5692,
+      "net_realized_revenue": 11477578.0,
+      "returned_items": 578,
+      "approved_refunds": 1107694.0,
+      "item_return_rate_pct": 13.32
+    },
+    {
+      "order_year_month": "2026-01",
+      "orders": 2232,
+      "gross_order_value": 13419000.0,
+      "amount_paid": 13339694.0,
+      "aov": 6012.0967741935,
+      "items": 4116,
+      "units": 5433,
+      "net_realized_revenue": 11719033.0,
+      "returned_items": 506,
+      "approved_refunds": 1145445.0,
+      "item_return_rate_pct": 12.29
+    },
+    {
+      "order_year_month": "2026-02",
+      "orders": 1651,
+      "gross_order_value": 10122298.0,
+      "amount_paid": 10077314.0,
+      "aov": 6131.0102967898,
+      "items": 2977,
+      "units": 3916,
+      "net_realized_revenue": 8694864.0,
+      "returned_items": 365,
+      "approved_refunds": 894319.0,
+      "item_return_rate_pct": 12.26
+    },
+    {
+      "order_year_month": "2026-03",
+      "orders": 1814,
+      "gross_order_value": 11160933.0,
+      "amount_paid": 11117025.0,
+      "aov": 6152.664277839,
+      "items": 3196,
+      "units": 4156,
+      "net_realized_revenue": 9842291.0,
+      "returned_items": 356,
+      "approved_refunds": 603316.0,
+      "item_return_rate_pct": 11.14
+    },
+    {
+      "order_year_month": "2026-04",
+      "orders": 1684,
+      "gross_order_value": 9966938.0,
+      "amount_paid": 9924221.0,
+      "aov": 5918.609263658,
+      "items": 2933,
+      "units": 3818,
+      "net_realized_revenue": 8691580.0,
+      "returned_items": 365,
+      "approved_refunds": 777589.0,
+      "item_return_rate_pct": 12.44
+    },
+    {
+      "order_year_month": "2026-05",
+      "orders": 1686,
+      "gross_order_value": 10714065.0,
+      "amount_paid": 10678607.0,
+      "aov": 6354.7241992883,
+      "items": 3010,
+      "units": 3948,
+      "net_realized_revenue": 9421030.0,
+      "returned_items": 326,
+      "approved_refunds": 782595.0,
+      "item_return_rate_pct": 10.83
+    },
+    {
+      "order_year_month": "2026-06",
+      "orders": 1927,
+      "gross_order_value": 12767548.0,
+      "amount_paid": 12687180.0,
+      "aov": 6625.6087182148,
+      "items": 3601,
+      "units": 4694,
+      "net_realized_revenue": 10995252.0,
+      "returned_items": 441,
+      "approved_refunds": 1105918.0,
+      "item_return_rate_pct": 12.25
+    },
+    {
+      "order_year_month": "2026-07",
+      "orders": 1772,
+      "gross_order_value": 10543537.0,
+      "amount_paid": 10498923.0,
+      "aov": 5950.0773137698,
+      "items": 3168,
+      "units": 4169,
+      "net_realized_revenue": 9512455.0,
+      "returned_items": 365,
+      "approved_refunds": 633513.0,
+      "item_return_rate_pct": 11.52
+    },
+    {
+      "order_year_month": "2026-08",
+      "orders": 2210,
+      "gross_order_value": 14771454.0,
+      "amount_paid": 14691904.0,
+      "aov": 6683.9158371041,
+      "items": 4227,
+      "units": 5540,
+      "net_realized_revenue": 13096367.0,
+      "returned_items": 544,
+      "approved_refunds": 962078.0,
+      "item_return_rate_pct": 12.87
+    },
+    {
+      "order_year_month": "2026-09",
+      "orders": 2097,
+      "gross_order_value": 13063790.0,
+      "amount_paid": 13007547.0,
+      "aov": 6229.7520267048,
+      "items": 3740,
+      "units": 4832,
+      "net_realized_revenue": 11629990.0,
+      "returned_items": 330,
+      "approved_refunds": 834460.0,
+      "item_return_rate_pct": 8.82
+    }
+  ],
+  "category_performance": [
+    {
+      "category": "Mobiles",
+      "orders": 8542,
+      "items": 9104,
+      "units": 10934,
+      "gross_item_value": 152754418.0,
+      "net_realized_revenue": 134703869.0,
+      "avg_selling_price": 13999.5821616872,
+      "avg_discount_pct": 14.6832601054,
+      "returned_items": 573,
+      "approved_refunds": 9391998.0,
+      "avg_product_rating": 4.1644881371,
+      "return_rate_pct": 6.29,
+      "revenue_share_pct": 44.99
+    },
+    {
+      "category": "Electronics",
+      "orders": 2669,
+      "items": 2722,
+      "units": 3251,
+      "gross_item_value": 105295485.0,
+      "net_realized_revenue": 92141160.0,
+      "avg_selling_price": 32426.2876561352,
+      "avg_discount_pct": 14.9141072741,
+      "returned_items": 200,
+      "approved_refunds": 7050395.0,
+      "avg_product_rating": 4.1874724467,
+      "return_rate_pct": 7.35,
+      "revenue_share_pct": 31.01
+    },
+    {
+      "category": "Appliances",
+      "orders": 4639,
+      "items": 4803,
+      "units": 5760,
+      "gross_item_value": 19715124.0,
+      "net_realized_revenue": 17426326.0,
+      "avg_selling_price": 3423.498438476,
+      "avg_discount_pct": 27.7999583594,
+      "returned_items": 349,
+      "approved_refunds": 1344391.0,
+      "avg_product_rating": 4.0816364772,
+      "return_rate_pct": 7.27,
+      "revenue_share_pct": 5.81
+    },
+    {
+      "category": "Electronics Accessories",
+      "orders": 11046,
+      "items": 11960,
+      "units": 14359,
+      "gross_item_value": 14356230.0,
+      "net_realized_revenue": 12174874.0,
+      "avg_selling_price": 1001.8775919732,
+      "avg_discount_pct": 27.6509197324,
+      "returned_items": 1227,
+      "approved_refunds": 1424762.0,
+      "avg_product_rating": 4.1805685619,
+      "return_rate_pct": 10.26,
+      "revenue_share_pct": 4.23
+    },
+    {
+      "category": "Fashion - Women",
+      "orders": 12609,
+      "items": 13925,
+      "units": 16802,
+      "gross_item_value": 9104762.0,
+      "net_realized_revenue": 6449189.0,
+      "avg_selling_price": 542.0171633752,
+      "avg_discount_pct": 44.6412064632,
+      "returned_items": 3518,
+      "approved_refunds": 2134306.0,
+      "avg_product_rating": 4.1952387792,
+      "return_rate_pct": 25.26,
+      "revenue_share_pct": 2.68
+    },
+    {
+      "category": "Home & Kitchen",
+      "orders": 11138,
+      "items": 12164,
+      "units": 14542,
+      "gross_item_value": 8788096.0,
+      "net_realized_revenue": 7558508.0,
+      "avg_selling_price": 606.1742025649,
+      "avg_discount_pct": 27.6086320289,
+      "returned_items": 1053,
+      "approved_refunds": 744989.0,
+      "avg_product_rating": 4.2121423874,
+      "return_rate_pct": 8.66,
+      "revenue_share_pct": 2.59
+    },
+    {
+      "category": "Footwear",
+      "orders": 7970,
+      "items": 8487,
+      "units": 10172,
+      "gross_item_value": 7437531.0,
+      "net_realized_revenue": 5503583.0,
+      "avg_selling_price": 731.139507482,
+      "avg_discount_pct": 44.7399670084,
+      "returned_items": 1842,
+      "approved_refunds": 1508495.0,
+      "avg_product_rating": 4.1138564864,
+      "return_rate_pct": 21.7,
+      "revenue_share_pct": 2.19
+    },
+    {
+      "category": "Fashion - Men",
+      "orders": 10383,
+      "items": 11310,
+      "units": 13458,
+      "gross_item_value": 6764424.0,
+      "net_realized_revenue": 4980492.0,
+      "avg_selling_price": 502.6565870911,
+      "avg_discount_pct": 44.662749779,
+      "returned_items": 2548,
+      "approved_refunds": 1436982.0,
+      "avg_product_rating": 4.0993191866,
+      "return_rate_pct": 22.53,
+      "revenue_share_pct": 1.99
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "orders": 7184,
+      "items": 7629,
+      "units": 13750,
+      "gross_item_value": 4241313.0,
+      "net_realized_revenue": 3756020.0,
+      "avg_selling_price": 309.5621968803,
+      "avg_discount_pct": 27.4528771792,
+      "returned_items": 482,
+      "approved_refunds": 255925.0,
+      "avg_product_rating": 4.1110237253,
+      "return_rate_pct": 6.32,
+      "revenue_share_pct": 1.25
+    },
+    {
+      "category": "Sports & Fitness",
+      "orders": 4522,
+      "items": 4679,
+      "units": 5648,
+      "gross_item_value": 3746074.0,
+      "net_realized_revenue": 3213571.0,
+      "avg_selling_price": 663.899764907,
+      "avg_discount_pct": 27.65486215,
+      "returned_items": 424,
+      "approved_refunds": 323707.0,
+      "avg_product_rating": 4.1140200898,
+      "return_rate_pct": 9.06,
+      "revenue_share_pct": 1.1
+    },
+    {
+      "category": "Grocery",
+      "orders": 6516,
+      "items": 6851,
+      "units": 12284,
+      "gross_item_value": 3475419.0,
+      "net_realized_revenue": 3302853.0,
+      "avg_selling_price": 282.5460516713,
+      "avg_discount_pct": 11.2201430448,
+      "returned_items": 0,
+      "approved_refunds": 0.0,
+      "avg_product_rating": 4.117296745,
+      "return_rate_pct": 0.0,
+      "revenue_share_pct": 1.02
+    },
+    {
+      "category": "Toys & Baby",
+      "orders": 2776,
+      "items": 2827,
+      "units": 3419,
+      "gross_item_value": 1961796.0,
+      "net_realized_revenue": 1703232.0,
+      "avg_selling_price": 575.9777148921,
+      "avg_discount_pct": 27.9530951539,
+      "returned_items": 236,
+      "approved_refunds": 144869.0,
+      "avg_product_rating": 4.0608065087,
+      "return_rate_pct": 8.35,
+      "revenue_share_pct": 0.58
+    },
+    {
+      "category": "Books",
+      "orders": 3460,
+      "items": 3539,
+      "units": 6382,
+      "gross_item_value": 1883317.0,
+      "net_realized_revenue": 1751171.0,
+      "avg_selling_price": 295.5187906188,
+      "avg_discount_pct": 27.6587171517,
+      "returned_items": 84,
+      "approved_refunds": 42601.0,
+      "avg_product_rating": 4.1010172365,
+      "return_rate_pct": 2.37,
+      "revenue_share_pct": 0.55
+    }
+  ],
+  "sub_category_performance": [
+    {
+      "category": "Mobiles",
+      "sub_category": "Feature Phones",
+      "items": 4970,
+      "units": 5987,
+      "gross_item_value": 83496945.0,
+      "net_realized_revenue": 74276249.0,
+      "returned_items": 269,
+      "return_rate_pct": 5.41
+    },
+    {
+      "category": "Mobiles",
+      "sub_category": "Smartphones",
+      "items": 4134,
+      "units": 4947,
+      "gross_item_value": 69257473.0,
+      "net_realized_revenue": 60427620.0,
+      "returned_items": 304,
+      "return_rate_pct": 7.35
+    },
+    {
+      "category": "Electronics",
+      "sub_category": "Laptops",
+      "items": 933,
+      "units": 1111,
+      "gross_item_value": 42545769.0,
+      "net_realized_revenue": 37791955.0,
+      "returned_items": 42,
+      "return_rate_pct": 4.5
+    },
+    {
+      "category": "Electronics",
+      "sub_category": "Televisions",
+      "items": 771,
+      "units": 925,
+      "gross_item_value": 25889561.0,
+      "net_realized_revenue": 22520991.0,
+      "returned_items": 82,
+      "return_rate_pct": 10.64
+    },
+    {
+      "category": "Electronics",
+      "sub_category": "Cameras",
+      "items": 449,
+      "units": 527,
+      "gross_item_value": 15850353.0,
+      "net_realized_revenue": 13715994.0,
+      "returned_items": 32,
+      "return_rate_pct": 7.13
+    },
+    {
+      "category": "Electronics",
+      "sub_category": "Speakers",
+      "items": 303,
+      "units": 364,
+      "gross_item_value": 13191483.0,
+      "net_realized_revenue": 11153430.0,
+      "returned_items": 24,
+      "return_rate_pct": 7.92
+    },
+    {
+      "category": "Electronics",
+      "sub_category": "Tablets",
+      "items": 266,
+      "units": 324,
+      "gross_item_value": 7818319.0,
+      "net_realized_revenue": 6958790.0,
+      "returned_items": 20,
+      "return_rate_pct": 7.52
+    },
+    {
+      "category": "Appliances",
+      "sub_category": "Mixer Grinders",
+      "items": 1444,
+      "units": 1742,
+      "gross_item_value": 5521916.0,
+      "net_realized_revenue": 5007490.0,
+      "returned_items": 72,
+      "return_rate_pct": 4.99
+    },
+    {
+      "category": "Appliances",
+      "sub_category": "Irons",
+      "items": 897,
+      "units": 1084,
+      "gross_item_value": 4895730.0,
+      "net_realized_revenue": 4375337.0,
+      "returned_items": 64,
+      "return_rate_pct": 7.13
+    },
+    {
+      "category": "Appliances",
+      "sub_category": "Washing Machines",
+      "items": 647,
+      "units": 772,
+      "gross_item_value": 3437754.0,
+      "net_realized_revenue": 3032114.0,
+      "returned_items": 45,
+      "return_rate_pct": 6.96
+    },
+    {
+      "category": "Electronics Accessories",
+      "sub_category": "Power Banks",
+      "items": 1954,
+      "units": 2338,
+      "gross_item_value": 3120794.0,
+      "net_realized_revenue": 2596254.0,
+      "returned_items": 239,
+      "return_rate_pct": 12.23
+    },
+    {
+      "category": "Electronics Accessories",
+      "sub_category": "Smartwatches",
+      "items": 2304,
+      "units": 2773,
+      "gross_item_value": 2885051.0,
+      "net_realized_revenue": 2441442.0,
+      "returned_items": 247,
+      "return_rate_pct": 10.72
+    },
+    {
+      "category": "Electronics Accessories",
+      "sub_category": "Phone Cases",
+      "items": 2469,
+      "units": 2984,
+      "gross_item_value": 2730044.0,
+      "net_realized_revenue": 2308635.0,
+      "returned_items": 246,
+      "return_rate_pct": 9.96
+    },
+    {
+      "category": "Appliances",
+      "sub_category": "Air Fryers",
+      "items": 810,
+      "units": 947,
+      "gross_item_value": 2284196.0,
+      "net_realized_revenue": 1884942.0,
+      "returned_items": 90,
+      "return_rate_pct": 11.11
+    },
+    {
+      "category": "Electronics Accessories",
+      "sub_category": "Headphones",
+      "items": 2082,
+      "units": 2517,
+      "gross_item_value": 1968020.0,
+      "net_realized_revenue": 1704283.0,
+      "returned_items": 163,
+      "return_rate_pct": 7.83
+    },
+    {
+      "category": "Fashion - Women",
+      "sub_category": "Dresses",
+      "items": 2275,
+      "units": 2750,
+      "gross_item_value": 1951718.0,
+      "net_realized_revenue": 1460158.0,
+      "returned_items": 527,
+      "return_rate_pct": 23.16
+    },
+    {
+      "category": "Electronics Accessories",
+      "sub_category": "Earbuds",
+      "items": 1622,
+      "units": 1924,
+      "gross_item_value": 1900733.0,
+      "net_realized_revenue": 1628779.0,
+      "returned_items": 166,
+      "return_rate_pct": 10.23
+    },
+    {
+      "category": "Appliances",
+      "sub_category": "Fans",
+      "items": 507,
+      "units": 613,
+      "gross_item_value": 1898905.0,
+      "net_realized_revenue": 1649716.0,
+      "returned_items": 28,
+      "return_rate_pct": 5.52
+    },
+    {
+      "category": "Home & Kitchen",
+      "sub_category": "Kitchen Tools",
+      "items": 2653,
+      "units": 3175,
+      "gross_item_value": 1889736.0,
+      "net_realized_revenue": 1635918.0,
+      "returned_items": 227,
+      "return_rate_pct": 8.56
+    },
+    {
+      "category": "Home & Kitchen",
+      "sub_category": "Storage",
+      "items": 2087,
+      "units": 2493,
+      "gross_item_value": 1821171.0,
+      "net_realized_revenue": 1598496.0,
+      "returned_items": 167,
+      "return_rate_pct": 8.0
+    }
+  ],
+  "top_products_by_revenue": [
+    {
+      "product_id": "P01496",
+      "category": "Mobiles",
+      "sub_category": "Feature Phones",
+      "brand": "Krika",
+      "items": 1691,
+      "units": 2032,
+      "gross_item_value": 14804581.0,
+      "net_realized_revenue": 13557614.0,
+      "returned_items": 77,
+      "avg_rating": 4.3,
+      "return_rate_pct": 4.55
+    },
+    {
+      "product_id": "P01040",
+      "category": "Electronics",
+      "sub_category": "Laptops",
+      "brand": "Dhrora",
+      "items": 224,
+      "units": 262,
+      "gross_item_value": 14720285.0,
+      "net_realized_revenue": 12790196.0,
+      "returned_items": 13,
+      "avg_rating": 4.5,
+      "return_rate_pct": 5.8
+    },
+    {
+      "product_id": "P00889",
+      "category": "Mobiles",
+      "sub_category": "Feature Phones",
+      "brand": "Oriex",
+      "items": 211,
+      "units": 254,
+      "gross_item_value": 12868780.0,
+      "net_realized_revenue": 11249349.0,
+      "returned_items": 12,
+      "avg_rating": 4.1,
+      "return_rate_pct": 5.69
+    },
+    {
+      "product_id": "P01169",
+      "category": "Mobiles",
+      "sub_category": "Feature Phones",
+      "brand": "Velti",
+      "items": 689,
+      "units": 840,
+      "gross_item_value": 11291280.0,
+      "net_realized_revenue": 10074339.0,
+      "returned_items": 42,
+      "avg_rating": 4.4,
+      "return_rate_pct": 6.1
+    },
+    {
+      "product_id": "P00439",
+      "category": "Electronics",
+      "sub_category": "Televisions",
+      "brand": "Dhrka",
+      "items": 218,
+      "units": 255,
+      "gross_item_value": 9003021.0,
+      "net_realized_revenue": 8089937.0,
+      "returned_items": 17,
+      "avg_rating": 3.6,
+      "return_rate_pct": 7.8
+    },
+    {
+      "product_id": "P00022",
+      "category": "Electronics",
+      "sub_category": "Laptops",
+      "brand": "Bhatra",
+      "items": 154,
+      "units": 189,
+      "gross_item_value": 7914724.0,
+      "net_realized_revenue": 7228687.0,
+      "returned_items": 6,
+      "avg_rating": 4.5,
+      "return_rate_pct": 3.9
+    },
+    {
+      "product_id": "P01256",
+      "category": "Mobiles",
+      "sub_category": "Smartphones",
+      "brand": "Bhaka",
+      "items": 285,
+      "units": 333,
+      "gross_item_value": 7171429.0,
+      "net_realized_revenue": 6475198.0,
+      "returned_items": 11,
+      "avg_rating": 4.6,
+      "return_rate_pct": 3.86
+    },
+    {
+      "product_id": "P00024",
+      "category": "Mobiles",
+      "sub_category": "Smartphones",
+      "brand": "Velon",
+      "items": 281,
+      "units": 330,
+      "gross_item_value": 6704603.0,
+      "net_realized_revenue": 5914007.0,
+      "returned_items": 13,
+      "avg_rating": 4.7,
+      "return_rate_pct": 4.63
+    },
+    {
+      "product_id": "P00818",
+      "category": "Electronics",
+      "sub_category": "Laptops",
+      "brand": "Ulati",
+      "items": 194,
+      "units": 234,
+      "gross_item_value": 6644750.0,
+      "net_realized_revenue": 5782466.0,
+      "returned_items": 11,
+      "avg_rating": 4.0,
+      "return_rate_pct": 5.67
+    },
+    {
+      "product_id": "P00059",
+      "category": "Mobiles",
+      "sub_category": "Smartphones",
+      "brand": "Aarka",
+      "items": 562,
+      "units": 662,
+      "gross_item_value": 6193946.0,
+      "net_realized_revenue": 5261938.0,
+      "returned_items": 51,
+      "avg_rating": 3.8,
+      "return_rate_pct": 9.07
+    },
+    {
+      "product_id": "P01392",
+      "category": "Mobiles",
+      "sub_category": "Feature Phones",
+      "brand": "Novina",
+      "items": 143,
+      "units": 172,
+      "gross_item_value": 5650521.0,
+      "net_realized_revenue": 5002332.0,
+      "returned_items": 13,
+      "avg_rating": 3.8,
+      "return_rate_pct": 9.09
+    },
+    {
+      "product_id": "P01073",
+      "category": "Electronics",
+      "sub_category": "Televisions",
+      "brand": "Lumtra",
+      "items": 81,
+      "units": 97,
+      "gross_item_value": 4881106.0,
+      "net_realized_revenue": 4222417.0,
+      "returned_items": 11,
+      "avg_rating": 3.6,
+      "return_rate_pct": 13.58
+    },
+    {
+      "product_id": "P00295",
+      "category": "Electronics",
+      "sub_category": "Cameras",
+      "brand": "Iratra",
+      "items": 127,
+      "units": 151,
+      "gross_item_value": 4829311.0,
+      "net_realized_revenue": 4310437.0,
+      "returned_items": 8,
+      "avg_rating": 4.7,
+      "return_rate_pct": 6.3
+    },
+    {
+      "product_id": "P00953",
+      "category": "Electronics",
+      "sub_category": "Tablets",
+      "brand": "Orion",
+      "items": 124,
+      "units": 155,
+      "gross_item_value": 4391143.0,
+      "net_realized_revenue": 4080735.0,
+      "returned_items": 5,
+      "avg_rating": 4.8,
+      "return_rate_pct": 4.03
+    },
+    {
+      "product_id": "P01509",
+      "category": "Electronics",
+      "sub_category": "Speakers",
+      "brand": "Zenix",
+      "items": 96,
+      "units": 119,
+      "gross_item_value": 4122312.0,
+      "net_realized_revenue": 3714535.0,
+      "returned_items": 8,
+      "avg_rating": 4.5,
+      "return_rate_pct": 8.33
+    }
+  ],
+  "top_brands": [
+    {
+      "brand": "Dhrora",
+      "items": 851,
+      "units": 1070,
+      "gross_item_value": 16946604.0,
+      "returned_items": 101,
+      "return_rate_pct": 11.87
+    },
+    {
+      "brand": "Krika",
+      "items": 2011,
+      "units": 2421,
+      "gross_item_value": 16873385.0,
+      "returned_items": 137,
+      "return_rate_pct": 6.81
+    },
+    {
+      "brand": "Oriex",
+      "items": 828,
+      "units": 1076,
+      "gross_item_value": 15224277.0,
+      "returned_items": 111,
+      "return_rate_pct": 13.41
+    },
+    {
+      "brand": "Velti",
+      "items": 1280,
+      "units": 1780,
+      "gross_item_value": 13036979.0,
+      "returned_items": 95,
+      "return_rate_pct": 7.42
+    },
+    {
+      "brand": "Dhrka",
+      "items": 691,
+      "units": 916,
+      "gross_item_value": 9483002.0,
+      "returned_items": 83,
+      "return_rate_pct": 12.01
+    },
+    {
+      "brand": "Bhatra",
+      "items": 322,
+      "units": 390,
+      "gross_item_value": 8310014.0,
+      "returned_items": 21,
+      "return_rate_pct": 6.52
+    },
+    {
+      "brand": "Iratra",
+      "items": 287,
+      "units": 355,
+      "gross_item_value": 8282635.0,
+      "returned_items": 22,
+      "return_rate_pct": 7.67
+    },
+    {
+      "brand": "Bhaka",
+      "items": 794,
+      "units": 950,
+      "gross_item_value": 7561048.0,
+      "returned_items": 97,
+      "return_rate_pct": 12.22
+    },
+    {
+      "brand": "Velon",
+      "items": 858,
+      "units": 1021,
+      "gross_item_value": 7236601.0,
+      "returned_items": 86,
+      "return_rate_pct": 10.02
+    },
+    {
+      "brand": "Lumtra",
+      "items": 508,
+      "units": 618,
+      "gross_item_value": 7223934.0,
+      "returned_items": 68,
+      "return_rate_pct": 13.39
+    },
+    {
+      "brand": "Aarka",
+      "items": 1335,
+      "units": 1593,
+      "gross_item_value": 6868136.0,
+      "returned_items": 143,
+      "return_rate_pct": 10.71
+    },
+    {
+      "brand": "Ulati",
+      "items": 504,
+      "units": 676,
+      "gross_item_value": 6816429.0,
+      "returned_items": 51,
+      "return_rate_pct": 10.12
+    },
+    {
+      "brand": "Novina",
+      "items": 916,
+      "units": 1081,
+      "gross_item_value": 6718926.0,
+      "returned_items": 120,
+      "return_rate_pct": 13.1
+    },
+    {
+      "brand": "Orion",
+      "items": 362,
+      "units": 449,
+      "gross_item_value": 5959420.0,
+      "returned_items": 45,
+      "return_rate_pct": 12.43
+    },
+    {
+      "brand": "Tejlyn",
+      "items": 1053,
+      "units": 1264,
+      "gross_item_value": 5656836.0,
+      "returned_items": 88,
+      "return_rate_pct": 8.36
+    }
+  ],
+  "region_performance": [
+    {
+      "region": "South",
+      "orders": 18769,
+      "customers": 5816,
+      "gross_order_value": 120073993.0,
+      "aov": 6397.4635302893,
+      "late_delivery_rate_pct": 24.4685637161,
+      "items": 34752,
+      "returned_items": 4355,
+      "return_rate_pct": 12.53
+    },
+    {
+      "region": "West",
+      "orders": 13715,
+      "customers": 4323,
+      "gross_order_value": 84745845.0,
+      "aov": 6179.0627050674,
+      "late_delivery_rate_pct": 23.5922255512,
+      "items": 25080,
+      "returned_items": 3054,
+      "return_rate_pct": 12.18
+    },
+    {
+      "region": "North",
+      "orders": 12865,
+      "customers": 3967,
+      "gross_order_value": 79474330.0,
+      "aov": 6177.5616012437,
+      "late_delivery_rate_pct": 25.1419169066,
+      "items": 23422,
+      "returned_items": 2987,
+      "return_rate_pct": 12.75
+    },
+    {
+      "region": "East",
+      "orders": 6759,
+      "customers": 2029,
+      "gross_order_value": 40891615.0,
+      "aov": 6049.9504364551,
+      "late_delivery_rate_pct": 26.010021923,
+      "items": 12371,
+      "returned_items": 1601,
+      "return_rate_pct": 12.94
+    },
+    {
+      "region": "Central",
+      "orders": 1474,
+      "customers": 472,
+      "gross_order_value": 8428105.0,
+      "aov": 5717.8459972863,
+      "late_delivery_rate_pct": 22.29390681,
+      "items": 2663,
+      "returned_items": 331,
+      "return_rate_pct": 12.43
+    },
+    {
+      "region": "North-East",
+      "orders": 937,
+      "customers": 254,
+      "gross_order_value": 5910101.0,
+      "aov": 6307.4717182497,
+      "late_delivery_rate_pct": 18.7287173666,
+      "items": 1712,
+      "returned_items": 208,
+      "return_rate_pct": 12.15
+    }
+  ],
+  "state_performance": [
+    {
+      "state": "Maharashtra",
+      "region": "West",
+      "orders": 10056,
+      "customers": 3135,
+      "gross_order_value": 62189397.0,
+      "aov": 6184.3075775656,
+      "late_delivery_rate_pct": 24.3248900984,
+      "items": 18385,
+      "returned_items": 2233,
+      "return_rate_pct": 12.15
+    },
+    {
+      "state": "Karnataka",
+      "region": "South",
+      "orders": 6053,
+      "customers": 1819,
+      "gross_order_value": 39589920.0,
+      "aov": 6540.5451842062,
+      "late_delivery_rate_pct": 24.8995983936,
+      "items": 11263,
+      "returned_items": 1443,
+      "return_rate_pct": 12.81
+    },
+    {
+      "state": "Tamil Nadu",
+      "region": "South",
+      "orders": 5711,
+      "customers": 1769,
+      "gross_order_value": 36687978.0,
+      "aov": 6424.090001751,
+      "late_delivery_rate_pct": 24.1754192003,
+      "items": 10711,
+      "returned_items": 1335,
+      "return_rate_pct": 12.46
+    },
+    {
+      "state": "Delhi",
+      "region": "North",
+      "orders": 5201,
+      "customers": 1611,
+      "gross_order_value": 32533601.0,
+      "aov": 6255.2587963853,
+      "late_delivery_rate_pct": 23.7711522965,
+      "items": 9494,
+      "returned_items": 1153,
+      "return_rate_pct": 12.14
+    },
+    {
+      "state": "Telangana",
+      "region": "South",
+      "orders": 3793,
+      "customers": 1213,
+      "gross_order_value": 23583943.0,
+      "aov": 6217.7545478513,
+      "late_delivery_rate_pct": 24.4948796014,
+      "items": 7015,
+      "returned_items": 876,
+      "return_rate_pct": 12.49
+    },
+    {
+      "state": "Gujarat",
+      "region": "West",
+      "orders": 3659,
+      "customers": 1188,
+      "gross_order_value": 22556448.0,
+      "aov": 6164.6482645532,
+      "late_delivery_rate_pct": 21.5708922899,
+      "items": 6695,
+      "returned_items": 821,
+      "return_rate_pct": 12.26
+    },
+    {
+      "state": "West Bengal",
+      "region": "East",
+      "orders": 3586,
+      "customers": 1047,
+      "gross_order_value": 21366030.0,
+      "aov": 5958.1790295594,
+      "late_delivery_rate_pct": 25.6266588027,
+      "items": 6602,
+      "returned_items": 834,
+      "return_rate_pct": 12.63
+    },
+    {
+      "state": "Uttar Pradesh",
+      "region": "North",
+      "orders": 3465,
+      "customers": 1067,
+      "gross_order_value": 21081569.0,
+      "aov": 6084.1468975469,
+      "late_delivery_rate_pct": 27.6562981213,
+      "items": 6325,
+      "returned_items": 833,
+      "return_rate_pct": 13.17
+    },
+    {
+      "state": "Rajasthan",
+      "region": "North",
+      "orders": 2396,
+      "customers": 754,
+      "gross_order_value": 14646909.0,
+      "aov": 6113.0671953255,
+      "late_delivery_rate_pct": 23.4902309059,
+      "items": 4390,
+      "returned_items": 577,
+      "return_rate_pct": 13.14
+    },
+    {
+      "state": "Kerala",
+      "region": "South",
+      "orders": 2005,
+      "customers": 610,
+      "gross_order_value": 12196590.0,
+      "aov": 6083.0872817955,
+      "late_delivery_rate_pct": 25.7754010695,
+      "items": 3633,
+      "returned_items": 451,
+      "return_rate_pct": 12.41
+    },
+    {
+      "state": "Madhya Pradesh",
+      "region": "Central",
+      "orders": 1474,
+      "customers": 472,
+      "gross_order_value": 8428105.0,
+      "aov": 5717.8459972863,
+      "late_delivery_rate_pct": 22.29390681,
+      "items": 2663,
+      "returned_items": 331,
+      "return_rate_pct": 12.43
+    },
+    {
+      "state": "Andhra Pradesh",
+      "region": "South",
+      "orders": 1207,
+      "customers": 405,
+      "gross_order_value": 8015562.0,
+      "aov": 6640.8964374482,
+      "late_delivery_rate_pct": 21.4847161572,
+      "items": 2130,
+      "returned_items": 250,
+      "return_rate_pct": 11.74
+    },
+    {
+      "state": "Bihar",
+      "region": "East",
+      "orders": 1221,
+      "customers": 353,
+      "gross_order_value": 7563194.0,
+      "aov": 6194.2620802621,
+      "late_delivery_rate_pct": 22.8915662651,
+      "items": 2185,
+      "returned_items": 272,
+      "return_rate_pct": 12.45
+    },
+    {
+      "state": "Chandigarh",
+      "region": "North",
+      "orders": 1176,
+      "customers": 336,
+      "gross_order_value": 7490880.0,
+      "aov": 6369.7959183673,
+      "late_delivery_rate_pct": 21.7902350814,
+      "items": 2106,
+      "returned_items": 246,
+      "return_rate_pct": 11.68
+    },
+    {
+      "state": "Odisha",
+      "region": "East",
+      "orders": 985,
+      "customers": 330,
+      "gross_order_value": 6223082.0,
+      "aov": 6317.8497461929,
+      "late_delivery_rate_pct": 22.1864951768,
+      "items": 1802,
+      "returned_items": 219,
+      "return_rate_pct": 12.15
+    },
+    {
+      "state": "Assam",
+      "region": "North-East",
+      "orders": 937,
+      "customers": 254,
+      "gross_order_value": 5910101.0,
+      "aov": 6307.4717182497,
+      "late_delivery_rate_pct": 18.7287173666,
+      "items": 1712,
+      "returned_items": 208,
+      "return_rate_pct": 12.15
+    },
+    {
+      "state": "Jharkhand",
+      "region": "East",
+      "orders": 967,
+      "customers": 299,
+      "gross_order_value": 5739309.0,
+      "aov": 5935.1695966908,
+      "late_delivery_rate_pct": 35.4444444444,
+      "items": 1782,
+      "returned_items": 276,
+      "return_rate_pct": 15.49
+    },
+    {
+      "state": "Uttarakhand",
+      "region": "North",
+      "orders": 627,
+      "customers": 199,
+      "gross_order_value": 3721371.0,
+      "aov": 5935.2009569378,
+      "late_delivery_rate_pct": 35.4948805461,
+      "items": 1107,
+      "returned_items": 178,
+      "return_rate_pct": 16.08
+    }
+  ],
+  "city_performance_top15": [
+    {
+      "city": "Delhi",
+      "state": "Delhi",
+      "region": "North",
+      "city_tier": "Tier 1",
+      "orders": 5201,
+      "gross_order_value": 32533601.0,
+      "aov": 6255.2587963853
+    },
+    {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "region": "West",
+      "city_tier": "Tier 1",
+      "orders": 5231,
+      "gross_order_value": 31928561.0,
+      "aov": 6103.7203211623
+    },
+    {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "region": "South",
+      "city_tier": "Tier 1",
+      "orders": 4915,
+      "gross_order_value": 31849062.0,
+      "aov": 6479.9719226857
+    },
+    {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "region": "South",
+      "city_tier": "Tier 1",
+      "orders": 3495,
+      "gross_order_value": 23205226.0,
+      "aov": 6639.5496423462
+    },
+    {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "region": "South",
+      "city_tier": "Tier 1",
+      "orders": 3339,
+      "gross_order_value": 21004808.0,
+      "aov": 6290.7481281821
+    },
+    {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "region": "West",
+      "city_tier": "Tier 1",
+      "orders": 2950,
+      "gross_order_value": 18115301.0,
+      "aov": 6140.78
+    },
+    {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "region": "East",
+      "city_tier": "Tier 1",
+      "orders": 2968,
+      "gross_order_value": 18020685.0,
+      "aov": 6071.6593665768
+    },
+    {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "region": "West",
+      "city_tier": "Tier 1",
+      "orders": 2328,
+      "gross_order_value": 13733191.0,
+      "aov": 5899.1370274914
+    },
+    {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "region": "North",
+      "city_tier": "Tier 2",
+      "orders": 1784,
+      "gross_order_value": 10811247.0,
+      "aov": 6060.1160313901
+    },
+    {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "region": "North",
+      "city_tier": "Tier 2",
+      "orders": 1765,
+      "gross_order_value": 10601143.0,
+      "aov": 6006.3133144476
+    },
+    {
+      "city": "Surat",
+      "state": "Gujarat",
+      "region": "West",
+      "city_tier": "Tier 2",
+      "orders": 1331,
+      "gross_order_value": 8823257.0,
+      "aov": 6629.0435762585
+    },
+    {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "region": "West",
+      "city_tier": "Tier 2",
+      "orders": 1289,
+      "gross_order_value": 8688160.0,
+      "aov": 6740.232738557
+    },
+    {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "region": "South",
+      "city_tier": "Tier 2",
+      "orders": 1417,
+      "gross_order_value": 8596944.0,
+      "aov": 6067.0035285815
+    },
+    {
+      "city": "Kochi",
+      "state": "Kerala",
+      "region": "South",
+      "city_tier": "Tier 2",
+      "orders": 1439,
+      "gross_order_value": 8578160.0,
+      "aov": 5961.1952744962
+    },
+    {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "region": "Central",
+      "city_tier": "Tier 2",
+      "orders": 1474,
+      "gross_order_value": 8428105.0,
+      "aov": 5717.8459972863
+    }
+  ],
+  "city_tier_performance": [
+    {
+      "city_tier": "Tier 1",
+      "orders": 30427,
+      "customers": 9376,
+      "gross_order_value": 190390435.0,
+      "aov": 6257.2857987971,
+      "avg_delivery_days": 1.992158082,
+      "late_delivery_rate_pct": 23.4013887449
+    },
+    {
+      "city_tier": "Tier 2",
+      "orders": 16025,
+      "customers": 4942,
+      "gross_order_value": 99729835.0,
+      "aov": 6223.3906396256,
+      "avg_delivery_days": 3.0533746784,
+      "late_delivery_rate_pct": 20.9144289767
+    },
+    {
+      "city_tier": "Tier 3",
+      "orders": 8067,
+      "customers": 2543,
+      "gross_order_value": 49403719.0,
+      "aov": 6124.1749101277,
+      "avg_delivery_days": 5.2903354633,
+      "late_delivery_rate_pct": 35.5564430245
+    }
+  ],
+  "payment_performance": [
+    {
+      "payment_method": "UPI",
+      "orders": 26993,
+      "gross_order_value": 166963613.0,
+      "aov": 6185.4411514096,
+      "rto_orders": 0,
+      "cancelled_orders": 1008,
+      "items": 49430,
+      "returned_items": 5830,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.79
+    },
+    {
+      "payment_method": "Cash on Delivery",
+      "orders": 13089,
+      "gross_order_value": 81704456.0,
+      "aov": 6242.2229352892,
+      "rto_orders": 593,
+      "cancelled_orders": 747,
+      "items": 24093,
+      "returned_items": 3627,
+      "rto_rate_pct": 4.53,
+      "return_rate_pct": 15.05
+    },
+    {
+      "payment_method": "Credit Card",
+      "orders": 6634,
+      "gross_order_value": 41815787.0,
+      "aov": 6303.2539945734,
+      "rto_orders": 0,
+      "cancelled_orders": 238,
+      "items": 12172,
+      "returned_items": 1420,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.67
+    },
+    {
+      "payment_method": "Debit Card",
+      "orders": 3405,
+      "gross_order_value": 21463699.0,
+      "aov": 6303.5826725404,
+      "rto_orders": 0,
+      "cancelled_orders": 143,
+      "items": 6182,
+      "returned_items": 728,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.78
+    },
+    {
+      "payment_method": "Wallet",
+      "orders": 1915,
+      "gross_order_value": 12129874.0,
+      "aov": 6334.1378590078,
+      "rto_orders": 0,
+      "cancelled_orders": 67,
+      "items": 3576,
+      "returned_items": 422,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.8
+    },
+    {
+      "payment_method": "Pay Later",
+      "orders": 1625,
+      "gross_order_value": 10074131.0,
+      "aov": 6199.4652307692,
+      "rto_orders": 0,
+      "cancelled_orders": 61,
+      "items": 2954,
+      "returned_items": 329,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.14
+    },
+    {
+      "payment_method": "EMI",
+      "orders": 858,
+      "gross_order_value": 5372429.0,
+      "aov": 6261.5722610723,
+      "rto_orders": 0,
+      "cancelled_orders": 46,
+      "items": 1593,
+      "returned_items": 180,
+      "rto_rate_pct": 0.0,
+      "return_rate_pct": 11.3
+    }
+  ],
+  "sale_event_performance": [
+    {
+      "sale_event_clean": "Regular / Non-Sale Day",
+      "orders": 43956,
+      "gross_order_value": 272400164.0,
+      "aov": 6197.1099281099,
+      "items": 78008,
+      "avg_discount_pct": 28.1347977131,
+      "returned_items": 8901,
+      "return_rate_pct": 11.41
+    },
+    {
+      "sale_event_clean": "Festive Mega Sale",
+      "orders": 3034,
+      "gross_order_value": 18974646.0,
+      "aov": 6254.0032959789,
+      "items": 6314,
+      "avg_discount_pct": 39.8299176433,
+      "returned_items": 1055,
+      "return_rate_pct": 16.71
+    },
+    {
+      "sale_event_clean": "End of Season Sale",
+      "orders": 2774,
+      "gross_order_value": 16905196.0,
+      "aov": 6094.1586157174,
+      "items": 5804,
+      "avg_discount_pct": 40.1177980703,
+      "returned_items": 912,
+      "return_rate_pct": 15.71
+    },
+    {
+      "sale_event_clean": "Diwali Sale",
+      "orders": 1642,
+      "gross_order_value": 11301923.0,
+      "aov": 6883.0225334957,
+      "items": 3387,
+      "avg_discount_pct": 39.9639799232,
+      "returned_items": 568,
+      "return_rate_pct": 16.77
+    },
+    {
+      "sale_event_clean": "Independence Day Sale",
+      "orders": 1573,
+      "gross_order_value": 10455544.0,
+      "aov": 6646.8811188811,
+      "items": 3252,
+      "avg_discount_pct": 40.1332103321,
+      "returned_items": 544,
+      "return_rate_pct": 16.73
+    },
+    {
+      "sale_event_clean": "Republic Day Sale",
+      "orders": 1540,
+      "gross_order_value": 9486516.0,
+      "aov": 6160.0753246753,
+      "items": 3235,
+      "avg_discount_pct": 39.7144976816,
+      "returned_items": 556,
+      "return_rate_pct": 17.19
+    }
+  ],
+  "return_reasons": [
+    {
+      "return_reason": "Quality not as expected",
+      "returns": 2427,
+      "approved_returns": 2320,
+      "refund_amount_sum": 5372387.0,
+      "avg_days_to_return": 2.9245982695,
+      "share_pct": 19.36
+    },
+    {
+      "return_reason": "Size too small",
+      "returns": 1951,
+      "approved_returns": 1883,
+      "refund_amount_sum": 1228654.0,
+      "avg_days_to_return": 2.96053306,
+      "share_pct": 15.56
+    },
+    {
+      "return_reason": "Size too large",
+      "returns": 1331,
+      "approved_returns": 1277,
+      "refund_amount_sum": 896161.0,
+      "avg_days_to_return": 2.8880540947,
+      "share_pct": 10.62
+    },
+    {
+      "return_reason": "Changed my mind",
+      "returns": 1326,
+      "approved_returns": 1155,
+      "refund_amount_sum": 3047568.0,
+      "avg_days_to_return": 3.0452488688,
+      "share_pct": 10.58
+    },
+    {
+      "return_reason": "Arrived late",
+      "returns": 1226,
+      "approved_returns": 1172,
+      "refund_amount_sum": 2689333.0,
+      "avg_days_to_return": 2.8972267537,
+      "share_pct": 9.78
+    },
+    {
+      "return_reason": "Damaged product",
+      "returns": 1121,
+      "approved_returns": 1063,
+      "refund_amount_sum": 3406393.0,
+      "avg_days_to_return": 3.0142729706,
+      "share_pct": 8.94
+    },
+    {
+      "return_reason": "Defective / not working",
+      "returns": 980,
+      "approved_returns": 947,
+      "refund_amount_sum": 4498637.0,
+      "avg_days_to_return": 3.0244897959,
+      "share_pct": 7.82
+    },
+    {
+      "return_reason": "Colour different from image",
+      "returns": 800,
+      "approved_returns": 778,
+      "refund_amount_sum": 559715.0,
+      "avg_days_to_return": 2.79,
+      "share_pct": 6.38
+    },
+    {
+      "return_reason": "Wrong item delivered",
+      "returns": 794,
+      "approved_returns": 758,
+      "refund_amount_sum": 1505652.0,
+      "avg_days_to_return": 3.0944584383,
+      "share_pct": 6.33
+    },
+    {
+      "return_reason": "Better price elsewhere",
+      "returns": 293,
+      "approved_returns": 261,
+      "refund_amount_sum": 1170865.0,
+      "avg_days_to_return": 2.9965870307,
+      "share_pct": 2.34
+    },
+    {
+      "return_reason": "Missing parts or accessories",
+      "returns": 287,
+      "approved_returns": 272,
+      "refund_amount_sum": 1428055.0,
+      "avg_days_to_return": 2.93728223,
+      "share_pct": 2.29
+    }
+  ],
+  "return_status_breakdown": [
+    {
+      "return_status": "Approved",
+      "returns": 11886,
+      "refund_amount_sum": 25803420.0,
+      "avg_refund_days": 4.9976442874
+    },
+    {
+      "return_status": "Rejected",
+      "returns": 650,
+      "refund_amount_sum": 0.0,
+      "avg_refund_days": null
+    }
+  ],
+  "discount_vs_returns": [
+    {
+      "discount_band": "0% (No Discount)",
+      "items": 2041,
+      "gross_item_value": 22651276.0,
+      "returned_items": 61,
+      "return_rate_pct": 2.99
+    },
+    {
+      "discount_band": "1-20%",
+      "items": 23440,
+      "gross_item_value": 189189528.0,
+      "returned_items": 1378,
+      "return_rate_pct": 5.88
+    },
+    {
+      "discount_band": "21-40%",
+      "items": 46484,
+      "gross_item_value": 107830358.0,
+      "returned_items": 4990,
+      "return_rate_pct": 10.73
+    },
+    {
+      "discount_band": "41-60%",
+      "items": 25578,
+      "gross_item_value": 18796937.0,
+      "returned_items": 5093,
+      "return_rate_pct": 19.91
+    },
+    {
+      "discount_band": "60%+",
+      "items": 2457,
+      "gross_item_value": 1055890.0,
+      "returned_items": 1014,
+      "return_rate_pct": 41.27
+    }
+  ],
+  "courier_performance": [
+    {
+      "courier_partner": "Courier A",
+      "delivered_orders": 15569,
+      "avg_promised_days": 2.5794206436,
+      "avg_actual_days": 2.78913225,
+      "late_delivery_rate_pct": 24.2340548526
+    },
+    {
+      "courier_partner": "In-house Logistics",
+      "delivered_orders": 15385,
+      "avg_promised_days": 2.5730256744,
+      "avg_actual_days": 2.7904452389,
+      "late_delivery_rate_pct": 24.5108872278
+    },
+    {
+      "courier_partner": "Courier B",
+      "delivered_orders": 12917,
+      "avg_promised_days": 2.5512115816,
+      "avg_actual_days": 2.7691414415,
+      "late_delivery_rate_pct": 24.6729116668
+    },
+    {
+      "courier_partner": "Courier C",
+      "delivered_orders": 7745,
+      "avg_promised_days": 2.5708198838,
+      "avg_actual_days": 2.7842479019,
+      "late_delivery_rate_pct": 24.3253712072
+    }
+  ],
+  "fulfillment_performance": [
+    {
+      "fulfilled_by": "Marketplace Warehouse",
+      "items": 43241,
+      "gross_item_value": 130461762.0,
+      "returned_items": 5082,
+      "avg_actual_delivery_days": 2.7490597372,
+      "late_delivery_rate_pct": 22.8276266302,
+      "return_rate_pct": 11.75
+    },
+    {
+      "fulfilled_by": "Seller",
+      "items": 56759,
+      "gross_item_value": 209062227.0,
+      "returned_items": 7454,
+      "avg_actual_delivery_days": 2.825382035,
+      "late_delivery_rate_pct": 26.9698099143,
+      "return_rate_pct": 13.13
+    }
+  ],
+  "cancel_reasons": [
+    {
+      "cancel_reason": "Changed my mind",
+      "cancelled_orders": 593,
+      "lost_order_value": 4131507.0
+    },
+    {
+      "cancel_reason": "Found cheaper elsewhere",
+      "cancelled_orders": 580,
+      "lost_order_value": 3921359.0
+    },
+    {
+      "cancel_reason": "Delivery time too long",
+      "cancelled_orders": 467,
+      "lost_order_value": 2560852.0
+    },
+    {
+      "cancel_reason": "Ordered by mistake",
+      "cancelled_orders": 429,
+      "lost_order_value": 2743344.0
+    },
+    {
+      "cancel_reason": "Payment issue",
+      "cancelled_orders": 241,
+      "lost_order_value": 1473422.0
+    }
+  ],
+  "plus_membership_performance": [
+    {
+      "is_plus_member": false,
+      "orders": 45782,
+      "customers": 14078,
+      "gross_order_value": 283847186.0,
+      "aov": 6199.9734830283
+    },
+    {
+      "is_plus_member": true,
+      "orders": 8737,
+      "customers": 2783,
+      "gross_order_value": 55676803.0,
+      "aov": 6372.5309602839
+    }
+  ],
+  "device_performance": [
+    {
+      "device": "Android App",
+      "orders": 33827,
+      "gross_order_value": 212434572.0,
+      "aov": 6280.0299169303
+    },
+    {
+      "device": "iOS App",
+      "orders": 7645,
+      "gross_order_value": 49443309.0,
+      "aov": 6467.4047089601
+    },
+    {
+      "device": "Mobile Web",
+      "orders": 7595,
+      "gross_order_value": 45719829.0,
+      "aov": 6019.7273206057
+    },
+    {
+      "device": "Desktop",
+      "orders": 5452,
+      "gross_order_value": 31926279.0,
+      "aov": 5855.883895818
+    }
+  ]
+}
